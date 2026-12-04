@@ -197,8 +197,9 @@ FarawayIsland_Interior_EventScript_HideMewWhenGrassCut::
 	end
 
 FarawayIsland_Interior_Text_TheFeelingOfBeingWatchedFaded:
-	.string "The feeling of being watched faded…$"
+	.string "Das Gefühl, beobachtet zu werden,\n"
+	.string "verfliegt…$"
 
 Mew_Mewtwo_Unlocked_Text:
-	.string "A fierce roar shakes\n"
-	.string "the air around.$"
+	.string "Ein gewaltiges Brüllen lässt die\n"
+	.string "Luft erzittern.$"

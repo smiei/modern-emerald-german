@@ -45,32 +45,33 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "Which Contest are you entering?\n"
-	.string "Want a piece of advice?\p"
-	.string "In any Contest, for example, a Cute\n"
-	.string "Contest, I don't think they judge you\l"
-	.string "only on cuteness in the first round.\p"
-	.string "You need to work out ways for raising\n"
-	.string "Pokémon better.$"
+	.string "An welchem Wettbewerb nimmst du\n"
+	.string "teil? Willst du einen Tipp?\p"
+	.string "In einem Putzigkeits-Wettbewerb\n"
+	.string "zählt in der ersten Runde wohl nicht\l"
+	.string "nur die Putzigkeit allein.\p"
+	.string "Du musst dir überlegen, wie du deine\n"
+	.string "Pokémon noch besser aufziehst.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "I raised my Pokémon to be cute.\p"
-	.string "I found out you can put Pokémon in\n"
-	.string "a Contest for cuteness!\p"
-	.string "I'm so glad I raised my Pokémon with\n"
-	.string "loving care…$"
+	.string "Ich habe mein Pokémon besonders\n"
+	.string "putzig aufgezogen.\p"
+	.string "Und ich erfuhr, dass es dafür sogar\n"
+	.string "eigene Wettbewerbe gibt!\p"
+	.string "Wie froh ich bin, es so liebevoll\n"
+	.string "aufgezogen zu haben…$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My Pokémon rules!\p"
-	.string "It's cool, tough yet beautiful, cute,\n"
-	.string "and smart. It's complete!\p"
-	.string "I may as well go for wins in every\n"
-	.string "single Contest.$"
+	.string "Mein Pokémon ist der Hammer!\p"
+	.string "Es ist cool, stark, schön, putzig\n"
+	.string "und klug. Einfach perfekt!\p"
+	.string "Ich kann mir genauso gut in jedem\n"
+	.string "einzelnen Wettbewerb den Sieg holen.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "Pokémon Contests\n"
-	.string "Normal Rank Stage!$"
+	.string "Pokémon-Wettbewerbe\n"
+	.string "Normal-Klasse!$"
 

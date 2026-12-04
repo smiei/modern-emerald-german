@@ -39,30 +39,28 @@ CaveOfOrigin_UnusedRubySapphireMap1_Kirlia::
 	end
 
 CaveOfOrigin_UnusedRubySapphireMap1_Scientist1_Text:
-	.string "I have seen this kind of rock structure\n"
-	.string "in other places, like in Route 132.\p"
-	.string "What is the meaning of these rock\n"
-	.string "formations?\p"
-	.string "I'm totally sure that they are man-made.\n"
-	.string "Do you have any clue?$"
+	.string "Solche Felsformationen habe ich auch\n"
+	.string "anderswo gesehen, etwa auf Route 132.\p"
+	.string "Was bedeuten diese Gesteins-\n"
+	.string "formationen bloß?\p"
+	.string "Ich bin sicher, sie wurden von\n"
+	.string "Menschen erschaffen. Hast du eine\l"
+	.string "Idee?$"
 
 CaveOfOrigin_UnusedRubySapphireMap1_Scientist2_Text:
-	.string "Every time there's a thunderstorm, some\n"
-	.string "lighting strikes end up hitting this\l"
-	.string "small island. Isn't that suspicious?\p"
-	.string "We think there's a Pokémon living\n"
-	.string "here whose only nourishment are\l"
-	.string "lightning strikes.$"
+	.string "Bei jedem Gewitter schlagen mehrere\n"
+	.string "Blitze auf dieser kleinen Insel ein.\l"
+	.string "Ist das nicht verdächtig?\p"
+	.string "Wir glauben, hier lebt ein Pokémon,\n"
+	.string "dessen einzige Nahrung Blitze sind.$"
 
 CaveOfOrigin_UnusedRubySapphireMap1_Scientist3_Text:
-	.string "We are researching a strange\n"
-	.string "phenomenon that has been happening\l"
-	.string "for a few months. This island is\l"
-	.string "unhabited by humans, so something\l"
-	.string "happening here is extremely myterious,\l"
-	.string "to say the least.\p"
-	.string "Kiri is also looking for clues.\n"
-	.string "We need to unravel this mystery.$"
+	.string "Wir erforschen ein seltsames\n"
+	.string "Phänomen, das seit einigen Monaten\l"
+	.string "auftritt. Da diese Insel unbewohnt\l"
+	.string "ist, ist das äußerst mysteriös.\p"
+	.string "Kiri sucht ebenfalls nach Hinweisen.\n"
+	.string "Wir müssen dieses Rätsel lösen.$"
 
 CaveOfOrigin_UnusedRubySapphireMap1_Kirlia_Text:
 	.string "Kiri: Kir!$"

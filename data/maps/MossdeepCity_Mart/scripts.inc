@@ -44,22 +44,24 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "Revive is fantastic!\p"
-	.string "Give it to a fainted Pokémon,\n"
-	.string "and the Pokémon will arise.\p"
-	.string "But be careful, Revive doesn't restore\n"
-	.string "the used-up PP of moves.$"
+	.string "BELEBER ist einfach fantastisch!\p"
+	.string "Gib es einem besiegten Pokémon und\n"
+	.string "es ist wieder fit.\p"
+	.string "Aber Vorsicht! BELEBER füllt nicht die\n"
+	.string "verbrauchten AP neu auf!$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "Max Repel keeps all weak Pokémon away.\p"
-	.string "Out of all the Repel sprays, it lasts\n"
-	.string "the longest.$"
+	.string "TOP-SCHUTZ hält alle schwachen\n"
+	.string "Pokémon auf Distanz.\p"
+	.string "Von allen SCHUTZ-Sprays hält dieses am\n"
+	.string "längsten an.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "The Net and Dive Balls are rare Poké\n"
-	.string "Balls that are only made in Mossdeep.\p"
-	.string "A Net Ball is effective against\n"
-	.string "Bug-type and Water-type Pokémon.\p"
-	.string "A Dive Ball works best on Pokémon\n"
-	.string "at the bottom of the sea.$"
+	.string "Der NETZ- und der TAUCHBALL sind\n"
+	.string "seltene POKéBÄLLe, die in\l"
+	.string "MOOSBACH CITY hergestellt werden.\p"
+	.string "Ein NETZBALL ist höchst wirkungsvoll\n"
+	.string "bei KÄFER- und WASSER-Pokémon.\p"
+	.string "Der TAUCHBALL ist wirkungsvoll bei\n"
+	.string "Pokémon, die in der Tiefsee leben.$"
 

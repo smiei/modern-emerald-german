@@ -15,17 +15,16 @@ RustboroCity_PokemonCenter_1F_ProbopassEvo::
 	end
 
 RustboroCity_PokemonCenter_1F_ProbopassEvo_Text:
-	.string "Nosepass evolves and changes\n"
-	.string "its type to Rock and Steel.\p"
-	.string "To evolve, it must be near a\n"
-	.string "strong magnetic field.\p"
-	.string "Such places are rare in Hoenn,\n"
-	.string "so scientists found another way:\l"
-	.string "making Nosepass hold a Thunder\l"
-	.string "Stone boosts its magnetic field\l"
-	.string "enough to trigger evolution!\p"
-	.string "I still wonder what Thunder\n"
-	.string "Stones are made of…$"
+	.string "Nasgnet entwickelt sich und wird zum\n"
+	.string "Typ Gestein und Stahl.\p"
+	.string "Dafür muss es sich nahe einem\n"
+	.string "starken Magnetfeld befinden.\p"
+	.string "Solche Orte sind in Hoenn selten,\n"
+	.string "also fanden Forscher einen anderen\l"
+	.string "Weg: Gibt man Nasgnet einen\l"
+	.string "Donnerstein zum Tragen, verstärkt er\l"
+	.string "sein Magnetfeld zur Entwicklung!\p"
+	.string "Woraus Donnersteine wohl bestehen…$"
 
 RustboroCity_PokemonCenter_1F_EventScript_Nurse::
 	setvar VAR_0x800B, LOCALID_NURSE
@@ -48,19 +47,22 @@ RustboroCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 RustboroCity_PokemonCenter_1F_Text_PokemonHavePersonalities:
-	.string "My Pokémon has a Naive nature, and my\n"
-	.string "friend's has a Jolly nature.\p"
-	.string "It's fascinating how Pokémon have\n"
-	.string "personalities!$"
+	.string "Mein Pokémon hat ein NAIVes\n"
+	.string "Wesen und das meines Freundes ein\l"
+	.string "FRÖHLICHes.\p"
+	.string "Es ist faszinierend, dass Pokémon\n"
+	.string "unterschiedliche Persönlichkeiten\l"
+	.string "haben.$"
 
 RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon:
-	.string "Just like people, there are male and\n"
-	.string "female Pokémon.\p"
-	.string "But no one seems to have any idea how\n"
-	.string "they're different.$"
+	.string "Es gibt männliche und weibliche\n"
+	.string "Pokémon.\p"
+	.string "Aber niemand kann sagen, worin der\n"
+	.string "eigentliche Unterschied liegt.$"
 
 RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor:
-	.string "The man next door gave me an HM!\p"
-	.string "I used it to teach my Pokémon how to\n"
-	.string "Cut down skinny trees.$"
+	.string "Der Mann nebenan hat mir eine VM\n"
+	.string "gegeben!\p"
+	.string "Ich habe meinem Pokémon beigebracht,\n"
+	.string "damit kleinere Bäume zu ZERSCHNEIDen.$"
 

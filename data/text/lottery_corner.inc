@@ -1,77 +1,77 @@
 LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket:
-	.string "This is the Pokémon Lottery Corner.\p"
-	.string "All shoppers at our Department Store\n"
-	.string "get to draw a Pokémon Loto Ticket.\p"
-	.string "If the Loto Ticket's number matches\n"
-	.string "the ID number of any of your Pokémon,\l"
-	.string "you will receive a fabulous gift.\p"
-	.string "Would you like to draw a Pokémon\n"
-	.string "Loto Ticket?$"
+	.string "Dies ist die Pokémon-LOTTERIE.\p"
+	.string "Alle Besucher des EINKAUFSZENTRUMs\n"
+	.string "können einen Pokémon-LOTTOSCHEIN\l"
+	.string "ziehen.\p"
+	.string "Wenn die Nummer des LOTTOSCHEINs mit\n"
+	.string "der ID-Nummer eines deiner Pokémon\l"
+	.string "übereinstimmt, gewinnst du einen Preis.\p"
+	.string "Möchtest du einen\n"
+	.string "Pokémon-LOTTOSCHEIN ziehen?$"
 
 LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow:
-	.string "Please come back tomorrow.$"
+	.string "Bitte, komme morgen wieder.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+	.string "Bitte, komm bald wieder.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket:
-	.string "Please pick a Loto Ticket.\n"
+	.string "Bitte zieh einen Lottoschein.\n"
 	.string "…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
 
 LilycoveCity_DepartmentStore_1F_Text_TicketNumberIsXPleaseWait:
-	.string "The Loto Ticket number is {STR_VAR_1}.\p"
-	.string "I need to run a check on this number\n"
-	.string "to see if it matches any of your\l"
-	.string "Pokémon's ID numbers. Please wait.$"
+	.string "Der LOTTOSCHEIN hat die Nummer {STR_VAR_1}.\p"
+	.string "Ich muss diese Nummer jetzt prüfen,\n"
+	.string "um zu sehen, ob sie mit der ID-Nummer\l"
+	.string "eines deiner Pokémon übereinstimmt.$"
 
 LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPartyMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your team's\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "Loto Ticket's number!$"
+	.string "Herzlichen Glückwunsch!\p"
+	.string "Die ID-Nummer deines {STR_VAR_1} im\n"
+	.string "Team stimmt mit der des LOTTO-\l"
+	.string "SCHEINs überein!$"
 
 LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPCMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your PC-boxed\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "Loto Ticket's number!$"
+	.string "Herzlichen Glückwunsch!\p"
+	.string "Die ID-Nummer deines {STR_VAR_1} in\n"
+	.string "der Box des PCs stimmt mit der des\l"
+	.string "LOTTOSCHEINs überein!$"
 
 LilycoveCity_DepartmentStore_1F_Text_NoNumbersMatched:
-	.string "I'm sorry.\n"
-	.string "None of the numbers matched.$"
+	.string "Tut mir Leid.\n"
+	.string "Keine der Nummern stimmt überein.$"
 
 LilycoveCity_DepartmentStore_1F_Text_TwoDigitsMatched:
-	.string "Two digits matched, so you win the\n"
-	.string "third prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Zwei Ziffern stimmen überein,\n"
+	.string "daher bekommst du den dritten Preis!\l"
+	.string "Du gewinnst {STR_VAR_1}!$"
 
 LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched:
-	.string "Three digits matched, so you win the\n"
-	.string "second prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Drei Ziffern stimmen überein,\n"
+	.string "daher bekommst du den zweiten Preis!\l"
+	.string "Du gewinnst {STR_VAR_1}!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched:
-	.string "Four digits matched, so you win the\n"
-	.string "first prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Vier Ziffern stimmen überein,\n"
+	.string "daher bekommst du den ersten Preis!\l"
+	.string "Du gewinnst {STR_VAR_1}!$"
 
 LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched:
-	.string "Oh, my goodness, all five digits\n"
-	.string "matched!\p"
-	.string "You've won the jackpot prize!\n"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "Meine Güte! Alle fünf Ziffern stimmen\n"
+	.string "überein!\p"
+	.string "Du hast den Jackpot geknackt!\n"
+	.string "Du gewinnst {STR_VAR_1}!$"
 
 LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis:
-	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your Bag and\n"
-	.string "let me know.$"
+	.string "Oh, dein BEUTEL ist voll.\p"
+	.string "Bitte schaffe Platz in deinem BEUTEL\n"
+	.string "und komme dann wieder.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding:
 	.string "{PLAYER}?\n"
-	.string "Yes, I've been expecting you.\p"
-	.string "This is the prize we've been holding\n"
-	.string "for you.$"
+	.string "Ja, ich habe dich schon erwartet.\p"
+	.string "Diesen Preis habe ich für dich\n"
+	.string "aufbewahrt.$"
 
 LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2:
-	.string "Please do visit again.$"
+	.string "Bitte, komm bald wieder.$"

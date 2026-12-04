@@ -40,22 +40,23 @@ MossdeepCity_House4_EventScript_Skitty::
 	end
 
 MossdeepCity_House4_Text_BrotherLikesToFindBases:
-	.string "My little brother says he likes to go\n"
-	.string "find people's Secret Bases.$"
+	.string "Mein kleiner Bruder liebt es, die\n"
+	.string "GEHEIMBASEN der anderen zu finden.$"
 
 MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle:
-	.string "My little brother says he likes to\n"
-	.string "visit people's Secret Bases and have\l"
-	.string "Pokémon battles.$"
+	.string "Mein kleiner Bruder sagt, er liebt es,\n"
+	.string "die GEHEIMBASEN der anderen zu finden\l"
+	.string "und Kämpfe mit Pokémon auszutragen.$"
 
 MossdeepCity_House4_Text_YouMadeSecretBaseNearX:
-	.string "Was it you who made a Secret Base\n"
-	.string "near {STR_VAR_1}?$"
+	.string "Hast du dir eine GEHEIMBASIS in\n"
+	.string "{STR_VAR_1} eingerichtet?$"
 
 MossdeepCity_House4_Text_MakeSecretBase:
-	.string "You should make a Secret Base\n"
-	.string "somewhere. I'll go find it!$"
+	.string "Solltest du dir irgendwo eine GEHEIM-\n"
+	.string "BASIS einrichten, werde ich sie sicher\l"
+	.string "finden.$"
 
 MossdeepCity_House4_Text_Skitty:
-	.string "Skitty: Miyaan?$"
+	.string "ENECO: Miayaan?$"
 

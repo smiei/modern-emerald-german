@@ -84,44 +84,45 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "Ahahaha!\p"
-	.string "I'm Phoebe of the Elite Four.\n"
-	.string "I did my training on Mt. Pyre.\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with Ghost-type Pokémon.\p"
-	.string "Yes, the bond I developed with Pokémon\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my Pokémon!$"
+	.string "Ahahahahaha!\p"
+	.string "Ich bin ANTONIA von den TOP VIER.\n"
+	.string "Ich habe am PYROBERG trainiert.\p"
+	.string "Während des Trainings habe ich die\n"
+	.string "Fähigkeit erworben, mit GEIST-Pokémon\l"
+	.string "zu kommunizieren.\p"
+	.string "In der Tat ist das Band zwischen mir und\n"
+	.string "den Pokémon sehr stark.\p"
+	.string "Komm und schau, ob du irgendetwas\n"
+	.string "gegen meine Pokémon ausrichten kannst.$"
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech_DoublesOrSingles:
-	.string "Ahahaha! It's you again!\p"
-	.string "I'm Phoebe of the Elite Four.\n"
-	.string "The bond I developed with my Pokémon\l"
-	.string "has grown even stronger!\p"
-	.string "You may choose between having a\n"
-	.string "Double Battle or a Single Battle.\l"
-	.string "Which one will you choose?$"
+	.string "Ahahaha! Du bist es wieder!\p"
+	.string "Ich bin Antonia von den Top Vier.\n"
+	.string "Das Band zu meinen Pokémon ist noch\l"
+	.string "viel stärker geworden!\p"
+	.string "Du darfst zwischen einem Doppelkampf\n"
+	.string "und einem Einzelkampf wählen.\l"
+	.string "Wofür entscheidest du dich?$"
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech2:
-	.string "Just try and see if you can even\n"
-	.string "inflict damage on my Pokémon.\p"
-	.string "Because it won't be like last time!$"
+	.string "Versuch erst mal, meinen Pokémon\n"
+	.string "überhaupt Schaden zuzufügen!\p"
+	.string "Es wird nicht wie beim letzten Mal!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Oh, verdammt.\n"
+	.string "Aus und vorbei. Verloren.$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat2:
-	.string "Oh, darn…\n"
-	.string "It happened again.$"
+	.string "Oh, verflixt…\n"
+	.string "Schon wieder passiert.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "There's a definite bond between you\n"
-	.string "and your Pokémon, too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+	.string "Das Band zwischen dir und deinen\n"
+	.string "Pokémon ist ebenfalls sehr stark.\p"
+	.string "Das habe ich gar nicht bemerkt, daher\n"
+	.string "konnte ich nur verlieren.\p"
+	.string "Ja, jetzt möchte ich sehen, wie weit\n"
+	.string "dieses Band euch bringt.\p"
+	.string "Geh und betritt den nächsten Raum.$"
 

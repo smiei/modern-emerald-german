@@ -40,20 +40,20 @@ static const u8 sText_Lv[] = _("Lv. ");
 static const u8 sText_ThreeDashes[] = _("---");
 static const u8 sText_FourQuestionMarks[] = _("????");
 static const u8 sText_UnusedEmpty[] = _("");
-static const u8 sText_IsThisTradeOkay[] = _("Is this trade okay?");
-static const u8 sText_Cancel[] = _("Cancel");
-static const u8 sText_ChooseAPkmn[] = _("Choose a Pokémon.");
-static const u8 sText_Summary[] = _("Summary");
-static const u8 sText_Trade[] = _("Trade");
-static const u8 sText_CancelTrade[] = _("Cancel trade?");
+static const u8 sText_IsThisTradeOkay[] = _("Ist dieser Tausch okay?");
+static const u8 sText_Cancel[] = _("Zurück");
+static const u8 sText_ChooseAPkmn[] = _("Wähle ein Pokémon.");
+static const u8 sText_Summary[] = _("Bericht");
+static const u8 sText_Trade[] = _("Tausch");
+static const u8 sText_CancelTrade[] = _("Tausch abbrechen?");
 static const u8 sJPText_PressBButtonToQuit[] = _("Bボタン　で　もどります");
-static const u8 sText_Summary2[] = _("Summary");
-static const u8 sText_Trade2[] = _("Trade");
-static const u8 sText_CommunicationStandby[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}Communication standby…\nPlease wait.");
-static const u8 sText_TheTradeHasBeenCanceled[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}The trade has\nbeen canceled.");
-static const u8 sText_OnlyPkmnForBattle[] = _("That's your only\nPokémon for battle.");
-static const u8 sText_WaitingForYourFriend[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}Waiting for your friend\nto finish…");
-static const u8 sText_YourFriendWantsToTrade[] = _("Your friend wants\nto trade Pokémon.");
+static const u8 sText_Summary2[] = _("Bericht");
+static const u8 sText_Trade2[] = _("Tausch");
+static const u8 sText_CommunicationStandby[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}Verbindungsaufbau…\nBitte warten.");
+static const u8 sText_TheTradeHasBeenCanceled[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}Der Tausch wurde\nabgebrochen.");
+static const u8 sText_OnlyPkmnForBattle[] = _("Das ist dein einziges\nPokémon zum Kämpfen.");
+static const u8 sText_WaitingForYourFriend[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}Warte auf deinen\nFreund…");
+static const u8 sText_YourFriendWantsToTrade[] = _("Dein Freund möchte\nPokémon tauschen.");
 
 static const struct OamData sOamData_MenuText =
 {
@@ -1041,7 +1041,7 @@ static const struct InGameTrade sIngameTrades[] =
 {
     [INGAME_TRADE_SEEDOT] =
     {
-        .nickname = _("Dots"),
+        .nickname = _("Sami"),
         .species = SPECIES_SEEDOT,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {5, 4, 5, 4, 4, 4},
@@ -1051,7 +1051,7 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x84,
         .heldItem = ITEM_CHESTO_BERRY,
         .mailNum = -1,
-        .otName = _("Kobe"),
+        .otName = _("Kleus"),
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_RALTS
@@ -1075,7 +1075,7 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_HORSEA] =
     {
-        .nickname = _("Seasor"),
+        .nickname = _("Seepo"),
         .species = SPECIES_HORSEA,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {5, 4, 4, 4, 5, 4},
@@ -1085,14 +1085,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x7F,
         .heldItem = ITEM_WAVE_MAIL,
         .mailNum = 1,
-        .otName = _("Skylar"),
+        .otName = _("Stefan"),
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_BAGON
     },
     [INGAME_TRADE_MEOWTH] =
     {
-        .nickname = _("Meowow"),
+        .nickname = _("Maumi"),
         .species = SPECIES_MEOWTH,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {4, 5, 4, 5, 4, 4},

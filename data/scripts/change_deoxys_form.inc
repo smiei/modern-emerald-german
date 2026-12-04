@@ -98,39 +98,39 @@ ChangeDeoxysForm_End_Nothing_Happened::
 	end
 
 ChangeDeoxysForm_Text_NormalForm:
-	.string "Looks like a {COLOR RED}normal{COLOR DARK_GRAY} meteorite.\n"
-	.string "It has a rough, dry surface.$"
+	.string "Sieht aus wie ein {COLOR RED}normaler{COLOR DARK_GRAY}\n"
+	.string "Meteorit. Er ist rau und trocken.$"
 
 ChangeDeoxysForm_Text_DefenseForm:
-	.string "Looks like a {COLOR RED}sturdy{COLOR DARK_GRAY} meteorite.\n"
-	.string "Seems unbreakeable, like a diamond.$"
+	.string "Sieht aus wie ein {COLOR RED}robuster{COLOR DARK_GRAY}\n"
+	.string "Meteorit. Hart wie ein Diamant.$"
 
 ChangeDeoxysForm_Text_AttackForm:
-	.string "Looks like a {COLOR RED}powerful{COLOR DARK_GRAY} meteorite.\n"
-	.string "It's hot to the touch.$"
+	.string "Sieht aus wie ein {COLOR RED}kraftvoller{COLOR DARK_GRAY}\n"
+	.string "Meteorit. Er fühlt sich heiß an.$"
 
 ChangeDeoxysForm_Text_SpeedForm:
-	.string "Looks like a {COLOR RED}lightweight{COLOR DARK_GRAY} meteorite.\n"
-	.string "I can lift it very easily!$"
+	.string "Sieht aus wie ein {COLOR RED}leichter{COLOR DARK_GRAY}\n"
+	.string "Meteorit. Ganz leicht anzuheben!$"
 
 ChangeDeoxysForm_Text_Beginning:
-	.string "Deoxys reacted to the it!$"
+	.string "Deoxys reagiert darauf!$"
 
 ChangeDeoxysForm_Text_End:
-	.string "I should get going.$"
+	.string "Ich sollte weitergehen.$"
 
 ChangeDeoxysForm_Text_End_Wrong_Pokemon:
-	.string "My Pokémon enjoyed touching the\n"
-	.string "meteorite more than I expected!\p"
-	.string "But nothing happened…\n"
-	.string "I should get going.$"
+	.string "Mein Pokémon mochte den Meteoriten\n"
+	.string "mehr als gedacht!\p"
+	.string "Doch nichts ist passiert…\n"
+	.string "Ich sollte weitergehen.$"
 
 ChangeDeoxysForm_Text_Select:
-	.string "Should I let Deoxys touch\n"
-	.string "the meteorite?$"
+	.string "Soll Deoxys den Meteoriten\n"
+	.string "berühren?$"
 
 ChangeDeoxysForm_Text_Success:
-	.string "Something has happened to Deoxys!$"
+	.string "Mit Deoxys ist etwas geschehen!$"
 
 ChangeDeoxysForm_Movement:
 	emote_question_mark

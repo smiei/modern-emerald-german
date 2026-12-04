@@ -47,12 +47,12 @@ NewMauville_Entrance_EventScript_DontOpenDoor::
 	end
 
 NewMauville_Entrance_Text_DoorIsLocked:
-	.string "The door is locked.$"
+	.string "Die Tür ist geschlossen.$"
 
 NewMauville_Entrance_Text_UseBasementKey:
-	.string "Use the Basement Key?$"
+	.string "Den KELLERÖFFNER benutzen?$"
 
 NewMauville_Entrance_Text_UsedBasementKey:
-	.string "{PLAYER} used the Basement Key.\p"
-	.string "The door opened!$"
+	.string "{PLAYER} benutzt den KELLERÖFFNER.\p"
+	.string "Die Tür öffnet sich.$"
 

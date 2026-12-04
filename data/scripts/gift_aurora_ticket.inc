@@ -35,23 +35,23 @@ AuroraTicket_Obtained:
 	end
 
 sText_AuroraTicketForYou:
-	.string "Thank you for using the Mystery\n"
-	.string "Gift System.\p"
-	.string "You must be {PLAYER}.\n"
-	.string "There is a ticket here for you.$"
+	.string "Vielen Dank, dass du das Geheim-\n"
+	.string "geschehen-System nutzt.\p"
+	.string "Du bist sicher {PLAYER}.\n"
+	.string "Hier liegt ein Ticket für dich bereit.$"
 
 sText_AuroraTicketUseAtPort:
-	.string "It appears to be for use at the\n"
-	.string "Lilycove City port.\p"
-	.string "Why not give it a try and see what\n"
-	.string "it is about?$"
+	.string "Es scheint für den Hafen von\n"
+	.string "Seegrasulb City bestimmt zu sein.\p"
+	.string "Probier es doch mal aus und schau,\n"
+	.string "was es damit auf sich hat!$"
 
 sText_AuroraTicketThankYou:
-	.string "Thank you for using the Mystery\n"
-	.string "Gift System.$"
+	.string "Vielen Dank, dass du das Geheim-\n"
+	.string "geschehen-System nutzt.$"
 
 sText_AuroraTicketBagFull:
-	.string "Oh, I'm sorry, {PLAYER}.\n"
-	.string "Your Bag's Key Items Pocket is full.\p"
-	.string "Please store something on your PC,\n"
-	.string "then come back for this.$"
+	.string "Oh, tut mir Leid, {PLAYER}.\n"
+	.string "Deine Basis-Items-Tasche ist voll.\p"
+	.string "Lagere bitte etwas auf deinem PC\n"
+	.string "und komm dann wieder.$"

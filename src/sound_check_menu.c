@@ -258,11 +258,11 @@ void CB2_StartSoundCheckMenu(void)
 
 static void Task_InitSoundCheckMenu_CreateWindows(u8 taskId) // SanitizeDayCareMailForRuby
 {
-    const u8 soundcheckStr[] = _("Sound Test{CLEAR_TO 120}A: Play  B: Exit");
-    const u8 bgmStr[] = _("Music");
-    const u8 seStr[] = _("Sound Effects");
-    const u8 upDownStr[] = _("{LEFT_ARROW}Prev {RIGHT_ARROW}Next");
-    const u8 driverStr[] = _("R: Cry Test");
+    const u8 soundcheckStr[] = _("Sound-Test{CLEAR_TO 120}A: Start B: Ende");
+    const u8 bgmStr[] = _("Musik");
+    const u8 seStr[] = _("Soundeffekte");
+    const u8 upDownStr[] = _("{LEFT_ARROW}Zur. {RIGHT_ARROW}Vor");
+    const u8 driverStr[] = _("R: Ruf-Test");
 
     if (!gPaletteFade.active)
     {
@@ -527,19 +527,19 @@ static void Task_DrawSubmenu(u8 taskId) // sub_080E89EC
 
 static void Task_DrawDriverTestMenu(u8 taskId) // sub_080E8AA0
 {
-    const u8 bbackStr[] = _("B Button: Back");
-    const u8 aplayStr[] = _("A Button: Play");
-    const u8 voiceStr[] = _("Voice…………");
-    const u8 volumeStr[] = _("Volume………");
-    const u8 panpotStr[] = _("Panpot………");
-    const u8 pitchStr[] = _("Pitch…………");
-    const u8 lengthStr[] = _("Length………");
-    const u8 releaseStr[] = _("Release……");
-    const u8 progressStr[] = _("Progress…");
+    const u8 bbackStr[] = _("B-Knopf: Zurück");
+    const u8 aplayStr[] = _("A-Knopf: Start");
+    const u8 voiceStr[] = _("Stimme………");
+    const u8 volumeStr[] = _("Lautst.……");
+    const u8 panpotStr[] = _("Balance……");
+    const u8 pitchStr[] = _("Tonhöhe……");
+    const u8 lengthStr[] = _("Länge…………");
+    const u8 releaseStr[] = _("Ausklang…");
+    const u8 progressStr[] = _("Verlauf……");
     const u8 chorusStr[] = _("Chorus………");
-    const u8 priorityStr[] = _("Priority…");
-    const u8 playingStr[] = _("Playing");
-    const u8 reverseStr[] = _("Reverse");
+    const u8 priorityStr[] = _("Priorität");
+    const u8 playingStr[] = _("Läuft");
+    const u8 reverseStr[] = _("Rückw.");
     const u8 stereoStr[] = _("Stereo");
 
     SetStandardWindowBorderStyle(WIN_INFO, FALSE);
@@ -787,8 +787,8 @@ static const s8 gUnknown_08566E58[5] = { 0x3F, 0x00, 0xC0, 0x7F, 0x80 };
 
 static void Task_DrawPanTestMenu(u8 taskId) // sub_080E91E4
 {
-    const u8 seStr[] = _("Sound Effect");
-    const u8 panStr[] = _("Pan");
+    const u8 seStr[] = _("Soundeffekt");
+    const u8 panStr[] = _("Balance");
 
     AddTextPrinterParameterized(WIN_INFO, 2, seStr, 10, 14, TEXT_SKIP_DRAW, NULL);
     AddTextPrinterParameterized(WIN_INFO, 2, panStr, 10, 28, TEXT_SKIP_DRAW, NULL);

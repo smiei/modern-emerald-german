@@ -18,12 +18,12 @@ EverGrandeCity_PokemonLeague_1F_AncientPower::
 	end
 
 EverGrandeCity_PokemonLeague_1F_AncientPower_Text:
-	.string "There are three Pokémon that\n"
-	.string "evolve using a certain Move.\p"
-	.string "They are Yanma, Piloswine and Tangela.\p"
-	.string "Now… the move… I don't remember\n"
-	.string "exactly… Something about an\l"
-	.string "Ancient Move…$"
+	.string "Es gibt drei Pokémon, die sich mit\n"
+	.string "einer bestimmten Attacke entwickeln.\p"
+	.string "Das sind Yanma, Keifel und Tangela.\p"
+	.string "Und… die Attacke… Ich weiß es nicht\n"
+	.string "mehr genau… Etwas mit einer\l"
+	.string "antiken Kraft…$"
 
 EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor::
 	setobjectxyperm LOCALID_GUARD_1, 9, 2
@@ -138,18 +138,18 @@ EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay:
 	step_end
 
 EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
-	.string "Beyond this point, only those Trainers\n"
-	.string "who have collected all the Gym Badges\l"
-	.string "are permitted to enter.\p"
-	.string "Trainer, let us confirm that you have\n"
-	.string "all the Gym Badges.$"
+	.string "Ab hier haben nur die TRAINER, die alle\n"
+	.string "ORDEN der ARENen erhalten haben,\l"
+	.string "Zutritt.\p"
+	.string "TRAINER, lass uns sicherstellen, dass\n"
+	.string "du auch alle ORDEN hast.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
-	.string "You haven't obtained all the Badges.\p"
-	.string "If you're bound for the Pokémon\n"
-	.string "League, you must return with them.$"
+	.string "Du hast noch nicht alle ORDEN erhalten.\p"
+	.string "Wenn du zur Pokémon LIGA willst,\n"
+	.string "musst du alle ORDEN vorweisen können.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
-	.string "Trainer! Believe in yourself and your\n"
-	.string "Pokémon, and go forth!$"
+	.string "TRAINER! Glaube an dich und deine\n"
+	.string "Pokémon und gehe weiter!$"
 

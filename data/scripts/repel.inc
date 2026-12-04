@@ -24,8 +24,8 @@ EventScript_RepelWoreOff_End:
 	end
 
 Text_RepelWoreOff:
-	.string "Repel's effect wore off…$"
+	.string "Die Wirkung von Schutz ist vorbei…$"
 
 Text_RepelWoreOff_UseAnother:
-	.string "Repel's effect wore off…\n"
-	.string "Use another?$"
+	.string "Die Wirkung von Schutz ist vorbei…\n"
+	.string "Noch einen einsetzen?$"

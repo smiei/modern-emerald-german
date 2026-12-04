@@ -384,87 +384,89 @@ OldaleTown_Movement_ReturnToOriginalPosition:
 	step_end
 
 OldaleTown_Text_SavingMyProgress:
-	.string "I want to take a rest, so I'm saving my\n"
-	.string "progress.$"
+	.string "Ich möchte eine Pause einlegen, daher\n"
+	.string "speichere ich mein Spiel.$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
 	.string "Hi!\n"
-	.string "I work at a Pokémon Mart.\p"
-	.string "Can I get you to come with me?$"
+	.string "Ich arbeite in einem PKMN-SUPERMARKT.\p"
+	.string "Kommst du bitte einmal mit mir?$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
-	.string "This is a Pokémon Mart.\n"
-	.string "Just look for our blue roof.\p"
-	.string "We sell a variety of goods including\n"
-	.string "Poké Balls for catching Pokémon.\p"
-	.string "Here, I'd like you to have this as\n"
-	.string "a promotional item.$"
+	.string "Dies ist ein PKMN-SUPERMARKT.\n"
+	.string "Er ist an dem blauen Dach erkennbar.\p"
+	.string "Wir verkaufen eine Menge nützlicher\n"
+	.string "Dinge, wie POKéBÄLLe, mit denen man\l"
+	.string "Pokémon fängt.\p"
+	.string "Hier, dies ist ein Item, quasi als Werbe-\n"
+	.string "geschenk für dich.$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "A Potion can be used anytime, so it's\n"
-	.string "even more useful than a Pokémon Center\l"
-	.string "in certain situations.$"
+	.string "Ein TRANK kann zu jeder Zeit eingesetzt\n"
+	.string "werden, daher ist er in manchen\l"
+	.string "Situationen wertvoller als ein Pokémon-\l"
+	.string "CENTER.$"
 
 OldaleTown_Text_WaitDontComeInHere:
-	.string "Aaaaah! Wait!\n"
-	.string "Please don't come in here.\p"
-	.string "I just discovered the footprints of\n"
-	.string "a rare Pokémon!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+	.string "Aaaah! Warte!\n"
+	.string "Bitte nicht dort entlang laufen!\p"
+	.string "Ich habe dort die Fußspuren eines\n"
+	.string "seltenen Pokémon gesehen!\p"
+	.string "Warte, bis ich fertig bin, sie\n"
+	.string "abzuzeichnen, okay?$"
 
 OldaleTown_Text_DiscoveredFootprints:
-	.string "I just discovered the footprints of\n"
-	.string "a rare Pokémon!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+	.string "Ich habe dort die Fußspuren eines\n"
+	.string "seltenen Pokémon gesehen!\p"
+	.string "Warte, bis ich fertig bin, sie\n"
+	.string "abzuzeichnen, okay?$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
-	.string "I finished sketching the footprints of\n"
-	.string "a rare Pokémon.\p"
-	.string "But it turns out they were only my\n"
-	.string "own footprints…$"
+	.string "Ich habe die Fußspuren eines seltenen\n"
+	.string "Pokémon abgezeichnet.\p"
+	.string "Aber hinterher habe ich festgestellt,\n"
+	.string "dass es meine eigenen Spuren waren…$"
 
 OldaleTown_Text_MayLetsGoBack:
 	.string "{RIVAL}: {PLAYER}{KUN}!\n"
-	.string "Over here!\l"
-	.string "Let's hurry home!$"
+	.string "Hier drüben!\l"
+	.string "Schnell, gehen wir nach Hause!$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "{RIVAL}: I'm heading back to my dad's\n"
-	.string "Lab now.\l"
-	.string "{PLAYER}, you should hustle back, too.$"
+	.string "{RIVAL}: Ich gehe jetzt zurück in\n"
+	.string "Papas Labor.\l"
+	.string "{PLAYER}, beeil dich besser auch.$"
 
 OldaleTown_Text_TownSign:
-	.string "Oldale Town\n"
-	.string "“Where things start off scarce.”$"
+	.string "ROSALTSTADT\n"
+	.string "“Wo Dinge selten ihren Anfang nehmen.”$"
 
 OldaleTown_Text_InfiniteItems1:
-	.string "Hey! I got some really good items from\n"
-	.string "a really strange guy. They are…\p"
-	.string "An Infinite Repel, a Box filled with\n"
-	.string "Rare Candies, and a Healing Heart to\l"
-	.string "heal your {PKMN} party infinitely!\p"
-	.string "Plus the brand new Portable PC!\n"
-	.string "Access your PC everywhere!\p"
-	.string "But that's not all! If you accept all\n"
-	.string "these gifts, you'll be able to Edit\l"
-	.string "IVs and EVs from the Party Menu!\p"
-	.string "Isn't that convenient?\n"
-	.string "Are you interested in them?$"
+	.string "Hey! Ich habe echt tolle Items von\n"
+	.string "einem seltsamen Kerl bekommen…\p"
+	.string "Einen Endlos-Schutz, eine Box voller\n"
+	.string "Sonderbonbons und ein Heilherz, um\l"
+	.string "dein {PKMN}-Team endlos zu heilen!\p"
+	.string "Dazu den brandneuen Tragbaren PC!\n"
+	.string "Greife überall auf deinen PC zu!\p"
+	.string "Und das ist nicht alles! Nimmst du\n"
+	.string "diese Geschenke an, kannst du DVs und\l"
+	.string "EVs direkt im Team-Menü ändern!\p"
+	.string "Ist das nicht praktisch?\n"
+	.string "Hast du Interesse daran?$"
 
 OldaleTown_Text_InfiniteItems2:
-	.string "Hmm… Obtaining and using these items\n"
-	.string "is considered cheating…\p"
-	.string "Are you sure you want them?$"
+	.string "Hmm… Diese Items anzunehmen und zu\n"
+	.string "nutzen gilt als Cheaten…\p"
+	.string "Willst du sie wirklich haben?$"
 
 OldaleTown_Text_InfiniteItems3:
-	.string "Do you really want them?\n"
-	.string "Just making sure…\p"
-	.string "You cannot throw them away.$"
+	.string "Willst du sie wirklich?\n"
+	.string "Ich frage nur zur Sicherheit…\p"
+	.string "Du kannst sie nicht wegwerfen.$"
 
 OldaleTown_Text_InfiniteItems4:
-	.string "Cheat at your own responsibility!$"
+	.string "Cheaten auf eigene Gefahr!$"
 
 OldaleTown_Text_InfiniteItemsNo:
 	.string "Okay!$"

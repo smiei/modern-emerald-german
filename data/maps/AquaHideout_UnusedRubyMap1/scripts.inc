@@ -180,23 +180,23 @@ AquaHideout_UnusedRubyMap1_EventScript_DusknoirButtonNo::
 	end
 
 AquaHideout_UnusedRubyMap1_EventScript_DusknoirButtonText:
-	.string "There should be a button\n"
-	.string "around here…\p"
+	.string "Hier irgendwo müsste ein Knopf\n"
+	.string "sein…\p"
 	.string "…\l"
 	.string "…\p"
 	.string "Oh!\n"
-	.string "There it is!\p"
-	.string "Should I press it?$"
+	.string "Da ist er ja!\p"
+	.string "Soll ich ihn drücken?$"
 
 AquaHideout_UnusedRubyMap1_EventScript_DusknoirButtonText2:
-	.string "You tried pressing\n"
-	.string "the button…\p"
-	.string "But a cold hand started\n"
-	.string "touching you!\p"
-	.string "Its grip is very strong!$"
+	.string "Du hast versucht, den Knopf\n"
+	.string "zu drücken…\p"
+	.string "Doch plötzlich berührte dich\n"
+	.string "eine eiskalte Hand!\p"
+	.string "Ihr Griff ist extrem stark!$"
 
 AquaHideout_UnusedRubyMap1_EventScript_DusknoirButtonText3::
-	.string "The button has been pressed.$"
+	.string "Der Knopf wurde gedrückt.$"
 
 AquaHideout_UnusedRubyMap1_Movement:
 	step_end

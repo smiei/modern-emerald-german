@@ -1,56 +1,54 @@
 gText_WouldYouLikeToRestYourPkmn::
-	.string "Hello, and welcome to\n"
-	.string "the Pokémon Center.\p"
-	.string "We restore your tired Pokémon\n"
-	.string "to full health.\p"
-	.string "Would you like to rest your Pokémon?$"
+	.string "Willkommen im Pokémon-CENTER!\p"
+	.string "Wir heilen deine Pokémon und\n"
+	.string "machen sie wieder fit.\p"
+	.string "O.K. Wir benötigen deine Pokémon.$"
 
 gText_IllTakeYourPkmn::
-	.string "Okay, I'll take your Pokémon\n"
-	.string "for a few seconds.$"
+	.string "Okay, ich nehme deine Pokémon für einen\n"
+	.string "Moment in meine Obhut.$"
 
 gText_RestoredPkmnToFullHealth::
-	.string "Thank you for waiting.\p"
-	.string "We've restored your Pokémon\n"
-	.string "to full health.$"
+	.string "Danke!\p"
+	.string "Deine Pokémon sind wieder topfit!$"
 
 gText_WeHopeToSeeYouAgain::
-	.string "We hope to see you again!$"
+	.string "Komm bald wieder!$"
 
 gText_WelcomeCutShort::
-	.string "Hello, and welcome to\n"
-	.string "the Pokémon Center.\p"
-	.string "We restore your tired Pokémon\n"
-	.string "to full health.\p"
-	.string "Would you like to…$"
+	.string "Willkommen im Pokémon-CENTER!\p"
+	.string "Wir heilen deine Pokémon und\n"
+	.string "machen sie wieder fit.\p"
+	.string "O.K. Wir benötigen deine Pokémon.$"
 
 gText_NoticesGoldCard::
-	.string "Th-that card…\n"
-	.string "Could it be… The Gold Card?!\p"
-	.string "Oh, the gold color is brilliant!\n"
-	.string "The four stars seem to sparkle!\p"
-	.string "I've seen several Trainers with\n"
-	.string "a Silver Card before, but, {PLAYER},\l"
-	.string "you're the first Trainer I've ever\l"
-	.string "seen with a Gold Card!\p"
-	.string "Okay, {PLAYER}, please allow me\n"
-	.string "the honor of resting your Pokémon!$"
+	.string "Di-dieser Pass…\n"
+	.string "Ist das der… GOLDPASS?!?\p"
+	.string "Diese goldene Farbe ist brillant!\n"
+	.string "Die vier Sterne funkeln richtig!\p"
+	.string "Ich habe schon viele TRAINER mit einem\n"
+	.string "SILBERPASS gesehen, aber, {PLAYER},\l"
+	.string "du bist der erste TRAINER mit einem\l"
+	.string "GOLDPASS!\p"
+	.string "Okay, {PLAYER}, bitte gib mir die Ehre,\n"
+	.string "mich um deine Pokémon kümmern\l"
+	.string "zu dürfen!$"
 
 gText_YouWantTheUsual::
-	.string "I'm delighted to see you, {PLAYER}!\n"
-	.string "You want the usual, am I right?$"
+	.string "Ich freue mich, dich zu sehen, {PLAYER}!\n"
+	.string "Das Übliche, nicht wahr?$"
 
 gText_IllTakeYourPkmn2::
-	.string "Okay, I'll take your Pokémon\n"
-	.string "for a few seconds.$"
+	.string "Okay, ich nehme deine Pokémon für einen\n"
+	.string "Moment in meine Obhut.$"
 
 gText_ThankYouForWaiting::
-	.string "Thank you for waiting.$"
+	.string "Danke!$"
 
 gText_WeHopeToSeeYouAgain2::
-	.string "We hope to see you again!$"
+	.string "Komm bald wieder!$"
 
 gText_PkmnCenterChallenge_NoVisitsLeft:: @ tx_difficulty_challenge
-    .string "Sorry, but you are playing with\n"
-    .string "the Pokécenter challenge!\p"
-    .string "Good luck!{PAUSE_UNTIL_PRESS}$"
+	.string "Tut mir Leid, aber du spielst mit\n"
+	.string "der PokéCenter-Herausforderung!\p"
+	.string "Viel Glück!{PAUSE_UNTIL_PRESS}$"

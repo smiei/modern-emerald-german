@@ -494,146 +494,151 @@ BattleFrontier_BattleArenaBattleRoom_Movement_GretaWalkBackToCenter:
 	step_end
 
 BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward:
-	.string "Referee: Trainer {PLAYER}!\n"
-	.string "Step forward, please!$"
+	.string "REFEREE: TRAINER {PLAYER}!\n"
+	.string "Bitte tritt vor!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward:
-	.string "Referee: Trainer {STR_VAR_1}!\n"
-	.string "Step forward, please!$"
+	.string "REFEREE: TRAINER {STR_VAR_1}!\n"
+	.string "Bitte tritt vor!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin:
-	.string "Referee: Set KO Tourney!\n"
-	.string "Begin!$"
+	.string "REFEREE: K.O.-Teamturnier!\n"
+	.string "Lasst es beginnen!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer:
-	.string "Referee: The winner is {PLAYER}!$"
+	.string "REFEREE: Der Sieger heißt {PLAYER}!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent:
-	.string "Referee: The winner is {STR_VAR_1}!$"
+	.string "REFEREE: Der Sieger heißt\n"
+	.string "{STR_VAR_1}!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored:
-	.string "Your Pokémon will be restored to\n"
-	.string "full health.$"
+	.string "Deine Pokémon werden wieder topfit!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "Next up, your second opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "Dein zweiter Gegner erwartet dich!\n"
+	.string "Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "Next up, your third opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "Dein dritter Gegner wartet auf dich!\n"
+	.string "Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent:
-	.string "Next up, your fourth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "Dein vierter Gegner wartet schon!\n"
+	.string "Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent:
-	.string "Next up, your fifth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "Dein fünfter Gegner erwartet dich\n"
+	.string "schon! Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent:
-	.string "Next up, your sixth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "Dein sechster Gegner wartet schon!\n"
+	.string "Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent:
-	.string "Next up, your seventh opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "Dein siebter und letzter Gegner wartet!\n"
+	.string "Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown:
-	.string "Would you like to save the game and\n"
-	.string "shut down now?$"
+	.string "Möchtest du das Spiel speichern und\n"
+	.string "beenden?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge:
-	.string "Would you like to retire from your\n"
-	.string "Set KO Tourney challenge?$"
+	.string "Möchtest du dich aus dem K.O.-\n"
+	.string "Teamturnier zurückziehen?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait:
-	.string "I am saving your game data.\n"
-	.string "Please wait.$"
+	.string "Ich speichere deine Daten. Bitte hab\n"
+	.string "einen Moment Geduld.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle:
-	.string "Would you like to record your last\n"
-	.string "battle on your Frontier Pass?$"
+	.string "Möchtest du deinen letzten Kampf\n"
+	.string "im KAMPFZONENPASS eintragen lassen?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon:
-	.string "My dear challenger!\p"
-	.string "Your skill level is truly astounding!\p"
-	.string "We now would like you to face our\n"
-	.string "leader, the Arena Tycoon!$"
+	.string "Verehrter Herausforderer!\p"
+	.string "Deine Fähigkeiten sind einfach\n"
+	.string "atemberaubend!\p"
+	.string "Wir möchten dir nun unseren\n"
+	.string "RINGMEISTER vorstellen!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon:
-	.string "A battle with the Arena Tycoon!\n"
-	.string "Are you prepared?$"
+	.string "Ein Kampf gegen den RINGMEISTER!!!\n"
+	.string "Bist du bereit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta:
-	.string "Referee: The Arena Tycoon!\n"
-	.string "Make way for Greta!$"
+	.string "REFEREE: Der RINGMEISTER!!!\n"
+	.string "Macht Platz für GRETA!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger:
-	.string "Greta: Hey!\n"
-	.string "Howdy!\p"
-	.string "…Wait, are you the challenger?$"
+	.string "GRETA: Hey!\n"
+	.string "Wie geht's?\p"
+	.string "Warte mal… Bist du mein\n"
+	.string "Herausforderer?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight:
-	.string "Is that right? Hmm…\n"
+	.string "Wirklich? Hm…\n"
 	.string "Hmhm…$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy:
-	.string "I don't know how to say it, but…\n"
-	.string "To put it bluntly, you look pretty weak.\l"
-	.string "Are you sure you're up for me?\p"
-	.string "Hmm…\p"
-	.string "Well, all right!\n"
-	.string "We'll take things easy to start with!$"
+	.string "Wie soll ich sagen…\n"
+	.string "Ich bin mal direkt: Du machst einen\l"
+	.string "ziemlich schwachen Eindruck!\p"
+	.string "Du willst wirklich gegen mich antreten?\n"
+	.string "Hmmm…\p"
+	.string "Okay, na gut!\n"
+	.string "Wir können es ja langsam angehen.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle:
-	.string "Okay! Let's see you ignite my passion\n"
-	.string "for battle!$"
+	.string "Okay! Dann entfache in mir die\n"
+	.string "Leidenschaft für den Kampf!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll:
-	.string "Greta: Ow, wait a second!\n"
-	.string "You are tough after all!\p"
-	.string "I like you!\n"
-	.string "Let's see your Frontier Pass.$"
+	.string "GRETA: Uh, warte mal!!!\n"
+	.string "Du bist doch ganz schön stark!\p"
+	.string "Ich mag dich!\n"
+	.string "Zeig mir mal deinen KAMPFZONENPASS.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol:
-	.string "The Guts Symbol was embossed on\n"
-	.string "the Frontier Pass!$"
+	.string "Das GROBSYMBOL wurde dem KAMPF-\n"
+	.string "ZONENPASS hinzugefügt!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime:
 	.string "Hmm…\p"
-	.string "It's going to be fun the next time!\n"
-	.string "I'm looking forward to it!$"
+	.string "Nächstes Mal haben wir noch mehr Spaß!\n"
+	.string "Ich freue mich schon darauf!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain:
-	.string "Greta: Hey! Howdy!\n"
-	.string "You finally won your way up to me!\p"
-	.string "I was getting worried waiting for you!\n"
-	.string "I was really looking forward to seeing\l"
-	.string "you again!$"
+	.string "GRETA: Hey! Wie geht's?\n"
+	.string "Du hast es doch bis hierher geschafft!\p"
+	.string "Ich habe mir schon Sorgen gemacht!\n"
+	.string "Ich hatte mich doch so darauf gefreut,\l"
+	.string "dich wiederzusehen!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady:
-	.string "… … …\n"
-	.string "So, are you ready?$"
+	.string "………\n"
+	.string "Bist du so weit?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort:
-	.string "I won't allow a halfhearted effort!\n"
-	.string "Be ready for a thrashing!$"
+	.string "Halbherzigkeit kann ich nicht erlauben!\n"
+	.string "Mach dich auf was gefasst!!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted:
-	.string "Come on, Referee!\n"
-	.string "Let's get this started!$"
+	.string "Komm schon, REFEREE!\n"
+	.string "Lass uns endlich anfangen!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway:
-	.string "Greta: Gaaah! Blown away!\n"
-	.string "Let's see your Frontier Pass!$"
+	.string "GRETA: Aaargh! Hinweggefegt!\n"
+	.string "Zeig mir deinen KAMPFZONENPASS.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine:
-	.string "The Guts Symbol took on\n"
-	.string "a golden shine!$"
+	.string "Das GROBSYMBOL erscheint in einem\n"
+	.string "goldenen Glanz!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose:
-	.string "Arrrgh!\n"
-	.string "This is so infuriating!\p"
-	.string "If we ever battle again, I won't lose!\n"
-	.string "Don't you forget it! Bye-bye!$"
+	.string "Aaargh!\n"
+	.string "Das macht mich echt stinkwütend!\p"
+	.string "Sollten wir wieder gegeneinander\n"
+	.string "kämpfen, werde ich mit Sicherheit\l"
+	.string "gewinnen!\p"
+	.string "Vergiss das nicht! Mach's gut!$"

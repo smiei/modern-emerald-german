@@ -14,13 +14,14 @@ FortreeCity_PokemonCenter_1F_RhyperiorEvo::
 	end
 
 FortreeCity_PokemonCenter_1F_RhyperiorEvo_Text:
-	.string "Rhydon evolves when traded, but\n"
-	.string "only if it holds a special item.\p"
-	.string "Which one, you ask?\p"
-	.string "Hmm… My memory isn’t what it\n"
-	.string "used to be… It was a Hard…\l"
-	.string "Hard… Oh dear.\p"
-	.string "I just can’t recall. Sorry.$"
+	.string "Rizeros entwickelt sich beim Tausch,\n"
+	.string "aber nur, wenn es ein bestimmtes Item\l"
+	.string "trägt.\p"
+	.string "Welches, fragst du?\p"
+	.string "Hmm… Mein Gedächtnis ist nicht mehr\n"
+	.string "das beste… Es war ein Granit…\l"
+	.string "Granit… Ach herrje.\p"
+	.string "Es fällt mir nicht ein. Tut mir leid.$"
 
 FortreeCity_PokemonCenter_1F_EventScript_Nurse::
 	setvar VAR_0x800B, LOCALID_NURSE
@@ -43,28 +44,32 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
-	.string "Listen, kid, are you working\n"
-	.string "on a Pokédex?\p"
-	.string "Hmm… Go to the Safari Zone.\n"
-	.string "That's my suggestion.$"
+	.string "Na, Kindchen, arbeitest du an einem\n"
+	.string "Pokédex?\p"
+	.string "Hmm… Ich an deiner Stelle würde mal\n"
+	.string "die SAFARI-ZONE auf der ROUTE 121\l"
+	.string "besuchen.$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
-	.string "Have you done anything at\n"
-	.string "the Record Corner?\p"
-	.string "It's pretty neat. It mixes and matches\n"
-	.string "the records of Trainers.\p"
-	.string "I don't know quite how it works,\n"
-	.string "but it's cool. It's exciting, even!$"
+	.string "Hast du schon mal eine\n"
+	.string "STATISTIK geTAUSCHt?\p"
+	.string "Sehr nützliche Einrichtung! Die Erfolge\n"
+	.string "eines jeden TRAINERs werden dort ge-\l"
+	.string "speichert und miteinander verglichen.\p"
+	.string "Ich weiß zwar nicht, wie das passiert,\n"
+	.string "aber es ist einfach irre. Und aufregend!$"
 
 FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav:
-	.string "Oh, wow, you have a Pokénav!\n"
-	.string "And it's just like mine!\p"
-	.string "Do you know about Pokénav's\n"
-	.string "Match Call system?\p"
-	.string "Access it, and you can chat with\n"
-	.string "registered Trainers anytime.\p"
-	.string "It also shows you which Trainers\n"
-	.string "want a rematch with you.\p"
-	.string "It's really nifty! Those Devon guys\n"
-	.string "sure know what they're doing!$"
+	.string "Hey, du hast einen PokéNav!\n"
+	.string "Ich habe auch so einen.\p"
+	.string "Kennst du schon das TRAINER/RUF-\n"
+	.string "System des PokéNavs?\p"
+	.string "Wenn du das in Betrieb nimmst, kannst\n"
+	.string "du jederzeit mit den registrierten\l"
+	.string "TRAINERn sprechen.\p"
+	.string "Außerdem kannst du sehen, welche\n"
+	.string "TRAINER erneut gegen dich antreten\l"
+	.string "möchten.\p"
+	.string "Ist das nicht einfach super?\n"
+	.string "Das muss man DEVON wirklich lassen!$"
 

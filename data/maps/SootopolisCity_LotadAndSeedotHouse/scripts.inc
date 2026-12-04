@@ -108,98 +108,98 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Do you know the Pokémon Seedot?\n"
-	.string "It's hardly ever seen in Sootopolis.\p"
-	.string "Anyway, I love big Seedot.\n"
-	.string "The bigger the better.\p"
-	.string "But my younger brother, he says that\n"
-	.string "Lotad is bigger.\p"
-	.string "That's silly.\n"
-	.string "Seedot has to be bigger than that!\p"
-	.string "Huh? Do you have a Seedot with you?\n"
-	.string "P-p-please, show me!$"
+	.string "Kennst du das Pokémon SAMURZEL?\n"
+	.string "In XENEROVILLE wird es kaum gesehen.\p"
+	.string "Aber ich liebe große SAMURZEL.\n"
+	.string "Je größer, desto besser.\p"
+	.string "Aber mein jüngerer Bruder sagt, dass\n"
+	.string "LOTURZEL größer ist.\p"
+	.string "Verrückt! SAMURZEL muss einfach\n"
+	.string "größer sein!\p"
+	.string "Wie? Du hast ein SAMURZEL dabei???\n"
+	.string "B-b-bitte zeig es mir!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
 	.string "{STR_VAR_2} {STR_VAR_1}!\n"
-	.string "Oh, my gosh, this is a big one!\p"
-	.string "It might even beat the big Lotad\n"
-	.string "my younger brother saw!\p"
-	.string "Thanks for showing me.\n"
-	.string "This is my thanks!$"
+	.string "Meine Güte, ist das groß!\p"
+	.string "Es könnte sogar größer sein als das\n"
+	.string "Loturzel, das mein kleiner Bruder sah!\p"
+	.string "Danke fürs Zeigen.\n"
+	.string "Hier, als Dankeschön!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1:
-	.string "{PLAYER} received a Potion.$"
+	.string "{PLAYER} received a POTION.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
-	.string "Hunh?\n"
-	.string "Your Bag is crammed full.$"
+	.string "Huups, dein BEUTEL ist voll.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
-	.string "{STR_VAR_2} {STR_VAR_1}, is it?\p"
-	.string "Hmm… I've seen a bigger Seedot\n"
-	.string "than this one.$"
+	.string "{STR_VAR_2} {STR_VAR_1}, ja?\p"
+	.string "Hmm… Ich habe schon ein größeres\n"
+	.string "Samurzel als dieses gesehen.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
-	.string "Oh, now this is quite something…\n"
-	.string "But it's not a Seedot!$"
+	.string "Na, das ist doch schon ganz ordentlich…\n"
+	.string "Aber das ist kein SAMURZEL!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "You don't have a big Seedot?\n"
-	.string "That's too bad…\p"
-	.string "If you get a big Seedot, please\n"
-	.string "come show me.$"
+	.string "Du hast gar kein großes SAMURZEL?\n"
+	.string "Och, wie schade…\p"
+	.string "Wenn du ein großes SAMURZEL hast,\n"
+	.string "dann komm bitte wieder und zeig es mir.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
-	.string "The biggest Seedot in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3}-{STR_VAR_1} giant!\p"
-	.string "A Seedot bigger than a Lotad\n"
-	.string "always wanted!$"
+	.string "Das größte Samurzel aller Zeiten!\n"
+	.string "{STR_VAR_2}s {STR_VAR_3}-{STR_VAR_1}-Riese!\p"
+	.string "Gesucht: Ein Samurzel, das größer\n"
+	.string "ist als ein Loturzel!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "Do you know the Pokémon Lotad?\n"
-	.string "It's rarely seen in Sootopolis.\p"
-	.string "I love, I mean love, big Lotad!\p"
-	.string "My big brother says that Seedot is\n"
-	.string "bigger.\p"
-	.string "But that's wrong! Everyone knows that\n"
-	.string "Lotad is a lot bigger.\p"
-	.string "Hunh? Do you have a Lotad?\n"
-	.string "P-p-please show me!$"
+	.string "Kennst du das Pokémon LOTURZEL?\n"
+	.string "Das ist bisher selten in XENEROVILLE\l"
+	.string "aufgetaucht.\p"
+	.string "Ich liebe große LOTURZEL.\p"
+	.string "Mein großer Bruder sagt, dass\n"
+	.string "SAMURZEL größer ist.\p"
+	.string "Aber das stimmt gar nicht! Jeder weiß\n"
+	.string "doch, dass LOTURZEL viel größer\l"
+	.string "ist.\p"
+	.string "Wie? Oh, du hast ein LOTURZEL?\n"
+	.string "Bitte, bitte zeig es mir!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
 	.string "{STR_VAR_2} {STR_VAR_1}!\n"
-	.string "Wow, that is big!\p"
-	.string "It might be even bigger than the huge\n"
-	.string "Seedot my big brother saw.\p"
-	.string "Thanks for showing me!\n"
-	.string "This is my thanks!$"
+	.string "Wow, ist das riesig!\p"
+	.string "Es ist wohl sogar größer als das\n"
+	.string "Samurzel, das mein großer Bruder sah.\p"
+	.string "Danke fürs Zeigen!\n"
+	.string "Hier, als Dankeschön!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2:
-	.string "{PLAYER} received a Potion.$"
+	.string "{PLAYER} received a POTION.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
-	.string "Hunh?\n"
-	.string "Your Bag is crammed full.$"
+	.string "Huups, dein BEUTEL ist voll.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
 	.string "{STR_VAR_2} {STR_VAR_1}?\p"
-	.string "Hmm… I've seen a bigger Lotad\n"
-	.string "than this one here.$"
+	.string "Hmm… Ich habe schon ein größeres\n"
+	.string "Loturzel als dieses gesehen.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
-	.string "Well, isn't this something!\n"
-	.string "But it's no Lotad!$"
+	.string "Nun, das ist ganz stattlich.\n"
+	.string "Aber es ist kein LOTURZEL!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Don't you have a big Lotad?\n"
-	.string "How disappointing…\p"
-	.string "If you get a big Lotad, please\n"
-	.string "come show me!$"
+	.string "Hast du kein großes LOTURZEL?\n"
+	.string "Och, wie enttäuschend…\p"
+	.string "Wenn du ein großes LOTURZEL hast,\n"
+	.string "dann komm bitte wieder her.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:
-	.string "The biggest Lotad in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3}-{STR_VAR_1} colossus!\p"
-	.string "A Lotad bigger than a Seedot\n"
-	.string "always wanted!$"
+	.string "Das größte Loturzel aller Zeiten!\n"
+	.string "{STR_VAR_2}s {STR_VAR_3}-{STR_VAR_1}-Koloss!\p"
+	.string "Gesucht: Ein Loturzel, das größer\n"
+	.string "ist als ein Samurzel!$"

@@ -52,44 +52,48 @@ FallarborTown_EventScript_MoveTutorSign::
 	end
 
 FallarborTown_Text_ShadyCharactersCozmosHome:
-	.string "Something's happening,\n"
-	.string "and I don't like it!\p"
-	.string "I've seen shady characters wandering\n"
-	.string "in and out of Prof. Cozmo's home…$"
+	.string "Was ist los? Was ist los?\p"
+	.string "Ich habe eine zwielichtige Gestalt aus\n"
+	.string "dem LABOR von PROF. KOSMO flitzen\l"
+	.string "sehen.$"
 
 FallarborTown_Text_RegionKnownForMeteors:
-	.string "This region's been known for meteors\n"
-	.string "since the olden days.\p"
-	.string "They say Meteor Falls was gouged out\n"
-	.string "by a falling meteorite long ago.$"
+	.string "Diese Region ist schon seit Urzeiten\n"
+	.string "für ihre Meteoritenschauer bekannt.\p"
+	.string "Man sagt, METEORFÄLLE sei durch\n"
+	.string "den Aufprall eines METEORITen\l"
+	.string "entstanden.$"
 
 FallarborTown_Text_MyPreciousAzurill:
-	.string "See! Take a look!\n"
-	.string "This is my precious Azurill!\p"
-	.string "It's slick and smooth and plushy, too!$"
+	.string "Schau mal! Guck doch mal!\n"
+	.string "Das ist mein süßes AZURILL!\p"
+	.string "Es ist glatt, weich und plüschig!$"
 
 FallarborTown_Text_Azurill:
-	.string "Azurill: Rooreelooo.$"
+	.string "AZURILL: Rooreelooo.$"
 
 FallarborTown_Text_HaveYouChallengedFlannery:
-	.string "Have you already challenged Flannery,\n"
-	.string "the Leader of Lavaridge Gym?\p"
-	.string "The girl's grandfather was famous.\n"
-	.string "He was one of the Elite Four in the\l"
-	.string "Pokémon League at one point.\p"
-	.string "It wouldn't surprise me to see Flannery\n"
-	.string "become a great Trainer in her own\l"
-	.string "right.$"
+	.string "Hast du schon FLAVIA, die LEITERIN\n"
+	.string "der ARENA von BAD LAVASTADT,\l"
+	.string "herausgefordert?\p"
+	.string "Ihr Großvater ist sehr berühmt.\n"
+	.string "Er war einer der TOP VIER in der\l"
+	.string "Pokémon LIGA.\p"
+	.string "Es würde mich gar nicht wundern, wenn\n"
+	.string "FLAVIA ebenfalls ein großer TRAINER\l"
+	.string "wird.$"
 
 FallarborTown_Text_BattleTentSign:
-	.string "Battle Tent Fallarbor Site\n"
-	.string "“May the Greatest Teams Gather!”$"
+	.string "KAMPFCAMP LAUBWECHSELFELD\n"
+	.string "“Mögen Sich Die Besten Teams Hier\l"
+	.string "Treffen!”$"
 
 FallarborTown_Text_TownSign:
-	.string "Fallarbor Town\n"
-	.string "“A farm community with small gardens.”$"
+	.string "LAUBWECHSELFELD\n"
+	.string "“Eine Gemeinschaft von Farmern mit\l"
+	.string "kleinen Gärten.”$"
 
 FallarborTown_Text_MoveTutorSign:
-	.string "Move Tutor's House\n"
-	.string "“New moves taught to Pokémon.”$"
+	.string "HAUS des ATTACKEN-HELFERS\n"
+	.string "“Neue Attacken für deine Pokémon.”$"
 

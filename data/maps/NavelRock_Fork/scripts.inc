@@ -152,5 +152,5 @@ NavelRock_Fork_Puzzle_All_Puzzles_Completed::
 	end
 
 Puzzle_Complete_Text:
-	.string "The puzzle now displays an\n"
-	.string "ancient Pokémon.$"
+	.string "Das Puzzle zeigt nun ein uraltes\n"
+	.string "Pokémon.$"

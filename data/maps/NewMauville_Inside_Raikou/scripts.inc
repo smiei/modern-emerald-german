@@ -22,8 +22,8 @@ NewMauville_Inside_Raikou_EntranceTrigger::
 	end
 
 NewMauville_Inside_Raikou_EntranceTrigger_Text:
-	.string "A thunderous roar rumbles through\n"
-	.string "the halls of New Mauville.$"
+	.string "Ein donnerndes Brüllen hallt durch\n"
+	.string "die Hallen von Neu Malvenfroh.$"
 
 NewMauville_Inside_Raikou_EntranceTrigger_Movement:
 	delay_16
@@ -82,12 +82,12 @@ NewMauville_Inside_Raikou_RaikouBattle_1_Movement:
 	step_end
 
 NewMauville_Inside_Raikou_RaikouBattle_CantCatch_Text:
-	.string "Raikou's power is surging wildly!\p"
-	.string "Its power prevents the use of\n"
-	.string "Pokéballs.$"
+	.string "Raikous Kraft lodert ungezügelt!\p"
+	.string "Seine Macht verhindert den Einsatz\n"
+	.string "von Pokébällen.$"
 
 NewMauville_Inside_Raikou_RaikouBattle_1_Text:
-	.string "Raikou ran away swiftly!$"
+	.string "Raikou ist blitzschnell geflohen!$"
 
 @@Second encounter with Raikou. Level 70, 400 speed, 300hp
 
@@ -138,7 +138,7 @@ NewMauville_Inside_Raikou_RaikouBattle_2_Movement:
 	step_end
 
 NewMauville_Inside_Raikou_RaikouBattle_2_Text:
-	.string "Raikou swiftly escaped again!$"
+	.string "Raikou ist erneut geflohen!$"
 
 @@ Final battle with Raikou, has 600hp and 400 speed, with magnet
 NewMauville_Inside_Raikou_RaikouBattle::
@@ -173,8 +173,9 @@ NewMauville_Inside_Raikou_RaikouBattle_3_Stats::
 	return
 
 NewMauville_Inside_Raikou_RaikouBattle_Text::
-	.string "Raikou stopped running away.\p"
-	.string "Pokéballs seem to work again.$"
+	.string "Raikou flieht nicht länger.\p"
+	.string "Pokébälle scheinen wieder zu\n"
+	.string "funktionieren.$"
 
 NewMauville_Inside_Raikou_Won::
 	setflag FLAG_DEFEATED_RAIKOU

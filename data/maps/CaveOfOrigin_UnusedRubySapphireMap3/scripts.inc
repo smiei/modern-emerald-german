@@ -19,7 +19,8 @@ CaveOfOrigin_UnusedRubySapphireMap3_Hiker::
 	end
 
 CaveOfOrigin_UnusedRubySapphireMap3_Hiker_Text:
-	.string "My brother has found this exact same\n"
-	.string "ruins in the northern part of the\l"
-	.string "region. What do they represent?\p"
-	.string "Are they from an ancient civilization?$"
+	.string "Mein Bruder hat genau dieselben\n"
+	.string "Ruinen im Norden der Region entdeckt.\l"
+	.string "Was stellen sie wohl dar?\p"
+	.string "Stammen sie von einer antiken\n"
+	.string "Zivilisation?$"

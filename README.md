@@ -1,3 +1,14 @@
+# POKÉMON MODERN EMERALD (DEUTSCH / GERMAN TRANSLATION)
+
+Dies ist ein **vollständiger deutscher Übersetzungs-Fork** von **Pokémon Modern Emerald** ([resetes12/pokeemerald](https://github.com/resetes12/pokeemerald), basierend auf [pret/pokeemerald](https://github.com/pret/pokeemerald)).
+
+### 🇩🇪 Über diese Übersetzung
+- **Originaltexte (Vanilla Smaragd):** Alle Originaldialoge, Pokémon-, Attacken-, Fähigkeits-, Item-, Orts-, Trainer-, Beeren-, Pokédex-, Easy-Chat-, Kampf- und Systemtexte sowie die Typ-Grafiken (`graphics/types/*.png`) stammen aus der offiziellen deutschen *Pokémon Smaragd-Edition*.
+- **Neue Modern-Emerald-Texte (KI-gestützt übersetzt):** Alle neuen Menüs (Spielmodus, Features, Randomizer, Nuzlocke, Schwierigkeitsgrad, Herausforderungen, 3-seitiges Optionsmenü, Status-Editor), Follower-Texte, neue Gen-4/9-Pokémon, Attacken, Fähigkeiten, Wesen-Minzen, neue Events/NPCs sowie die deutsche Kampf-Typgrafik (`Fee`) wurden KI-gestützt ins Deutsche übertragen und auf GBA-Charmap, Pufferlängen sowie Pixelbreiten geprüft.
+- **Bauen (`make modern`):** Siehe Abschnitt *FOR DEVELOPERS* unten (benötigt `arm-none-eabi-gcc` 13.x / devkitARM). Es werden **keine `.gba`-ROMs** im Repository mitgeliefert; zum Teilen an Mitspieler am besten einen `.bps`-Patch gegen eine saubere US-Emerald-ROM (`BPEE01`) erstellen.
+
+---
+
 # POKÉMON MODERN EMERALD
 
 This is a decompilation of Pokémon Emerald, edited to be "Pokémon Modern Emerald".

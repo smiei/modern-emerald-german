@@ -50,32 +50,35 @@ RustboroCity_House1_EventScript_Hiker::
 	end
 
 RustboroCity_House1_Text_IllTradeIfYouWant:
-	.string "Huh? My Pokémon is cute?\n"
-	.string "Sure, I knew that.\p"
-	.string "But if you really want, I'm willing\n"
-	.string "to trade it to you.\p"
-	.string "I'll trade you my {STR_VAR_2} for\n"
-	.string "a {STR_VAR_1} if you want.$"
+	.string "Wie? Mein Pokémon ist niedlich?\n"
+	.string "Sicher, das weiß ich doch!\p"
+	.string "Aber ich weiß auch, dass ich es gerne\n"
+	.string "mit dir tauschen würde.\p"
+	.string "Ich gebe dir mein {STR_VAR_2}, wenn du\n"
+	.string "mir ein {STR_VAR_1} gibst.\l"
+	.string "Einverstanden?$"
 
 RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
-	.string "Eheheh…\n"
-	.string "Please be good to my Pokémon.$"
+	.string "Ähähähähä…\n"
+	.string "Sei nett zu meinem Pokémon.$"
 
 RustboroCity_House1_Text_DoesntLookLikeMonToMe:
-	.string "Huh? That doesn't look anything like\n"
-	.string "a {STR_VAR_1} to me.$"
+	.string "Wie? Das sieht für mich aber nicht wie\n"
+	.string "ein {STR_VAR_1} aus!$"
 
 RustboroCity_House1_Text_YouDontWantToThatsOkay:
-	.string "Oh, if you don't want to, that's okay.\n"
-	.string "But my Pokémon is cute, you know…$"
+	.string "Du willst nicht tauschen? Kein Problem.\n"
+	.string "Aber mein Pokémon ist wirklich niedlich,\l"
+	.string "das weißt du schon?!?$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
-	.string "Any Pokémon can be cute if you raise\n"
-	.string "it with care and kindness.$"
+	.string "Jedes Pokémon ist niedlich, wenn es mit\n"
+	.string "Freundlichkeit und Fürsorge\l"
+	.string "aufgezogen wird.$"
 
 RustboroCity_House1_Text_AllSortsOfPlaces:
-	.string "In all sorts of places, there are all\n"
-	.string "sorts of Pokémon and people.\p"
-	.string "I find that fascinating, so I go to all\n"
-	.string "sorts of places.$"
+	.string "An allen Orten gibt es alle Sorten von\n"
+	.string "Pokémon und Menschen.\p"
+	.string "Ich finde das faszinierend, daher\n"
+	.string "besuche ich alle möglichen Orte.$"
 

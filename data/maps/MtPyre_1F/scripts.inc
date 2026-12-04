@@ -8,11 +8,11 @@ MtPyre_1F_DusknoirMisdreavusEvo::
 	end
 
 MtPyre_1F_DusknoirMisdreavusEvo_Text:
-	.string "Wild Duskull sometimes hold a Spell Tag.\n"
-	.string "I wonder why? What do they do with it?\l"
-	.string "Maybe they use it to evolve?\p"
-	.string "What I do know is that Misdreavus\n"
-	.string "evolves if it holds it during the night.$"
+	.string "Wilde Zwirrlicht tragen manchmal\n"
+	.string "einen Bannsticker. Warum wohl?\l"
+	.string "Entwickeln sie sich vielleicht damit?\p"
+	.string "Ich weiß jedenfalls, dass sich\n"
+	.string "Traunfugil damit nachts entwickelt.$"
 
 MtPyre_1F_EventScript_CleanseTagWoman::
 	lock
@@ -39,22 +39,23 @@ MtPyre_1F_EventScript_Man::
 	end
 
 MtPyre_1F_Text_TakeThisForYourOwnGood:
-	.string "All sorts of beings wander the slopes\n"
-	.string "of Mt. Pyre…\p"
-	.string "There is no telling what may happen.\n"
-	.string "Take this. It's for your own good.$"
+	.string "Auf den Pfaden des PYROBERGs kreucht\n"
+	.string "und fleucht alles Mögliche…\p"
+	.string "Niemand kann sagen, was passieren wird.\n"
+	.string "Dies ist für dich, es wird dir helfen.$"
 
 MtPyre_1F_Text_ExplainCleanseTag:
-	.string "Have a Pokémon hold that\n"
-	.string "Cleanse Tag.\p"
-	.string "It will help ward off wild Pokémon.$"
+	.string "Lass ein Pokémon das SCHUTZBAND\n"
+	.string "tragen.\p"
+	.string "Das hilft, wilde Pokémon fern zu halten.$"
 
 MtPyre_1F_Text_ComeToPayRespects:
-	.string "Did you come to pay your respect\n"
-	.string "to the spirits of departed Pokémon?\p"
-	.string "You must care for your Pokémon a lot.$"
+	.string "Bist du hier, um den verstorbenen\n"
+	.string "Pokémon deinen Respekt zu zollen?\p"
+	.string "Du musst immer sehr fürsorglich zu\n"
+	.string "deinen Pokémon sein.$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
-	.string "This is the final resting place of my\n"
-	.string "Zigzagoon. I cherished it…$"
+	.string "Hier ruht mein ZIGZACHS. Ich habe\n"
+	.string "es wirklich sehr geliebt…$"
 

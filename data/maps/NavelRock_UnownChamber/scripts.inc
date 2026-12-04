@@ -32,9 +32,9 @@ NavelRock_UnownChamber_U_A::
 	end
 
 NavelRock_UnownChamber_U_A_Text:
-	.string "You feel as though this Unown\n"
-	.string "is urging you to follow it.\p"
-	.string "Accept its offering?$"
+	.string "Du hast das Gefühl, dieses Icognito\n"
+	.string "möchte, dass du ihm folgst.\p"
+	.string "Seinem Ruf folgen?$"
 
 NavelRock_UnownChamber_CloseExitDoor:
 	setmetatile 11, 4, METATILE_Cave_EntranceCover, TRUE
@@ -169,8 +169,7 @@ ResetUnownChamberState:
 	end
 
 Test_Message_Unown:
-	.string "A radio static can be faintly\n"
-	.string "heard around the room.\p"
-	.string "It quickly fades away in many\n"
-	.string "directions, including outside\l"
-	.string "of this chamber.$"
+	.string "Ein leises Radiorauschen ist im Raum\n"
+	.string "zu hören.\p"
+	.string "Es verklingt rasch in alle Richtungen,\n"
+	.string "auch bis außerhalb dieser Kammer.$"

@@ -207,89 +207,92 @@ SCRIPT_SelfTrade_DeclineTrade::
 	end
 
 SCRIPT_SelfTrade_Text_IllTradeIfYouWant:
-	.string "Welcome to the Devon Corporation\n"
-	.string "Self-Trader app.\p"
-	.string "One of your Pokémon will be self-traded.\n"
-	.string "A single operation costs 10.000¥.\p"
-	.string "Do you want to continue to\n"
-	.string "the Pokémon selection?$"
+	.string "Willkommen bei der Selbsttausch-App\n"
+	.string "der Devon Corporation.\p"
+	.string "Eines deiner Pokémon wird mit sich\n"
+	.string "selbst getauscht. Kostet 10.000¥.\p"
+	.string "Möchtest du zur Pokémon-Auswahl\n"
+	.string "fortfahren?$"
 
 SCRIPT_SelfTrade_Text_ComeBack:
-	.string "Thank you using\n"
-	.string "Devon Corp. products.$"
+	.string "Vielen Dank für die Nutzung von\n"
+	.string "Devon-Corp.-Produkten.$"
 
 SCRIPT_SelfTrade_Text_YouDontWantToThatsOkay:
-	.string "Thank you for using\n"
-	.string "Devon Corp. products.$"
+	.string "Vielen Dank für die Nutzung von\n"
+	.string "Devon-Corp.-Produkten.$"
 
 LilycoveCity_DepartmentStore_1F_Machine_NoMoney_Text:
-	.string "Sorry, you don't have enough money.\n"
-	.string "10.000¥ are required for one use.\p"
-	.string "Thank you for using\n"
-	.string "Devon Corp. products.$"
+	.string "Leider hast du nicht genug Geld.\n"
+	.string "Eine Nutzung kostet 10.000¥.\p"
+	.string "Vielen Dank für die Nutzung von\n"
+	.string "Devon-Corp.-Produkten.$"
 
 LilycoveCity_DepartmentStore_1F_TraderWoman_Text:
-	.string "Welcome to Lilycove Department Store!\p"
-	.string "Would you like to know about the new\n"
-	.string "technology developed by Devon Corp.?\p"
-	.string "It's a Self-Trader app!\p"
-	.string "With the help of a simple computer\n"
-	.string "program, you can send one Pokémon to\l"
-	.string "a Devon Corp. server and get it back\l"
-	.string "in just a few seconds!\p"
-	.string "This can trigger the Evolution\n"
-	.string "conditions of certain species.\p"
-	.string "However, maintaining such a complex\n"
-	.string "system can be expensive.\p"
-	.string "You have the option to pay for a\n"
-	.string "lifetime license for 1.000.000¥,\l"
-	.string "or you can use it by paying every\l"
-	.string "usage, which costs 10.000¥.\p"
-	.string "If you want to try it out, just use\n"
-	.string "the computer on your right!\p"
-	.string "Thank you for using Devon\n"
-	.string "Corp. products!$"
+	.string "Willkommen im Einkaufszentrum von\n"
+	.string "Seegrasulb City!\p"
+	.string "Möchtest du mehr über die neue\n"
+	.string "Technik der Devon Corp. erfahren?\p"
+	.string "Es ist eine Selbsttausch-App!\p"
+	.string "Mit einem einfachen Computerprogramm\n"
+	.string "sendest du ein Pokémon an einen\l"
+	.string "Devon-Server und erhältst es in\l"
+	.string "wenigen Sekunden zurück!\p"
+	.string "Das kann bei bestimmten Pokémon eine\n"
+	.string "Tausch-Entwicklung auslösen.\p"
+	.string "Der Betrieb eines so komplexen\n"
+	.string "Systems ist jedoch teuer.\p"
+	.string "Du kannst eine Dauerlizenz für\n"
+	.string "1.000.000¥ erwerben oder pro Nutzung\l"
+	.string "10.000¥ bezahlen.\p"
+	.string "Wenn du es testen willst, nutze den\n"
+	.string "Computer rechts neben mir!\p"
+	.string "Vielen Dank für die Nutzung von\n"
+	.string "Devon-Corp.-Produkten!$"
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Welcome to Lilycove Department Store.$"
+	.string "Willkommen im EINKAUFSZENTRUM von\n"
+	.string "SEEGRASULB CITY.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Whenever I come to the Department\n"
-	.string "Store, I always end up buying all sorts\l"
-	.string "of things because it's so fun.$"
+	.string "Immer wenn ich in das EINKAUFSZENTRUM\n"
+	.string "gehe, endet das damit, dass ich tausend\l"
+	.string "Dinge kaufe, weil es so viel Spaß macht.$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Today, my mom is going to buy me some\n"
-	.string "nice furniture.$"
+	.string "Heute wird mir meine Mama ein paar\n"
+	.string "schöne Möbel kaufen.$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "I'm buying something for my Azumarill\n"
-	.string "as a reward for winning a Contest.$"
+	.string "Ich kaufe etwas Schönes für mein\n"
+	.string "AZUMARILL, weil es einen WETTBEWERB\l"
+	.string "gewonnen hat.$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
-	.string "Azumarill: Maririroo!$"
+	.string "AZUMARILL: Maririroo!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1F: Service Counter\n"
-	.string "    Lottery Corner\p"
-	.string "2F: Trainer's Zone\p"
-	.string "3F: Battle Collection\p"
-	.string "4F: TM Corner\p"
-	.string "5F: Poké Doll Floor\p"
-	.string "Rooftop: Rooftop Plaza$"
+	.string "EG: INFORMATION\n"
+	.string "       LOTTERIE\p"
+	.string "1S: ALLES FÜR DEN TRAINER\p"
+	.string "2S: ALLES FÜR DEN KAMPF\p"
+	.string "3S: TM\p"
+	.string "4S: PoképuppeN\p"
+	.string "DACH: DACHTERRASSE$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Wireless Communication is a\n"
-	.string "lot of fun, isn't it?\p"
-	.string "I think it lets you do things that\n"
-	.string "weren't possible before.\p"
-	.string "For instance, you can now trade\n"
-	.string "with people you couldn't before.\p"
-	.string "I think it's going to be exciting!$"
+	.string "Drahtlose Kommunikation macht eine\n"
+	.string "Menge Spaß, nicht wahr?\p"
+	.string "Damit sind Dinge möglich, die früher\n"
+	.string "nicht machbar waren.\p"
+	.string "Zum Beispiel kannst du nun mit ganz\n"
+	.string "neuen Leuten tauschen.\p"
+	.string "Das wird bestimmt aufregend!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "I want to spread the word about how\n"
-	.string "fun Wireless Communication can be.$"
+	.string "Ich will überall herumsprechen, wie\n"
+	.string "viel Spaß Drahtlose Kommunikation\l"
+	.string "machen kann.$"
 

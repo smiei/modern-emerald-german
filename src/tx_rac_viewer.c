@@ -114,113 +114,113 @@ static u16 sCurIndex;   // absolute row index on current page
 
 // --- Viewer-only text/colors (keep local; do not export) ---
 //page 1 Mode
-static const u8 sText_InfiniteTMs_Label[]   = _("REUSABLE TMS");
-static const u8 sText_SurvivePoison_Label[] = _("SURVIVE POISON");
-static const u8 sText_Synchronize_Label[]   = _("SYNCHRONIZE");
-static const u8 sText_Mints_Label[]         = _("NATURE MINTS");
-static const u8 sText_NewCitrus_Label[]     = _("SITRUS BERRY");
-static const u8 sText_FairyTypes_Label[]    = _("FAIRY TYPE");
-static const u8 sText_Sturdy_Label[]        = _("STURDY");
-static const u8 sText_ModernMoves_Label[]   = _("{PKMN} MOVEPOOL");
-static const u8 sText_LegendaryAbils_Label[]= _("LEGEN. ABILITIES");
-static const u8 sText_Encounters_Label[]    = _("ENCOUNTERS");
-static const u8 sText_TypeChart_Label[]     = _("TYPE CHART");
-static const u8 sText_Stats_Label[]         = _("POKéMON STATS");
-static const u8 sText_Types_Label[]         = _("POKéMON TYPES");
-static const u8 sText_Extra_Legendaries_Label[]         = _("EXTRA LEGEND.");
+static const u8 sText_InfiniteTMs_Label[]   = _("UNENDL. TMs");
+static const u8 sText_SurvivePoison_Label[] = _("GIFT ÜBERLEBEN");
+static const u8 sText_Synchronize_Label[]   = _("SYNCHRO");
+static const u8 sText_Mints_Label[]         = _("WESEN-MINZEN");
+static const u8 sText_NewCitrus_Label[]     = _("TSITRUBEERE");
+static const u8 sText_FairyTypes_Label[]    = _("FEEN-TYP");
+static const u8 sText_Sturdy_Label[]        = _("ROBUSTHEIT");
+static const u8 sText_ModernMoves_Label[]   = _("{PKMN}-ATTACKEN");
+static const u8 sText_LegendaryAbils_Label[]= _("LEG. FÄHIGK.");
+static const u8 sText_Encounters_Label[]    = _("BEGEGNUNGEN");
+static const u8 sText_TypeChart_Label[]     = _("TYPENTABELLE");
+static const u8 sText_Stats_Label[]         = _("{PKMN}-WERTE");
+static const u8 sText_Types_Label[]         = _("{PKMN}-TYPEN");
+static const u8 sText_Extra_Legendaries_Label[]         = _("EXTRA-LEGEND.");
 
 //page 2 Features
-static const u8 sText_RTCType_Label[]      = _("CLOCK TYPE");
-static const u8 sText_ShinyChance_Label[]  = _("SHINY CHANCE");
-static const u8 sText_ItemDrops_Label[]    = _("ITEM DROP");
-static const u8 sText_FrontierBans_Label[] = _("FRONTIER BANS");
-static const u8 sText_ShinyColors_Label[]  = _("SHINY COLORS");
-static const u8 sText_WT_Label[]           = _("WONDERTRADE");
-static const u8 sText_UnlimitedWT_Label[]  = _("UNLIMITED WT");
-static const u8 sText_Feebas_Label[]       = _("EASIER FEEBAS");
+static const u8 sText_RTCType_Label[]      = _("UHRZEIT-TYP");
+static const u8 sText_ShinyChance_Label[]  = _("SHINY-CHANCE");
+static const u8 sText_ItemDrops_Label[]    = _("ITEM-DROPS");
+static const u8 sText_FrontierBans_Label[] = _("KAMPFZ.-BANNS");
+static const u8 sText_ShinyColors_Label[]  = _("SHINY-FARBEN");
+static const u8 sText_WT_Label[]           = _("WUNDERTAUSCH");
+static const u8 sText_UnlimitedWT_Label[]  = _("UNBEGR. WT");
+static const u8 sText_Feebas_Label[]       = _("MEHR BARSCHWA");
 
 // page 3 (Randomizer)
 static const u8 sText_Randomizer[]            = _("RANDOMIZER");
-static const u8 sText_Rand_Starter[]          = _("STARTER POKéMON");
-static const u8 sText_Rand_Wild[]             = _("WILD POKéMON");
+static const u8 sText_Rand_Starter[]          = _("STARTER-{PKMN}");
+static const u8 sText_Rand_Wild[]             = _("WILDE POKéMON");
 static const u8 sText_Rand_Trainer[]          = _("TRAINER");
-static const u8 sText_Rand_Static[]           = _("RANDOM STATIC");
+static const u8 sText_Rand_Static[]           = _("STAT. POKéMON");
 static const u8 sText_Rand_SimilarEvoLvl[]    = _("BALANCING");
-static const u8 sText_Rand_IncludeLegends[]   = _("LEGENDARIES");
-static const u8 sText_Rand_Type[]             = _("TYPE");
-static const u8 sText_Rand_Moves[]            = _("MOVES");
-static const u8 sText_Rand_Abilities[]        = _("ABILITIES");
-static const u8 sText_Rand_Evolutions[]       = _("EVOLUTIONS");
-static const u8 sText_Rand_EvoMethods[]       = _("EVO LINES");
-static const u8 sText_Rand_TypeEffect[]       = _("EFFECTIVENESS");
+static const u8 sText_Rand_IncludeLegends[]   = _("LEGENDÄRE");
+static const u8 sText_Rand_Type[]             = _("TYP");
+static const u8 sText_Rand_Moves[]            = _("ATTACKEN");
+static const u8 sText_Rand_Abilities[]        = _("FÄHIGKEITEN");
+static const u8 sText_Rand_Evolutions[]       = _("ENTWICKLUNGEN");
+static const u8 sText_Rand_EvoMethods[]       = _("ENTW.-REIHEN");
+static const u8 sText_Rand_TypeEffect[]       = _("EFFEKTIVITÄT");
 static const u8 sText_Rand_Items[]            = _("ITEMS");
 static const u8 sText_Rand_Chaos[]            = _("CHAOS");
 
 
 // page 4 (Nuzlocke)
 static const u8 sText_Nuz_Nuzlocke[]         = _("NUZLOCKE");
-static const u8 sText_Nuz_Hardcore[]         = _("NUZLOCKE HARDCORE");
-static const u8 sText_Nuz_Mode[]             = _("NUZLOCKE MODE");
-static const u8 sText_Nuz_SpeciesClause[]    = _("DUPES CLAUSE");
-static const u8 sText_Nuz_ShinyClause[]      = _("SHINY CLAUSE");
-static const u8 sText_Nuz_Nicknaming[]       = _("NICKNAMES");
-static const u8 sText_Nuz_Fainting[]         = _("FAINTING");
+static const u8 sText_Nuz_Hardcore[]         = _("NUZLOCKE HART");
+static const u8 sText_Nuz_Mode[]             = _("NUZLOCKE-MODUS");
+static const u8 sText_Nuz_SpeciesClause[]    = _("DOPPEL-KLAUSEL");
+static const u8 sText_Nuz_ShinyClause[]      = _("SHINY-KLAUSEL");
+static const u8 sText_Nuz_Nicknaming[]       = _("SPITZNAMEN");
+static const u8 sText_Nuz_Fainting[]         = _("K.O.-REGEL");
 
 // page 5 (Difficulty) — labels
-static const u8 sText_Diff_LimitDifficulty[] = _("LOCK DIFFICULTY");
-static const u8 sText_Diff_PartyLimit[]      = _("PARTY LIMIT");
-static const u8 sText_Diff_LevelCap[]        = _("LEVEL CAP");
-static const u8 sText_Diff_ExpMult[]         = _("EXP. MULTIPLIER");
-static const u8 sText_Diff_HardExp[]         = _("HARD MODE EXP.");
-static const u8 sText_Diff_CatchRate[]       = _("CATCH RATE");
-static const u8 sText_Diff_NoItemPlayer[]    = _("PLAYER ITEMS");
-static const u8 sText_Diff_NoItemTrainer[]   = _("TRAINER ITEMS");
-static const u8 sText_Diff_PartyIVs[]        = _("PLAYER IVs");
-static const u8 sText_Diff_TrainerIVs[]      = _("TRAINER IVs");
-static const u8 sText_Diff_PlayerEVs[]       = _("PLAYER EVs");
-static const u8 sText_Diff_TrainerEVs[]      = _("TRAINER EVs");
-static const u8 sText_Diff_LessEscapes[]     = _("LESS ESCAPES");
-static const u8 sText_Diff_EscapeRopeDig[]   = _("ESC. ROPE / DIG");
+static const u8 sText_Diff_LimitDifficulty[] = _("MODUS SPERREN");
+static const u8 sText_Diff_PartyLimit[]      = _("TEAM-LIMIT");
+static const u8 sText_Diff_LevelCap[]        = _("LEVELGRENZE");
+static const u8 sText_Diff_ExpMult[]         = _("EP-FAKTOR");
+static const u8 sText_Diff_HardExp[]         = _("EP (HART)");
+static const u8 sText_Diff_CatchRate[]       = _("FANGRATE");
+static const u8 sText_Diff_NoItemPlayer[]    = _("SPIELER-ITEMS");
+static const u8 sText_Diff_NoItemTrainer[]   = _("TRAINER-ITEMS");
+static const u8 sText_Diff_PartyIVs[]        = _("SPIELER-DVs");
+static const u8 sText_Diff_TrainerIVs[]      = _("TRAINER-DVs");
+static const u8 sText_Diff_PlayerEVs[]       = _("SPIELER-EVs");
+static const u8 sText_Diff_TrainerEVs[]      = _("TRAINER-EVs");
+static const u8 sText_Diff_LessEscapes[]     = _("WENIGER FLUCHT");
+static const u8 sText_Diff_EscapeRopeDig[]   = _("SEIL/SCHAUFLER");
 
 // page 6 (Other Challenges) — labels
 static const u8 sText_Chk_PkmnCenter[]        = _("POKéCENTER");
-static const u8 sText_Chk_PCHeal[]            = _("PC HEAL {PKMN}");
-static const u8 sText_Chk_Expensive[]         = _("ULTRA EXPENSIVE!");
-static const u8 sText_Chk_EvoLimit[]          = _("EVO LIMIT");
-static const u8 sText_Chk_OneType[]           = _("ONE TYPE ONLY");
-static const u8 sText_Chk_BaseStatEq[]        = _("BST EQUALIZER");
-static const u8 sText_Chk_Mirror[]            = _("MIRROR MODE");
-static const u8 sText_Chk_MirrorThief[]       = _("MIRROR THIEF");
+static const u8 sText_Chk_PCHeal[]            = _("PC HEILT {PKMN}");
+static const u8 sText_Chk_Expensive[]         = _("ULTRA TEUER!");
+static const u8 sText_Chk_EvoLimit[]          = _("ENTW.-LIMIT");
+static const u8 sText_Chk_OneType[]           = _("NUR EIN TYP");
+static const u8 sText_Chk_BaseStatEq[]        = _("BST-ANGLEICH");
+static const u8 sText_Chk_Mirror[]            = _("SPIEGEL-MODUS");
+static const u8 sText_Chk_MirrorThief[]       = _("SPIEGEL-DIEB");
 
 //Options
-static const u8 sText_On[]  = _("On");
-static const u8 sText_Off[] = _("Off");
-static const u8 sText_Yes[]   = _("Yes");
-static const u8 sText_No[]    = _("No");
+static const u8 sText_On[]  = _("An");
+static const u8 sText_Off[] = _("Aus");
+static const u8 sText_Yes[]   = _("Ja");
+static const u8 sText_No[]    = _("Nein");
 static const u8 sText_Original[]  = _("Original");
 static const u8 sText_Modern[]    = _("Modern");
 static const u8 sText_RTC[]     = _("RTC");
-static const u8 sText_FakeRTC[] = _("Fake RTC");
-static const u8 sText_Frontier_Ban[]     = _("Ban");
-static const u8 sText_Frontier_Unban[]   = _("Unban");
-static const u8 sText_Nuz_Mode_Off[]        = _("Off");
-static const u8 sText_Nuz_Mode_Easy[]       = _("Easy");
+static const u8 sText_FakeRTC[] = _("Fake-RTC");
+static const u8 sText_Frontier_Ban[]     = _("Bann");
+static const u8 sText_Frontier_Unban[]   = _("Erlaubt");
+static const u8 sText_Nuz_Mode_Off[]        = _("Aus");
+static const u8 sText_Nuz_Mode_Easy[]       = _("Leicht");
 static const u8 sText_Nuz_Mode_Standard[]   = _("Normal");
-static const u8 sText_Nuz_Mode_Hardcore[]   = _("Hard");
-static const u8 sText_Nuz_Fainting_Cemetery[]   = _("Cemetery");
-static const u8 sText_Nuz_Fainting_Release[]    = _("Release");
+static const u8 sText_Nuz_Mode_Hardcore[]   = _("Hart");
+static const u8 sText_Nuz_Fainting_Cemetery[]   = _("Friedhof");
+static const u8 sText_Nuz_Fainting_Release[]    = _("Freil.");
 static const u8 sText_Mode_Effect_GenVI[]       = _("Gen VI+");
-static const u8 sText_Mode_Effect_Modern[]      = _("Improved");
+static const u8 sText_Mode_Effect_Modern[]      = _("Besser");
 
 //3 ENCOUNTER MODES
-static const u8 sText_Mode_Encounters_Og[]      = _("Orig");
-static const u8 sText_Mode_Encounters_New[]     = _("New");
+static const u8 sText_Mode_Encounters_Og[]      = _("Orig.");
+static const u8 sText_Mode_Encounters_New[]     = _("Neu");
 static const u8 sText_Mode_Encounters_Post[]    = _("Post");
 static const u8 *const sText_Mode_Encounters_Strings[] = {
     sText_Mode_Encounters_Og, sText_Mode_Encounters_New, sText_Mode_Encounters_Post
 };
 // Party Limit: OFF,5,4,3,2,1
-static const u8 sPL_Off[] = _("Off");
+static const u8 sPL_Off[] = _("Aus");
 static const u8 sPL_5[]   = _("5");
 static const u8 sPL_4[]   = _("4");
 static const u8 sPL_3[]   = _("3");
@@ -229,9 +229,9 @@ static const u8 sPL_1[]   = _("1");
 static const u8 *const sText_Diff_PartyLimit_Strings[] = {
     sPL_Off, sPL_5, sPL_4, sPL_3, sPL_2, sPL_1
 };
-static const u8 sLC_Off[]  = _("Off");
-static const u8 sLC_Easy[] = _("Easy");
-static const u8 sLC_Hard[] = _("Hard");
+static const u8 sLC_Off[]  = _("Aus");
+static const u8 sLC_Easy[] = _("Normal");
+static const u8 sLC_Hard[] = _("Hart");
 static const u8 *const sText_Diff_LevelCap_Strings[] = {
     sLC_Off, sLC_Easy, sLC_Hard
 };
@@ -242,56 +242,56 @@ static const u8 sEM_0x[]   = _("0x");
 static const u8 *const sText_Diff_ExpMult_Strings[] = {
     sEM_1x, sEM_15x, sEM_2x, sEM_0x
 };
-static const u8 sIVs_Yes[]   = _("Yes");
-static const u8 sIVs_No[]    = _("No");
-static const u8 sIVs_NoHP[]  = _("No (HP)");
+static const u8 sIVs_Yes[]   = _("Ja");
+static const u8 sIVs_No[]    = _("Nein");
+static const u8 sIVs_NoHP[]  = _("Nein (KR)");
 static const u8 *const sText_Diff_PlayerIVs_Strings[] = {
     sIVs_Yes, sIVs_No, sIVs_NoHP
 };
-static const u8 sTrainerEVs_Off[]   = _("Off");
-static const u8 sTrainerEVs_Scale[] = _("Scale");
-static const u8 sTrainerEVs_Hard[]  = _("Hard");
-static const u8 sTrainerEVs_Extreme[]  = _("Extreme");
+static const u8 sTrainerEVs_Off[]   = _("Aus");
+static const u8 sTrainerEVs_Scale[] = _("Skal.");
+static const u8 sTrainerEVs_Hard[]  = _("Hart");
+static const u8 sTrainerEVs_Extreme[]  = _("Extrem");
 static const u8 *const sText_TrainerEV_Strings[] = {
     sTrainerEVs_Off, sTrainerEVs_Scale, sTrainerEVs_Hard, sTrainerEVs_Extreme
 };
-static const u8 sEX_Off[]  = _("Off");
+static const u8 sEX_Off[]  = _("Aus");
 static const u8 sEX_5x[]   = _("x5");
 static const u8 sEX_10x[]  = _("x10");
 static const u8 sEX_50x[]  = _("x50!");
 static const u8 *const sText_Chk_Expensive_Strings[] = { sEX_Off, sEX_5x, sEX_10x, sEX_50x };
-static const u8 sEL_Off[]   = _("Off");
-static const u8 sEL_First[] = _("First");
-static const u8 sEL_All[]   = _("All");
+static const u8 sEL_Off[]   = _("Aus");
+static const u8 sEL_First[] = _("Erste");
+static const u8 sEL_All[]   = _("Alle");
 static const u8 *const sText_Chk_EvoLimit_Strings[] = { sEL_Off, sEL_First, sEL_All };
-static const u8 sBE_Off[]  = _("Off");
+static const u8 sBE_Off[]  = _("Aus");
 static const u8 sBE_100[]  = _("100");
 static const u8 sBE_255[]  = _("255");
 static const u8 sBE_500[]  = _("500");
 static const u8 *const sText_Chk_BaseStatEq_Strings[] = { sBE_Off, sBE_100, sBE_255, sBE_500 };
 // --- One Type Challenge display strings (index == type constant) ---
 static const u8 sTypeName_Normal[]   = _("Normal");
-static const u8 sTypeName_Fighting[] = _("Fighting");
-static const u8 sTypeName_Flying[]   = _("Flying");
-static const u8 sTypeName_Poison[]   = _("Poison");
-static const u8 sTypeName_Ground[]   = _("Ground");
-static const u8 sTypeName_Rock[]     = _("Rock");
-static const u8 sTypeName_Bug[]      = _("Bug");
-static const u8 sTypeName_Ghost[]    = _("Ghost");
-static const u8 sTypeName_Steel[]    = _("Steel");
-static const u8 sTypeName_Mystery[]  = _("Mystery");
-static const u8 sTypeName_Fire[]     = _("Fire");
-static const u8 sTypeName_Water[]    = _("Water");
-static const u8 sTypeName_Grass[]    = _("Grass");
-static const u8 sTypeName_Electric[] = _("Electric");
-static const u8 sTypeName_Psychic[]  = _("Psychic");
-static const u8 sTypeName_Ice[]      = _("Ice");
-static const u8 sTypeName_Dragon[]   = _("Dragon");
-static const u8 sTypeName_Dark[]     = _("Dark");
-static const u8 sTypeName_Fairy[]    = _("Fairy");
+static const u8 sTypeName_Fighting[] = _("Kampf");
+static const u8 sTypeName_Flying[]   = _("Flug");
+static const u8 sTypeName_Poison[]   = _("Gift");
+static const u8 sTypeName_Ground[]   = _("Boden");
+static const u8 sTypeName_Rock[]     = _("Gestein");
+static const u8 sTypeName_Bug[]      = _("Käfer");
+static const u8 sTypeName_Ghost[]    = _("Geist");
+static const u8 sTypeName_Steel[]    = _("Stahl");
+static const u8 sTypeName_Mystery[]  = _("???");
+static const u8 sTypeName_Fire[]     = _("Feuer");
+static const u8 sTypeName_Water[]    = _("Wasser");
+static const u8 sTypeName_Grass[]    = _("Pflanze");
+static const u8 sTypeName_Electric[] = _("Elektro");
+static const u8 sTypeName_Psychic[]  = _("Psycho");
+static const u8 sTypeName_Ice[]      = _("Eis");
+static const u8 sTypeName_Dragon[]   = _("Drache");
+static const u8 sTypeName_Dark[]     = _("Unlicht");
+static const u8 sTypeName_Fairy[]    = _("Fee");
 
 // Display "OFF" when value is out of range
-static const u8 sText_TypeOff[] = _("Off");
+static const u8 sText_TypeOff[] = _("Aus");
 
 // Index order matches your TYPE_* defines (0..18)
 static const u8 *const sTypeNames[19] = {
@@ -332,8 +332,8 @@ static const u8 sColorRightRedDark[3]= { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_OPTI
 static const u8 sColorRightGray[3]   = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_OPTIONS_GRAY_FG,      TEXT_COLOR_OPTIONS_GRAY_SHADOW };
 
 // Top bar / desc strings
-static const u8 sViewerTopLeft[] = _("Challenge Viewer");
-static const u8 sViewerDesc[] = _("{A_BUTTON}/{B_BUTTON}: Exit         {DPAD_UP}/{DPAD_DOWN}: Scroll\n {L_BUTTON}/{R_BUTTON}: Change Page");
+static const u8 sViewerTopLeft[] = _("Regel-Übersicht");
+static const u8 sViewerDesc[] = _("{A_BUTTON}/{B_BUTTON}: Zurück     {DPAD_UP}/{DPAD_DOWN}: Scrollen\n {L_BUTTON}/{R_BUTTON}: Seite wechseln");
 
 // Match tx_rac_menu background (light blue)
 static const u16 sOptionMenuBg_Pal[] = { RGB(17, 18, 31) };
@@ -373,7 +373,7 @@ static const u8 sText_Challenges_ShinyChance_512[]    = _("512");
 static const u8 *const sText_Challenges_ShinyChance_Strings[] = {sText_Challenges_ShinyChance_8192,  sText_Challenges_ShinyChance_4096,  sText_Challenges_ShinyChance_2048,  sText_Challenges_ShinyChance_1024,  sText_Challenges_ShinyChance_512};
 
 static const u8 sText_Difficulty_CatchRate_05x[]   = _("0.5x");
-static const u8 sText_Difficulty_CatchRate_1x[]   = _("Default");
+static const u8 sText_Difficulty_CatchRate_1x[]   = _("Stand.");
 static const u8 sText_Difficulty_CatchRate_2x[]   = _("2x");
 static const u8 sText_Difficulty_CatchRate_3x[]   = _("3x");
 static const u8 *const sText_Difficulty_CatchRate_Strings[] = {sText_Difficulty_CatchRate_1x, sText_Difficulty_CatchRate_05x, sText_Difficulty_CatchRate_2x,  sText_Difficulty_CatchRate_3x};

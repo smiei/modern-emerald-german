@@ -10,11 +10,11 @@ SafariZone_Southeast_GliscorEvo::
 	end
 
 SafariZone_Southeast_GliscorEvo_Text:
-	.string "I love Sinnoh Pokémon!\p"
-	.string "I need to catch a Gligar, so then\n"
-	.string "I can get a Gliscor!\p"
-	.string "They evolve only at night,\n"
-	.string "just like Sneasel and Murkrow.$"
+	.string "Ich liebe Sinnoh-Pokémon!\p"
+	.string "Ich muss ein Skorgla fangen, damit\n"
+	.string "ich ein Skorgro bekomme!\p"
+	.string "Sie entwickeln sich nur nachts,\n"
+	.string "genau wie Sniebel und Kramurx.$"
 
 SafariZone_Southeast_MantykeEvo::
 	msgbox SafariZone_Southeast_MantykeEvo_Text, MSGBOX_SIGN
@@ -32,9 +32,9 @@ SafariZone_Southeast_MantykeEvo_Text:
 	.string "OH!$"
 
 SafariZone_Southeast_MantykeEvo_Text2:
-	.string "Have you seen that?\p"
-	.string "That Mantyke was trying to evolve,\n"
-	.string "so it was using Water Pulse!\l"
-	.string "Nature is beautiful!$"
+	.string "Hast du das gesehen?\p"
+	.string "Dieses Mantirps wollte sich\n"
+	.string "entwickeln und setzte Aquawelle ein!\l"
+	.string "Die Natur ist wunderschön!$"
 
 @ Event scripts for SafariZone_Southeast are in SafariZone_South/scripts.inc

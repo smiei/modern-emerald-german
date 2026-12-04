@@ -16,12 +16,13 @@ Route119_House_EventScript_Wingull::
 	end
 
 Route119_House_Text_RumorAboutCaveOfOrigin:
-	.string "I heard about a cave called the Cave\n"
-	.string "of Origin.\p"
-	.string "People rumor that the spirits of\n"
-	.string "Pokémon are revived there. Could\l"
-	.string "something like that really happen?$"
+	.string "Es soll eine Höhle geben - die\n"
+	.string "URZEITHÖHLE.\p"
+	.string "Die Menschen erzählen sich, dass dort\n"
+	.string "die Geister der Pokémon wieder zum\l"
+	.string "Leben erweckt werden.\l"
+	.string "Ob das tatsächlich möglich ist?$"
 
 Route119_House_Text_Wingull:
-	.string "Wingull: Pihyoh!$"
+	.string "WINGULL: Pihyoh!$"
 

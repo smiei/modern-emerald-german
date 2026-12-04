@@ -3382,7 +3382,7 @@ static void PrintPageNamesAndStats(void)
 
     // [SEL] Stats prompt for move select screen
     {
-        static const u8 sText_Stats[] = _("Stats");
+        static const u8 sText_Stats[] = _("Werte");
         int selStringXPos = GetStringRightAlignXOffset(FONT_NORMAL, sText_Stats, 62);
         int selIconXPos = selStringXPos - 21; // SELECT icon is 20px content + 1px gap
         if (selIconXPos < 0)
@@ -4911,12 +4911,12 @@ static const struct WindowTemplate sStatsOverlayWindowTemplate = {
     .baseBlock = 680,
 };
 
-static const u8 sText_HP3[] = _("HP");
-static const u8 sText_Atk[] = _("ATK");
-static const u8 sText_Def[] = _("DEF");
+static const u8 sText_HP3[] = _("KP");
+static const u8 sText_Atk[] = _("ANG");
+static const u8 sText_Def[] = _("VER");
 static const u8 sText_SpA[] = _("SpA");
-static const u8 sText_SpD[] = _("SpD");
-static const u8 sText_Spe[] = _("SPE");
+static const u8 sText_SpD[] = _("SpV");
+static const u8 sText_Spe[] = _("INI");
 
 static void PrintStatWithNatureColor(u8 windowId, const u8 *label, u16 stat, s8 natureMod, u8 x, u8 y)
 {

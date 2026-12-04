@@ -55,42 +55,42 @@ PetalburgCity_PokemonCenter_1F_EventScript_SayMudkipType::
 	return
 
 PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
-	.string "That PC-based Pokémon Storage\n"
+	.string "Computerbasiertes Pokémon-Lagerungs-\n"
 	.string "System…\p"
-	.string "Whoever made it must be some kind\n"
-	.string "of a scientific wizard!$"
+	.string "Wer auch immer dies entwickelt hat,\n"
+	.string "muss ein wahrer Zauberer sein!$"
 
 PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP:
-	.string "When my Pokémon ate an\n"
-	.string "Oran Berry, it regained HP!$"
+	.string "Als mein Pokémon eine SINELBEERE\n"
+	.string "aß, wurden seine KP aufgefüllt!$"
 
 PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon:
-	.string "There are many types of Pokémon.\p"
-	.string "All types have their strengths and\n"
-	.string "weaknesses against other types.\p"
-	.string "Depending on the types of Pokémon,\n"
-	.string "a battle could be easy or hard.$"
+	.string "Es gibt viele Typen von Pokémon.\p"
+	.string "Jeder Typ hat seine Stärken und\n"
+	.string "Schwächen gegenüber anderen Typen.\p"
+	.string "Je nach Typ des Pokémon kann der\n"
+	.string "Kampf leicht oder schwer sein.$"
 
 PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
-	.string "For example, your Treecko\n"
-	.string "is a Grass type.\p"
-	.string "It's strong against the Water and\n"
-	.string "Ground types.\p"
-	.string "But, it's weak against Fire-type\n"
-	.string "Pokémon.$"
+	.string "Dein GECKARBOR ist beispielsweise ein\n"
+	.string "PFLANZEN-Typ.\p"
+	.string "Es ist stark gegenüber dem WASSER-\n"
+	.string "und BODEN-Typ.\p"
+	.string "Aber es ist schwach gegenüber den\n"
+	.string "FEUER-Pokémon.$"
 
 PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
-	.string "For example, your Torchic\n"
-	.string "is a Fire type.\p"
-	.string "It's strong against the Grass and\n"
-	.string "Bug types.\p"
-	.string "But, it's weak against Water-type\n"
-	.string "Pokémon.$"
+	.string "Dein FLEMMLI ist beispielsweise ein\n"
+	.string "FEUER-Typ.\p"
+	.string "Es ist stark gegenüber dem PFLANZEN-\n"
+	.string "und KÄFER-Typ.\p"
+	.string "Aber es ist schwach gegenüber den\n"
+	.string "WASSER-Pokémon.$"
 
 PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType:
-	.string "For example, your Mudkip\n"
-	.string "is a Water type.\p"
-	.string "It's strong against the Fire type.\p"
-	.string "But, it's weak against Grass-type\n"
-	.string "and Electric-type Pokémon.$"
+	.string "Dein HYDROPI ist beispielsweise ein\n"
+	.string "WASSER-Typ.\p"
+	.string "Es ist stark gegenüber dem FEUER-Typ.\p"
+	.string "Aber es ist schwach gegenüber den\n"
+	.string "PFLANZEN- und ELEKTRO-Pokémon.$"
 

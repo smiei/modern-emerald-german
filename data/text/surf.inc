@@ -1,9 +1,9 @@
 gText_WantToUseSurf::
-	.string "The water is dyed a deep blue…\n"
-	.string "Would you like to Surf?$"
+	.string "Das Wasser ist tiefblau…\n"
+	.string "Möchtest du Surfer einsetzen?$"
 
 gText_PlayerUsedSurf::
-	.string "{STR_VAR_1} used Surf!$"
+	.string "{STR_VAR_1} setzt Surfer ein!$"
 
 gText_CantUseSurf::
-	.string "None of your Pokémon can Surf.$"
+	.string "Keines deiner Pokémon kann Surfer.$"

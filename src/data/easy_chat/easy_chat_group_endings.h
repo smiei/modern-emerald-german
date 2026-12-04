@@ -1,120 +1,120 @@
-const u8 gEasyChatWord_Will[] = _("Will");
-const u8 gEasyChatWord_WillBeHere[] = _("Will Be Here");
-const u8 gEasyChatWord_Or[] = _("Or");
-const u8 gEasyChatWord_Times[] = _("Times");
-const u8 gEasyChatWord_Wonder[] = _("Wonder");
-const u8 gEasyChatWord_IsItQues[] = _("Is It?");
-const u8 gEasyChatWord_Be[] = _("Be");
-const u8 gEasyChatWord_Gimme[] = _("Gimme");
-const u8 gEasyChatWord_Could[] = _("Could");
-const u8 gEasyChatWord_LikelyTo[] = _("Likely To");
-const u8 gEasyChatWord_Would[] = _("Would");
-const u8 gEasyChatWord_Is[] = _("Is");
-const u8 gEasyChatWord_IsntItQues[] = _("Isn't It?");
-const u8 gEasyChatWord_Lets[] = _("Let's");
-const u8 gEasyChatWord_Other[] = _("Other");
-const u8 gEasyChatWord_Are[] = _("Are");
-const u8 gEasyChatWord_Was[] = _("Was");
-const u8 gEasyChatWord_Were[] = _("Were");
-const u8 gEasyChatWord_Those[] = _("Those");
-const u8 gEasyChatWord_Isnt[] = _("Isn't");
-const u8 gEasyChatWord_Wont[] = _("Won't");
-const u8 gEasyChatWord_Cant[] = _("Can't");
-const u8 gEasyChatWord_Can[] = _("Can");
-const u8 gEasyChatWord_Dont[] = _("Don't");
-const u8 gEasyChatWord_Do[] = _("Do");
-const u8 gEasyChatWord_Does[] = _("Does");
-const u8 gEasyChatWord_Whom[] = _("Whom");
-const u8 gEasyChatWord_Which[] = _("Which");
-const u8 gEasyChatWord_Wasnt[] = _("Wasn't");
-const u8 gEasyChatWord_Werent[] = _("Weren't");
-const u8 gEasyChatWord_Have[] = _("Have");
-const u8 gEasyChatWord_Havent[] = _("Haven't");
-const u8 gEasyChatWord_A[] = _("A");
-const u8 gEasyChatWord_An[] = _("An");
-const u8 gEasyChatWord_Not[] = _("Not");
-const u8 gEasyChatWord_There[] = _("There");
-const u8 gEasyChatWord_OkQues[] = _("OK?");
+const u8 gEasyChatWord_Will[] = _("Werden");
+const u8 gEasyChatWord_WillBeHere[] = _("Wird Da Sein");
+const u8 gEasyChatWord_Or[] = _("Oder");
+const u8 gEasyChatWord_Times[] = _("Zeiten");
+const u8 gEasyChatWord_Wonder[] = _("Wunder");
+const u8 gEasyChatWord_IsItQues[] = _("Es Ist");
+const u8 gEasyChatWord_Be[] = _("Sei");
+const u8 gEasyChatWord_Gimme[] = _("Gib Mir");
+const u8 gEasyChatWord_Could[] = _("Könnte");
+const u8 gEasyChatWord_LikelyTo[] = _("Vermutlich");
+const u8 gEasyChatWord_Would[] = _("Würde");
+const u8 gEasyChatWord_Is[] = _("Ist");
+const u8 gEasyChatWord_IsntItQues[] = _("Nicht Wahr?");
+const u8 gEasyChatWord_Lets[] = _("Lass Uns");
+const u8 gEasyChatWord_Other[] = _("Andere");
+const u8 gEasyChatWord_Are[] = _("Bist");
+const u8 gEasyChatWord_Was[] = _("War");
+const u8 gEasyChatWord_Were[] = _("Wurden");
+const u8 gEasyChatWord_Those[] = _("Sind");
+const u8 gEasyChatWord_Isnt[] = _("Ist Kein");
+const u8 gEasyChatWord_Wont[] = _("Werde Nicht");
+const u8 gEasyChatWord_Cant[] = _("Kannst");
+const u8 gEasyChatWord_Can[] = _("Können");
+const u8 gEasyChatWord_Dont[] = _("Nicht");
+const u8 gEasyChatWord_Do[] = _("Mache");
+const u8 gEasyChatWord_Does[] = _("Tut");
+const u8 gEasyChatWord_Whom[] = _("Wem");
+const u8 gEasyChatWord_Which[] = _("Welche");
+const u8 gEasyChatWord_Wasnt[] = _("War Nicht");
+const u8 gEasyChatWord_Werent[] = _("Sollten");
+const u8 gEasyChatWord_Have[] = _("Habe");
+const u8 gEasyChatWord_Havent[] = _("Haben Nicht");
+const u8 gEasyChatWord_A[] = _("Ein");
+const u8 gEasyChatWord_An[] = _("Eine");
+const u8 gEasyChatWord_Not[] = _("Nicht Nur");
+const u8 gEasyChatWord_There[] = _("Da");
+const u8 gEasyChatWord_OkQues[] = _("O.K.?");
 const u8 gEasyChatWord_So[] = _("So");
-const u8 gEasyChatWord_Maybe[] = _("Maybe");
-const u8 gEasyChatWord_About[] = _("About");
-const u8 gEasyChatWord_Over[] = _("Over");
-const u8 gEasyChatWord_It[] = _("It");
-const u8 gEasyChatWord_All[] = _("All");
-const u8 gEasyChatWord_For[] = _("For");
-const u8 gEasyChatWord_On[] = _("On");
-const u8 gEasyChatWord_Off[] = _("Off");
-const u8 gEasyChatWord_As[] = _("As");
-const u8 gEasyChatWord_To[] = _("To");
-const u8 gEasyChatWord_With[] = _("With");
-const u8 gEasyChatWord_Better[] = _("Better");
-const u8 gEasyChatWord_Ever[] = _("Ever");
-const u8 gEasyChatWord_Since[] = _("Since");
-const u8 gEasyChatWord_Of[] = _("Of");
-const u8 gEasyChatWord_BelongsTo[] = _("Belongs To");
-const u8 gEasyChatWord_At[] = _("At");
+const u8 gEasyChatWord_Maybe[] = _("Vielleicht");
+const u8 gEasyChatWord_About[] = _("Umher");
+const u8 gEasyChatWord_Over[] = _("Über");
+const u8 gEasyChatWord_It[] = _("Es");
+const u8 gEasyChatWord_All[] = _("Alle");
+const u8 gEasyChatWord_For[] = _("Für");
+const u8 gEasyChatWord_On[] = _("An");
+const u8 gEasyChatWord_Off[] = _("Aus");
+const u8 gEasyChatWord_As[] = _("Genauso");
+const u8 gEasyChatWord_To[] = _("Zu");
+const u8 gEasyChatWord_With[] = _("Mit");
+const u8 gEasyChatWord_Better[] = _("Besser");
+const u8 gEasyChatWord_Ever[] = _("Jemals");
+const u8 gEasyChatWord_Since[] = _("Seit");
+const u8 gEasyChatWord_Of[] = _("Einen");
+const u8 gEasyChatWord_BelongsTo[] = _("Gehört Zu");
+const u8 gEasyChatWord_At[] = _("Bei");
 const u8 gEasyChatWord_In[] = _("In");
-const u8 gEasyChatWord_Out[] = _("Out");
-const u8 gEasyChatWord_Too[] = _("Too");
-const u8 gEasyChatWord_Like[] = _("Like");
-const u8 gEasyChatWord_Did[] = _("Did");
-const u8 gEasyChatWord_Didnt[] = _("Didn't");
-const u8 gEasyChatWord_Doesnt[] = _("Doesn't");
-const u8 gEasyChatWord_Without[] = _("Without");
-const u8 gEasyChatWord_After[] = _("After");
-const u8 gEasyChatWord_Before[] = _("Before");
-const u8 gEasyChatWord_While[] = _("While");
-const u8 gEasyChatWord_Than[] = _("Than");
-const u8 gEasyChatWord_Once[] = _("Once");
-const u8 gEasyChatWord_Anywhere[] = _("Anywhere");
+const u8 gEasyChatWord_Out[] = _("Auf");
+const u8 gEasyChatWord_Too[] = _("Auch");
+const u8 gEasyChatWord_Like[] = _("Ähnlich");
+const u8 gEasyChatWord_Did[] = _("Getan");
+const u8 gEasyChatWord_Didnt[] = _("Nicht Getan");
+const u8 gEasyChatWord_Doesnt[] = _("Macht");
+const u8 gEasyChatWord_Without[] = _("Ohne");
+const u8 gEasyChatWord_After[] = _("Nach");
+const u8 gEasyChatWord_Before[] = _("Vorher");
+const u8 gEasyChatWord_While[] = _("Während");
+const u8 gEasyChatWord_Than[] = _("Als");
+const u8 gEasyChatWord_Once[] = _("Einmal");
+const u8 gEasyChatWord_Anywhere[] = _("Irgendwo");
 
 const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_WILL)] =
     {
         .text = gEasyChatWord_Will,
-        .alphabeticalOrder = 32,
+        .alphabeticalOrder = 58,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WILL_BE_HERE)] =
     {
         .text = gEasyChatWord_WillBeHere,
-        .alphabeticalOrder = 39,
+        .alphabeticalOrder = 42,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OR)] =
     {
         .text = gEasyChatWord_Or,
-        .alphabeticalOrder = 63,
+        .alphabeticalOrder = 66,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TIMES)] =
     {
         .text = gEasyChatWord_Times,
-        .alphabeticalOrder = 42,
+        .alphabeticalOrder = 44,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WONDER)] =
     {
         .text = gEasyChatWord_Wonder,
-        .alphabeticalOrder = 33,
+        .alphabeticalOrder = 14,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_IS_IT_QUES)] =
     {
         .text = gEasyChatWord_IsItQues,
-        .alphabeticalOrder = 68,
+        .alphabeticalOrder = 57,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BE)] =
     {
         .text = gEasyChatWord_Be,
-        .alphabeticalOrder = 15,
+        .alphabeticalOrder = 56,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_GIMME)] =
     {
         .text = gEasyChatWord_Gimme,
-        .alphabeticalOrder = 46,
+        .alphabeticalOrder = 45,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_COULD)] =
@@ -126,145 +126,145 @@ const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_LIKELY_TO)] =
     {
         .text = gEasyChatWord_LikelyTo,
-        .alphabeticalOrder = 6,
+        .alphabeticalOrder = 49,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WOULD)] =
     {
         .text = gEasyChatWord_Would,
-        .alphabeticalOrder = 64,
+        .alphabeticalOrder = 15,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_IS)] =
     {
         .text = gEasyChatWord_Is,
-        .alphabeticalOrder = 53,
+        .alphabeticalOrder = 35,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ISN_T_IT_QUES)] =
     {
         .text = gEasyChatWord_IsntItQues,
-        .alphabeticalOrder = 49,
+        .alphabeticalOrder = 32,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_LET_S)] =
     {
         .text = gEasyChatWord_Lets,
-        .alphabeticalOrder = 22,
+        .alphabeticalOrder = 33,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OTHER)] =
     {
         .text = gEasyChatWord_Other,
-        .alphabeticalOrder = 21,
+        .alphabeticalOrder = 52,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ARE)] =
     {
         .text = gEasyChatWord_Are,
-        .alphabeticalOrder = 8,
+        .alphabeticalOrder = 67,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WAS)] =
     {
         .text = gEasyChatWord_Was,
-        .alphabeticalOrder = 59,
+        .alphabeticalOrder = 41,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WERE)] =
     {
         .text = gEasyChatWord_Were,
-        .alphabeticalOrder = 60,
+        .alphabeticalOrder = 5,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_THOSE)] =
     {
         .text = gEasyChatWord_Those,
-        .alphabeticalOrder = 24,
+        .alphabeticalOrder = 43,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ISN_T)] =
     {
         .text = gEasyChatWord_Isnt,
-        .alphabeticalOrder = 25,
+        .alphabeticalOrder = 53,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WON_T)] =
     {
         .text = gEasyChatWord_Wont,
-        .alphabeticalOrder = 61,
+        .alphabeticalOrder = 46,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CAN_T)] =
     {
         .text = gEasyChatWord_Cant,
-        .alphabeticalOrder = 23,
+        .alphabeticalOrder = 59,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CAN)] =
     {
         .text = gEasyChatWord_Can,
-        .alphabeticalOrder = 50,
+        .alphabeticalOrder = 7,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DON_T)] =
     {
         .text = gEasyChatWord_Dont,
-        .alphabeticalOrder = 43,
+        .alphabeticalOrder = 30,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DO)] =
     {
         .text = gEasyChatWord_Do,
-        .alphabeticalOrder = 7,
+        .alphabeticalOrder = 31,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DOES)] =
     {
         .text = gEasyChatWord_Does,
-        .alphabeticalOrder = 30,
+        .alphabeticalOrder = 55,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WHOM)] =
     {
         .text = gEasyChatWord_Whom,
-        .alphabeticalOrder = 31,
+        .alphabeticalOrder = 68,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WHICH)] =
     {
         .text = gEasyChatWord_Which,
-        .alphabeticalOrder = 55,
+        .alphabeticalOrder = 11,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WASN_T)] =
     {
         .text = gEasyChatWord_Wasnt,
-        .alphabeticalOrder = 11,
+        .alphabeticalOrder = 19,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WEREN_T)] =
     {
         .text = gEasyChatWord_Werent,
-        .alphabeticalOrder = 5,
+        .alphabeticalOrder = 50,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HAVE)] =
     {
         .text = gEasyChatWord_Have,
-        .alphabeticalOrder = 19,
+        .alphabeticalOrder = 21,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HAVEN_T)] =
     {
         .text = gEasyChatWord_Havent,
-        .alphabeticalOrder = 12,
+        .alphabeticalOrder = 22,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_A)] =
     {
         .text = gEasyChatWord_A,
-        .alphabeticalOrder = 41,
+        .alphabeticalOrder = 8,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_AN)] =
@@ -276,55 +276,55 @@ const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_NOT)] =
     {
         .text = gEasyChatWord_Not,
-        .alphabeticalOrder = 58,
+        .alphabeticalOrder = 24,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_THERE)] =
     {
         .text = gEasyChatWord_There,
-        .alphabeticalOrder = 9,
+        .alphabeticalOrder = 61,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OK_QUES)] =
     {
         .text = gEasyChatWord_OkQues,
-        .alphabeticalOrder = 38,
+        .alphabeticalOrder = 48,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SO)] =
     {
         .text = gEasyChatWord_So,
-        .alphabeticalOrder = 34,
+        .alphabeticalOrder = 63,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MAYBE)] =
     {
         .text = gEasyChatWord_Maybe,
-        .alphabeticalOrder = 52,
+        .alphabeticalOrder = 23,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ABOUT)] =
     {
         .text = gEasyChatWord_About,
-        .alphabeticalOrder = 45,
+        .alphabeticalOrder = 60,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OVER)] =
     {
         .text = gEasyChatWord_Over,
-        .alphabeticalOrder = 36,
+        .alphabeticalOrder = 34,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_IT)] =
     {
         .text = gEasyChatWord_It,
-        .alphabeticalOrder = 44,
+        .alphabeticalOrder = 12,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ALL)] =
     {
         .text = gEasyChatWord_All,
-        .alphabeticalOrder = 67,
+        .alphabeticalOrder = 36,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_FOR)] =
@@ -336,25 +336,25 @@ const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_ON)] =
     {
         .text = gEasyChatWord_On,
-        .alphabeticalOrder = 14,
+        .alphabeticalOrder = 62,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OFF)] =
     {
         .text = gEasyChatWord_Off,
-        .alphabeticalOrder = 56,
+        .alphabeticalOrder = 6,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_AS)] =
     {
         .text = gEasyChatWord_As,
-        .alphabeticalOrder = 40,
+        .alphabeticalOrder = 51,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TO)] =
     {
         .text = gEasyChatWord_To,
-        .alphabeticalOrder = 51,
+        .alphabeticalOrder = 18,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WITH)] =
@@ -366,61 +366,61 @@ const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_BETTER)] =
     {
         .text = gEasyChatWord_Better,
-        .alphabeticalOrder = 66,
+        .alphabeticalOrder = 29,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_EVER)] =
     {
         .text = gEasyChatWord_Ever,
-        .alphabeticalOrder = 35,
+        .alphabeticalOrder = 25,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SINCE)] =
     {
         .text = gEasyChatWord_Since,
-        .alphabeticalOrder = 18,
+        .alphabeticalOrder = 40,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OF)] =
     {
         .text = gEasyChatWord_Of,
-        .alphabeticalOrder = 3,
+        .alphabeticalOrder = 39,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BELONGS_TO)] =
     {
         .text = gEasyChatWord_BelongsTo,
-        .alphabeticalOrder = 47,
+        .alphabeticalOrder = 9,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_AT)] =
     {
         .text = gEasyChatWord_At,
-        .alphabeticalOrder = 57,
+        .alphabeticalOrder = 38,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_IN)] =
     {
         .text = gEasyChatWord_In,
-        .alphabeticalOrder = 16,
+        .alphabeticalOrder = 64,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_OUT)] =
     {
         .text = gEasyChatWord_Out,
-        .alphabeticalOrder = 28,
+        .alphabeticalOrder = 65,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOO)] =
     {
         .text = gEasyChatWord_Too,
-        .alphabeticalOrder = 17,
+        .alphabeticalOrder = 16,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_LIKE)] =
     {
         .text = gEasyChatWord_Like,
-        .alphabeticalOrder = 29,
+        .alphabeticalOrder = 28,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DID)] =
@@ -432,13 +432,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_DIDN_T)] =
     {
         .text = gEasyChatWord_Didnt,
-        .alphabeticalOrder = 65,
+        .alphabeticalOrder = 26,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DOESN_T)] =
     {
         .text = gEasyChatWord_Doesnt,
-        .alphabeticalOrder = 26,
+        .alphabeticalOrder = 20,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WITHOUT)] =
@@ -456,31 +456,31 @@ const struct EasyChatWordInfo gEasyChatGroup_Endings[] = {
     [EC_INDEX(EC_WORD_BEFORE)] =
     {
         .text = gEasyChatWord_Before,
-        .alphabeticalOrder = 48,
+        .alphabeticalOrder = 4,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WHILE)] =
     {
         .text = gEasyChatWord_While,
-        .alphabeticalOrder = 62,
+        .alphabeticalOrder = 10,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_THAN)] =
     {
         .text = gEasyChatWord_Than,
-        .alphabeticalOrder = 20,
+        .alphabeticalOrder = 17,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ONCE)] =
     {
         .text = gEasyChatWord_Once,
-        .alphabeticalOrder = 4,
+        .alphabeticalOrder = 3,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ANYWHERE)] =
     {
         .text = gEasyChatWord_Anywhere,
-        .alphabeticalOrder = 10,
+        .alphabeticalOrder = 47,
         .enabled = TRUE,
     },
 };

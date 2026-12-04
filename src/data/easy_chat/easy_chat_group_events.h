@@ -1,32 +1,32 @@
-const u8 gEasyChatWord_Appeal[] = _("Appeal");
+const u8 gEasyChatWord_Appeal[] = _("Ausdruck");
 const u8 gEasyChatWord_Events[] = _("Events");
-const u8 gEasyChatWord_StayAtHome[] = _("Stay-at-home");
-const u8 gEasyChatWord_Berry[] = _("Berry");
-const u8 gEasyChatWord_Contest[] = _("Contest");
-const u8 gEasyChatWord_Mc[] = _("MC");
-const u8 gEasyChatWord_Judge[] = _("Judge");
+const u8 gEasyChatWord_StayAtHome[] = _("Babysitten");
+const u8 gEasyChatWord_Berry[] = _("Beere");
+const u8 gEasyChatWord_Contest[] = _("Wettbewerb");
+const u8 gEasyChatWord_Mc[] = _("Mc");
+const u8 gEasyChatWord_Judge[] = _("Juror");
 const u8 gEasyChatWord_Super[] = _("Super");
-const u8 gEasyChatWord_Stage[] = _("Stage");
-const u8 gEasyChatWord_HallOfFame[] = _("Hall Of Fame");
-const u8 gEasyChatWord_Evolution[] = _("Evolution");
+const u8 gEasyChatWord_Stage[] = _("Bühne");
+const u8 gEasyChatWord_HallOfFame[] = _("Ruhmeshalle");
+const u8 gEasyChatWord_Evolution[] = _("Entwicklung");
 const u8 gEasyChatWord_Hyper[] = _("Hyper");
-const u8 gEasyChatWord_BattleTower[] = _("Battle Tower");
-const u8 gEasyChatWord_Leaders[] = _("Leaders");
-const u8 gEasyChatWord_BattleRoom[] = _("Battle Room");
-const u8 gEasyChatWord_Hidden[] = _("Hidden");
-const u8 gEasyChatWord_SecretBase[] = _("Secret Base");
-const u8 gEasyChatWord_Blend[] = _("Blend");
+const u8 gEasyChatWord_BattleTower[] = _("Duellturm");
+const u8 gEasyChatWord_Leaders[] = _("Leiter");
+const u8 gEasyChatWord_BattleRoom[] = _("Kampfraum");
+const u8 gEasyChatWord_Hidden[] = _("Versteckte");
+const u8 gEasyChatWord_SecretBase[] = _("Geheimbasis");
+const u8 gEasyChatWord_Blend[] = _("Mixen");
 const u8 gEasyChatWord_POKEBLOCK[] = _("{POKEBLOCK}");
-const u8 gEasyChatWord_Master[] = _("Master");
-const u8 gEasyChatWord_Rank[] = _("Rank");
-const u8 gEasyChatWord_Ribbon[] = _("Ribbon");
-const u8 gEasyChatWord_Crush[] = _("Crush");
-const u8 gEasyChatWord_Direct[] = _("Direct");
-const u8 gEasyChatWord_Tower[] = _("Tower");
-const u8 gEasyChatWord_Union[] = _("Union");
-const u8 gEasyChatWord_Room[] = _("Room");
-const u8 gEasyChatWord_Wireless[] = _("Wireless");
-const u8 gEasyChatWord_Frontier[] = _("Frontier");
+const u8 gEasyChatWord_Master[] = _("Meister");
+const u8 gEasyChatWord_Rank[] = _("Klasse");
+const u8 gEasyChatWord_Ribbon[] = _("Band");
+const u8 gEasyChatWord_Crush[] = _("Mühle");
+const u8 gEasyChatWord_Direct[] = _("Direkt");
+const u8 gEasyChatWord_Tower[] = _("Turm");
+const u8 gEasyChatWord_Union[] = _("Konnex");
+const u8 gEasyChatWord_Room[] = _("Klub");
+const u8 gEasyChatWord_Wireless[] = _("Drahtlos");
+const u8 gEasyChatWord_Frontier[] = _("Zone");
 
 const struct EasyChatWordInfo gEasyChatGroup_Events[] = {
     [EC_INDEX(EC_WORD_APPEAL)] =
@@ -38,13 +38,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Events[] = {
     [EC_INDEX(EC_WORD_EVENTS)] =
     {
         .text = gEasyChatWord_Events,
-        .alphabeticalOrder = 14,
+        .alphabeticalOrder = 2,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_STAY_AT_HOME)] =
     {
         .text = gEasyChatWord_StayAtHome,
-        .alphabeticalOrder = 12,
+        .alphabeticalOrder = 21,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BERRY)] =
@@ -56,151 +56,151 @@ const struct EasyChatWordInfo gEasyChatGroup_Events[] = {
     [EC_INDEX(EC_WORD_CONTEST)] =
     {
         .text = gEasyChatWord_Contest,
-        .alphabeticalOrder = 17,
+        .alphabeticalOrder = 8,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MC)] =
     {
         .text = gEasyChatWord_Mc,
-        .alphabeticalOrder = 4,
+        .alphabeticalOrder = 23,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_JUDGE)] =
     {
         .text = gEasyChatWord_Judge,
-        .alphabeticalOrder = 22,
+        .alphabeticalOrder = 27,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SUPER)] =
     {
         .text = gEasyChatWord_Super,
-        .alphabeticalOrder = 23,
+        .alphabeticalOrder = 12,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_STAGE)] =
     {
         .text = gEasyChatWord_Stage,
-        .alphabeticalOrder = 1,
+        .alphabeticalOrder = 10,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HALL_OF_FAME)] =
     {
         .text = gEasyChatWord_HallOfFame,
-        .alphabeticalOrder = 10,
+        .alphabeticalOrder = 1,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_EVOLUTION)] =
     {
         .text = gEasyChatWord_Evolution,
-        .alphabeticalOrder = 28,
+        .alphabeticalOrder = 16,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HYPER)] =
     {
         .text = gEasyChatWord_Hyper,
-        .alphabeticalOrder = 9,
+        .alphabeticalOrder = 11,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BATTLE_TOWER)] =
     {
         .text = gEasyChatWord_BattleTower,
-        .alphabeticalOrder = 15,
+        .alphabeticalOrder = 6,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_LEADERS)] =
     {
         .text = gEasyChatWord_Leaders,
-        .alphabeticalOrder = 11,
+        .alphabeticalOrder = 14,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BATTLE_ROOM)] =
     {
         .text = gEasyChatWord_BattleRoom,
-        .alphabeticalOrder = 6,
+        .alphabeticalOrder = 20,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_HIDDEN)] =
     {
         .text = gEasyChatWord_Hidden,
-        .alphabeticalOrder = 13,
+        .alphabeticalOrder = 26,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SECRET_BASE)] =
     {
         .text = gEasyChatWord_SecretBase,
-        .alphabeticalOrder = 19,
+        .alphabeticalOrder = 25,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BLEND)] =
     {
         .text = gEasyChatWord_Blend,
-        .alphabeticalOrder = 5,
+        .alphabeticalOrder = 13,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_POKEBLOCK)] =
     {
         .text = gEasyChatWord_POKEBLOCK,
-        .alphabeticalOrder = 18,
+        .alphabeticalOrder = 5,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_MASTER)] =
     {
         .text = gEasyChatWord_Master,
-        .alphabeticalOrder = 20,
+        .alphabeticalOrder = 19,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_RANK)] =
     {
         .text = gEasyChatWord_Rank,
-        .alphabeticalOrder = 21,
+        .alphabeticalOrder = 17,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_RIBBON)] =
     {
         .text = gEasyChatWord_Ribbon,
-        .alphabeticalOrder = 26,
+        .alphabeticalOrder = 22,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CRUSH)] =
     {
         .text = gEasyChatWord_Crush,
-        .alphabeticalOrder = 16,
+        .alphabeticalOrder = 18,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_DIRECT)] =
     {
         .text = gEasyChatWord_Direct,
-        .alphabeticalOrder = 8,
+        .alphabeticalOrder = 9,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOWER)] =
     {
         .text = gEasyChatWord_Tower,
-        .alphabeticalOrder = 2,
+        .alphabeticalOrder = 7,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_UNION)] =
     {
         .text = gEasyChatWord_Union,
-        .alphabeticalOrder = 7,
+        .alphabeticalOrder = 24,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ROOM)] =
     {
         .text = gEasyChatWord_Room,
-        .alphabeticalOrder = 24,
+        .alphabeticalOrder = 15,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_WIRELESS)] =
     {
         .text = gEasyChatWord_Wireless,
-        .alphabeticalOrder = 25,
+        .alphabeticalOrder = 4,
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_FRONTIER)] =
     {
         .text = gEasyChatWord_Frontier,
-        .alphabeticalOrder = 27,
+        .alphabeticalOrder = 28,
         .enabled = TRUE,
     },
 };

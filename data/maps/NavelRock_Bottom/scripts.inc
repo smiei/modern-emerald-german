@@ -117,5 +117,5 @@ Lugia_Text:
 	.string "Grooaah!$"
 
 Lugia_Legendaries_Text:
-	.string "Three mighty cries echoed\n"
-	.string "through Navel Rock.$"
+	.string "Drei mächtige Rufe hallen durch den\n"
+	.string "Nabelfels.$"

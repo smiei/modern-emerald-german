@@ -579,24 +579,24 @@ static const u8 sGenderColors[2][3] =
     {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_LIGHT_RED, TEXT_COLOR_RED}
 };
 
-static const u8 sText_MenuTitle[] = _("Stat Editor");
-static const u8 sText_MenuHP[] = _("HP");
-static const u8 sText_MenuAttack[] = _("Attack");
-static const u8 sText_MenuSpAttack[] = _("Sp. Atk");
-static const u8 sText_MenuDefense[] = _("Defense");
-static const u8 sText_MenuSpDefense[] = _("Sp. Def");
-static const u8 sText_MenuSpeed[] = _("Speed");
-static const u8 sText_MenuTotal[] = _("Total");
-static const u8 sText_MenuStat[] = _("Stat");
-static const u8 sText_MenuActual[] = _("Actual");
+static const u8 sText_MenuTitle[] = _("Status-Editor");
+static const u8 sText_MenuHP[] = _("KP");
+static const u8 sText_MenuAttack[] = _("Angr.");
+static const u8 sText_MenuSpAttack[] = _("Sp.-Angr.");
+static const u8 sText_MenuDefense[] = _("Vert.");
+static const u8 sText_MenuSpDefense[] = _("Sp.-Vert.");
+static const u8 sText_MenuSpeed[] = _("Init.");
+static const u8 sText_MenuTotal[] = _("Gesamt");
+static const u8 sText_MenuStat[] = _("Wert");
+static const u8 sText_MenuActual[] = _("Aktuell");
 static const u8 sText_MenuEV[] = _("EV");
-static const u8 sText_MenuIV[] = _("IV");
+static const u8 sText_MenuIV[] = _("DV");
 static const u8 sText_MonLevel[]         = _("Lv.{CLEAR 1}{STR_VAR_1}");
 
-static const u8 sText_MenuLRButtonTextMain[]   = _("Cycle Party");
-static const u8 sText_MenuAButtonTextMain[]    = _("Edit Stats");
-static const u8 sText_MenuBButtonTextMain[]    = _("Back");
-static const u8 sText_MenuDPadButtonTextMain[] = _("Change Stat");
+static const u8 sText_MenuLRButtonTextMain[]   = _("Team wechseln");
+static const u8 sText_MenuAButtonTextMain[]    = _("Werte ändern");
+static const u8 sText_MenuBButtonTextMain[]    = _("Zurück");
+static const u8 sText_MenuDPadButtonTextMain[] = _("Wert ändern");
 
 #define BUTTON_Y 4
 static void PrintTitleToWindowMainState()

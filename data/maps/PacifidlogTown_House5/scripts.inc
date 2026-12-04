@@ -20,21 +20,22 @@ PacifidlogTown_House5_EventScript_Gentleman::
 	end
 
 PacifidlogTown_House5_Text_CantSeeMirageIslandToday:
-	.string "I can't see Mirage Island today…$"
+	.string "Ich kann WUNDEREILAND heute\n"
+	.string "nicht sehen…$"
 
 PacifidlogTown_House5_Text_CanSeeMirageIslandToday:
-	.string "Oh! Oh my!\n"
-	.string "I can see Mirage Island today!$"
+	.string "Oh! Oh! Heute kann ich WUNDEREILAND\n"
+	.string "sehen!$"
 
 PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
-	.string "Mirage Island…\p"
-	.string "It must become visible and invisible\n"
-	.string "depending on the weather conditions\l"
-	.string "that make mirages appear.\p"
-	.string "Or is it really appearing and\n"
-	.string "disappearing?\p"
+	.string "Wundereiland…\p"
+	.string "Es taucht wohl je nach Wetterlage\n"
+	.string "auf und verschwindet wieder, genau\l"
+	.string "wie eine Fata Morgana.\p"
+	.string "Oder taucht es wirklich auf und\n"
+	.string "verschwindet wieder?\p"
 	.string ". . .\p"
-	.string "What if it's a Pokémon the one who\n"
-	.string "is making the island appear and\l"
-	.string "dissapear?\p"
-	.string "I'm sure it's a Mythical Pokémon.$"
+	.string "Was, wenn ein Pokémon dafür sorgt,\n"
+	.string "dass die Insel erscheint und wieder\l"
+	.string "verschwindet?\p"
+	.string "Bestimmt ein Mysteriöses Pokémon.$"

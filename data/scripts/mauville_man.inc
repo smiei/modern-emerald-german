@@ -87,63 +87,64 @@ MauvilleCity_PokemonCenter_1F_EventScript_TeachWord::
 
 @ Trader
 MauvilleCity_PokemonCenter_1F_Text_WantToTradeDecor:
-	.string "Hi, I'm the Trader.\n"
-	.string "Want to trade decorations with me?$"
+	.string "Hallo! Ich bin der HÄNDLER. Möchtest\n"
+	.string "du Dekorationen mit mir tauschen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TraderFeelingTheBlues:
 	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "Du überlässt mich meinem Blues?$"
 
 MauvilleCity_PokemonCenter_1F_Text_WeveAlreadyTraded:
-	.string "But we've traded decorations already,\n"
-	.string "you and I.$"
+	.string "Aber wir beide haben doch bereits\n"
+	.string "Dekorationen ausgetauscht.$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickADecorItem:
-	.string "If you see any decorative item that\n"
-	.string "you want of mine, speak up.$"
+	.string "Wenn du etwas Dekoratives siehst, das\n"
+	.string "du haben möchtest, lass es mich wissen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything:
-	.string "You don't want anything?\n"
-	.string "I feel unwanted…$"
+	.string "Du möchtest nichts haben?\n"
+	.string "Ich fühle mich so überflüssig…$"
 
 MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt:
-	.string "That decorative item once belonged\n"
-	.string "to {STR_VAR_1}.\p"
-	.string "Do you want it?$"
+	.string "Das dekorative Item gehörte einst\n"
+	.string "{STR_VAR_1}.\p"
+	.string "Möchtest du es haben?$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor:
-	.string "Uh… Wait a second. You don't have a\n"
-	.string "single piece of decoration!$"
+	.string "Äh… Warte eine Sekunde. Du hast über-\n"
+	.string "haupt kein dekoratives Item!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade:
-	.string "Okay, pick the decoration that you'll\n"
-	.string "trade to me.$"
+	.string "Okay, wähle die Dekoration aus, die du\n"
+	.string "mit mir tauschen willst.$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade:
-	.string "You won't trade with me?\n"
-	.string "I feel unwanted…$"
+	.string "Du willst nicht mit mir tauschen?\n"
+	.string "Ich fühle mich überflüssig…$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis:
-	.string "You've got all the {STR_VAR_2}s that can\n"
-	.string "be stored. You've no room for this.$"
+	.string "Du hast keinen Platz mehr für {STR_VAR_2}.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor:
-	.string "Okay, so we'll trade my {STR_VAR_3}\n"
-	.string "for your {STR_VAR_2}?$"
+	.string "Okay, dann lass uns tauschen:\n"
+	.string "{STR_VAR_3} gegen\l"
+	.string "{STR_VAR_2}!$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse:
-	.string "That piece of decoration is in use.\n"
-	.string "You can't trade it.$"
+	.string "Dieses Dekorationsstück ist in Ge-\n"
+	.string "brauch. Das kannst du nicht tauschen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC:
-	.string "Then we'll trade!\n"
-	.string "I'll send my decoration to your PC.$"
+	.string "Lass uns tauschen! Ich werde meine\n"
+	.string "Dekorationen auf deinen PC senden.$"
 
 MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne:
-	.string "Oops! Sorry! That's a really rare\n"
-	.string "piece of decoration.\l"
-	.string "I can't trade that one away!\p"
-	.string "Can I interest you in something else?$"
+	.string "Huups! Tut mir Leid!\n"
+	.string "Das ist ein ganz seltenes Stück!\l"
+	.string "Das kann ich nicht tauschen!\p"
+	.string "Kann ich dich für etwas anderes\n"
+	.string "begeistern?$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Trader::
 	lock
@@ -233,560 +234,569 @@ MauvilleCity_PokemonCenter_1F_EventScript_NoRoomForDecor::
 
 @ Storyteller
 MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale:
-	.string "I'm the Storyteller.\n"
-	.string "I'll tell you tales of legendary\l"
-	.string "Trainers.\p"
-	.string "Will you hear my tale?$"
+	.string "Ich bin der GESCHICHTENERZÄHLER.\n"
+	.string "Ich erzähle dir die Geschichten von\l"
+	.string "legendären TRAINERn.\p"
+	.string "Soll ich dir etwas erzählen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues:
 	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "Du überlässt mich meinem Blues?$"
 
 MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell:
-	.string "I know of these legends.\n"
-	.string "Which tale will you have me tell?$"
+	.string "Ich kenne so manche Legende.\n"
+	.string "Welche möchtest du hören?$"
 
 MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales:
-	.string "But, I know of no legendary Trainers.\n"
-	.string "Hence, I know no tales.\p"
-	.string "Where does one find a Trainer worthy\n"
-	.string "of a legendary tale?$"
+	.string "Aber ich weiß nichts über legendäre\n"
+	.string "TRAINER. Also habe ich keine Ge-\l"
+	.string "schichten darüber auf Lager.\p"
+	.string "Wo findet man wohl einen TRAINER, der\n"
+	.string "einer Legende würdig ist?$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes:
-	.string "What's that?!\n"
-	.string "You… You…\p"
+	.string "Was ist?\n"
+	.string "Du… Du…\p"
 	.string "{STR_VAR_2}\n"
-	.string "{STR_VAR_1} time(s)?!\p"
-	.string "That is indeed magnificent!\n"
-	.string "It's the birth of a new legend!$"
+	.string "{STR_VAR_1}-mal?\p"
+	.string "Das ist einfach großartig!\n"
+	.string "Die Geburt einer neuen Legende!$"
 
 MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends:
-	.string "It gets me thinking, could there be\n"
-	.string "other Trainers with more impressive\l"
-	.string "legends awaiting discovery?$"
+	.string "Ich überlege, ob es nicht noch andere\n"
+	.string "TRAINER gibt, die mir beeindruckende\l"
+	.string "Geschichten erzählen können.$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales:
-	.string "Are you a Trainer?\p"
-	.string "Then tell me, have you any tales that\n"
-	.string "are even remotely legendary?$"
+	.string "Bist du ein TRAINER?\p"
+	.string "Dann sag mir, ob du Geschichten\n"
+	.string "für mich hast, die legendär sind?$"
 
 @ Unused
 MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale:
-	.string "Incidentally… Would you care to hear\n"
-	.string "another legendary tale?$"
+	.string "Übrigens… Möchtest du eine weitere\n"
+	.string "legendäre Geschichte hören?$"
 
 MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend:
 	.string "Hmm…\n"
-	.string "I'm not satisfied…\p"
-	.string "I wish you would bring me news worthy\n"
-	.string "of being called a legend.$"
+	.string "Ich bin nicht zufrieden…\p"
+	.string "Ich wünschte, du würdest mir Neuig-\n"
+	.string "keiten erzählen, die den Titel Legende\l"
+	.string "verdienen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested:
-	.string "I wish more people would be interested\n"
-	.string "in hearing my epic tales of legendary\l"
-	.string "Trainers.$"
+	.string "Ich wollte, mehr Leute würden sich für\n"
+	.string "meine epischen Geschichten über\l"
+	.string "legendäre TRAINER interessieren.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle::
-	.string "The Save-Happy Trainer$"
+	.string "Der speicherfreudige TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameAction::
-	.string "Saved the game$"
+	.string "Hast das Spiel gespeichert?$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer saved the game\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "A more cautious Trainer than\n"
-	.string "{STR_VAR_3} one will never find!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat das Spiel\n"
+	.string "{STR_VAR_1}-mal gespeichert!\p"
+	.string "Einen vorsichtigeren TRAINER als\n"
+	.string "{STR_VAR_3} wird man nicht finden!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedTitle::
-	.string "The Trendsetter Trainer$"
+	.string "Der TRAINER als Trendsetter$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedAction::
-	.string "Started trends$"
+	.string "Hast Trends gesetzt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer started new trends\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is setting trends for all\n"
-	.string "the Hoenn region!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "neue Trends gesetzt!\p"
+	.string "{STR_VAR_3} setzt den Trend für alle - in\n"
+	.string "der ganzen HOENN-Region!$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedTitle::
-	.string "The Berry-Planting Trainer$"
+	.string "Der BEEREn pflanzende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedAction::
-	.string "Planted Berries$"
+	.string "Hast BEEREn gepflanzt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer planted Berries\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a legendary lover of\n"
-	.string "Berries!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "BEEREn gepflanzt!\p"
+	.string "{STR_VAR_3} ist ein legendärer Lieb-\n"
+	.string "haber von BEEREn!$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle::
-	.string "The Bike-Loving Trainer$"
+	.string "Der RAD verrückte TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction::
-	.string "Traded Bikes$"
+	.string "Hast RÄDER getauscht?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer swapped Bikes\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love Bikes deeply\n"
-	.string "and passionately!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "das RAD getauscht!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, dessen\n"
+	.string "Passion das RADfahren ist!$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle::
-	.string "The Interviewed Trainer$"
+	.string "Der Interviews gebende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsAction::
-	.string "Got interviewed$"
+	.string "Hast Interviews gegeben?$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer got interviewed\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a Trainer who's\n"
-	.string "attracting much attention!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER wurde {STR_VAR_1}-mal\n"
+	.string "interviewt!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der überall\n"
+	.string "Aufmerksamkeit erregt!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle::
-	.string "The Battle-Happy Trainer$"
+	.string "Der kampfliebende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesAction::
-	.string "Battled$"
+	.string "Hast oft gekämpft?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer battled {STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a Trainer who can\n"
-	.string "never refuse a chance to battle!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "gekämpft!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der zu\n"
+	.string "einem Kampf nicht nein sagt!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle::
-	.string "The Pokémon-Catching Trainer$"
+	.string "Der Pokémon fangende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction::
-	.string "Caught Pokémon$"
+	.string "Hast Pokémon gefangen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer caught\n"
-	.string "{STR_VAR_1} Pokémon!\p"
-	.string "{STR_VAR_3} is a legendary catcher of\n"
-	.string "wild Pokémon!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}\n"
+	.string "Pokémon gefangen!\p"
+	.string "{STR_VAR_3} ist ein legendärer Fänger\n"
+	.string "von Pokémon!$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle::
-	.string "The Fishing Trainer$"
+	.string "Der angelnde TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction::
-	.string "Caught Pokémon with a Rod$"
+	.string "Hast Pokémon mit einer ANGEL gefangen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer caught\n"
-	.string "{STR_VAR_1} Pokémon while fishing!\p"
-	.string "{STR_VAR_3} is a legendary fishing\n"
-	.string "expert!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}\n"
+	.string "Pokémon beim Angeln gefangen!\p"
+	.string "{STR_VAR_3} ist ein legendärer Angel-\n"
+	.string "experte!$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedTitle::
-	.string "The Egg-Warming Trainer$"
+	.string "Der EIer wärmende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction::
-	.string "Hatched Eggs$"
+	.string "Hast EIer ausgebrütet?$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer hatched {STR_VAR_1} Pokémon\n"
-	.string "from Eggs!\p"
-	.string "{STR_VAR_3} is a legendary warmer\n"
-	.string "of Eggs!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Es passierte {STR_VAR_1}-mal, dass der\n"
+	.string "TRAINER ein Pokémon aus einem EI\l"
+	.string "schlüpfen ließ!\p"
+	.string "{STR_VAR_3} ist ein legendärer Pfleger\n"
+	.string "von EIern!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle::
-	.string "The Evolver Trainer$"
+	.string "Der TRAINER der Entwicklungen$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction::
-	.string "Evolved Pokémon$"
+	.string "Hast Pokémon sich entwickeln lassen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer made {STR_VAR_1} Pokémon\n"
-	.string "evolve!\p"
-	.string "{STR_VAR_3} is the ultimate evolver\n"
-	.string "of Pokémon!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}\n"
+	.string "Pokémon zur Entwicklung gebracht!\p"
+	.string "{STR_VAR_3} ist der ultimative Ent-\n"
+	.string "wickler von Pokémon!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle::
-	.string "The Pokémon Center-Loving Trainer$"
+	.string "Der PKMN-CENTER liebende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction::
-	.string "Used Pokémon Centers$"
+	.string "Gingst in ein Pokémon-CENTER?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer healed Pokémon\n"
-	.string "{STR_VAR_1} times at Pokémon Centers!\p"
-	.string "There could be no greater lover of\n"
-	.string "Pokémon Centers than {STR_VAR_3}!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat Pokémon\n"
+	.string "{STR_VAR_1}-mal in einem Pokémon-CENTER\l"
+	.string "heilen lassen!\p"
+	.string "Es gibt keinen größeren Fan der\n"
+	.string "Pokémon-CENTER als {STR_VAR_3}!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle::
-	.string "The Homebody Trainer$"
+	.string "Der gastfreundliche TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction::
-	.string "Rested Pokémon at home$"
+	.string "Pokémon haben sich bei dir erholt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer healed Pokémon\n"
-	.string "{STR_VAR_1} times at home!\p"
-	.string "There could be no more of a homebody\n"
-	.string "than {STR_VAR_3}!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat Pokémon\n"
+	.string "{STR_VAR_1}-mal bei sich zu Hause\l"
+	.string "ausruhen und heilen lassen.\p"
+	.string "Kein TRAINER ist so gastfreundlich\n"
+	.string "wie {STR_VAR_3}!$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle::
-	.string "The Safari-Loving Trainer$"
+	.string "Der SAFARI liebende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction::
-	.string "Entered the Safari Zone$"
+	.string "Bist in die SAFARI-ZONE gegangen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer went into the Safari Zone\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a Trainer whose wild side\n"
-	.string "must come out in the Safari Zone!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER ist {STR_VAR_1}-mal in die\n"
+	.string "SAFARI-ZONE gegangen!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, dessen\n"
+	.string "wilde Seite in der SAFARI-ZONE zum\l"
+	.string "Vorschein kommt!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle::
-	.string "The Cut-Frenzy Trainer$"
+	.string "Der TRAINER als ZERSCHNEIDER$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutAction::
-	.string "Used Cut$"
+	.string "Hast ZERSCHNEIDER eingesetzt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer used Cut\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a Trainer who just must\n"
-	.string "love to Cut!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "ZERSCHNEIDER eingesetzt!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der es\n"
+	.string "liebt, etwas zu ZERSCHNEIDEN.$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle::
-	.string "The Rock-Smashing Trainer$"
+	.string "Der TRAINER als ZERTRÜMMERER$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashAction::
-	.string "Smashed rocks$"
+	.string "Hast Felsen ZERTRÜMMERT?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer used Rock Smash\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a Trainer who\n"
-	.string "can't leave a stone unsmashed!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "ZERTRÜMMERER eingesetzt!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der keinen\n"
+	.string "Felsen unbeschädigt lassen kann.$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle::
-	.string "The Move-Loving Trainer$"
+	.string "Der Umzüge liebende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesAction::
-	.string "Moved the Secret Base$"
+	.string "Bist du mit der GEHEIMBASIS umgezogen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer moved the Secret Base\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a Trainer who loves\n"
-	.string "to move houses often!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER ist {STR_VAR_1}-mal mit\n"
+	.string "seiner GEHEIMBASIS umgezogen!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der es\n"
+	.string "liebt, sich ein neues Haus einzurichten.$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle::
-	.string "The Splash-Happy Trainer$"
+	.string "Der PLATSCHER des TRAINERs$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction::
-	.string "Used Splash$"
+	.string "Hast PLATSCHER eingesetzt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer used Splash\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a Trainer who must love\n"
-	.string "Splashing around!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "PLATSCHER eingesetzt!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der es\n"
+	.string "liebt, zu PLATSCHEN.$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle::
-	.string "The Tenacious Trainer$"
+	.string "Der verbissene TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction::
-	.string "Resorted to using Struggle$"
+	.string "Hast VERZWEIFLER angewendet?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer had to rely on Struggle\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a tenacious Trainer\n"
-	.string "who never gives in to adversity!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat sich {STR_VAR_1}-mal\n"
+	.string "auf VERZWEIFLER verlassen!\p"
+	.string "{STR_VAR_3}… Ein verbissener TRAINER,\n"
+	.string "der auch in der Not nicht aufgibt.$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle::
-	.string "The Slot Champ$"
+	.string "Der König der EINARMIGEN BANDITen$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction::
-	.string "Won the jackpot on the Slots$"
+	.string "Hast den EINARMIGEN BANDITen besiegt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer won the jackpot on\n"
-	.string "the Slots {STR_VAR_1} times.\p"
-	.string "{STR_VAR_3} is a Trainer who was lucky\n"
-	.string "on the Slots!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "am EINARMIGEN BANDITen gewonnen!\p"
+	.string "{STR_VAR_3}… Ein TRAINER, der am\n"
+	.string "EINARMIGEN BANDITen Glück hat.$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle::
-	.string "The Roulette Champ$"
+	.string "Der König des ROULETTEs$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction::
-	.string "Had consecutive Roulette wins of$"
+	.string "Hast in Folge beim ROULETTE gewonnen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer won in Roulette\n"
-	.string "{STR_VAR_1} times in a row.\p"
-	.string "{STR_VAR_3} was lucky when the ball\n"
-	.string "bounced in Roulette!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal in\n"
+	.string "Folge beim ROULETTE gewonnen!\p"
+	.string "{STR_VAR_3}… Ein TRAINER, dem die Kugel\n"
+	.string "beim ROULETTE gehorcht.$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesTitle::
-	.string "The Battle Tower Challenger$"
+	.string "Der Herausforderer im DUELLTURM$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesAction::
-	.string "Took the Battle Tower challenge$"
+	.string "Hast Gegner im DUELLTURM gefordert?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer took the Battle Tower\n"
-	.string "challenge {STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a Trainer who aspires\n"
-	.string "for excellence in the Battle Tower!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "Gegner im DUELLTURM herausgefordert!\p"
+	.string "{STR_VAR_3}… Ein TRAINER, der im DUELL-\n"
+	.string "TURM nach Perfektion strebt.$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle::
-	.string "The Blend-Loving Trainer$"
+	.string "Der mixende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction::
-	.string "Made {POKEBLOCK}s$"
+	.string "Hast {POKEBLOCK} hergestellt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer made {POKEBLOCK}s\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "There is none better at using a Berry\n"
-	.string "Blender than {STR_VAR_3}!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "{POKEBLOCK} hergestellt!\p"
+	.string "Niemand bedient den BEERENMIXER\n"
+	.string "besser als {STR_VAR_3}.$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsTitle::
-	.string "The Contest-Loving Trainer$"
+	.string "Der Fan der WETTBEWERBe$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsAction::
-	.string "Entered Contests$"
+	.string "Hast an WETTBEWERBen teilgenommen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer entered Contests\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love showing off\n"
-	.string "Pokémon to others!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "an einem WETTBEWERB teilgenommen!\p"
+	.string "{STR_VAR_3} liebt es, anderen seine\n"
+	.string "Pokémon zu zeigen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle::
-	.string "The Contest Master$"
+	.string "Der Meister der WETTBEWERBe$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsAction::
-	.string "Won Contests$"
+	.string "Hast WETTBEWERBe gewonnen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer won Contests\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be an incredible\n"
-	.string "Contest master!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "einen WETTBEWERB gewonnen!\p"
+	.string "{STR_VAR_3} ist ein unvergleichlicher\n"
+	.string "Meister der WETTBEWERBe.$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedTitle::
-	.string "The Happy Shopper$"
+	.string "Der glückliche Einkäufer$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedAction::
-	.string "Shopped$"
+	.string "Bist einkaufen gegangen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer bought items in shops\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be one of those\n"
-	.string "people who are born to shop.$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "in einem Geschäft Items gekauft!\p"
+	.string "{STR_VAR_3} - ein geborener Einkäufer.$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderTitle::
-	.string "The Item-Finding Trainer$"
+	.string "Der TRAINER, der Items findet$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderAction::
-	.string "Used an Itemfinder$"
+	.string "Hast den DETEKTOR eingesetzt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer used an Itemfinder\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must enjoy scouring the\n"
-	.string "ground for hidden items!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "den DETEKTOR eingesetzt!\p"
+	.string "{STR_VAR_3} liebt es, den Boden nach\n"
+	.string "verborgenen Items abzusuchen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle::
-	.string "The Rain-Soaked Trainer$"
+	.string "Der regennasse TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedAction::
-	.string "Got rained on$"
+	.string "Wurdest nass geregnet?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer got soaked by rain\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3}'s charisma must even\n"
-	.string "attract rain!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER wurde {STR_VAR_1}-mal\n"
+	.string "nass geregnet!\p"
+	.string "Das Charisma von {STR_VAR_3} zieht\n"
+	.string "sogar den Regen an.$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle::
-	.string "The Avid Pokédex Reader$"
+	.string "Der passionierte Pokédex-Leser$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction::
-	.string "Checked a Pokédex$"
+	.string "Hast im Pokédex nachgeschlagen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer checked a Pokédex\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love inspecting\n"
-	.string "Pokémon in a Pokédex!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "im Pokédex nachgeschlagen!\p"
+	.string "{STR_VAR_3} liebt es, alles über\n"
+	.string "Pokémon im Pokédex nachzulesen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle::
-	.string "The Ribbon Collector$"
+	.string "Der Sammler der BÄNDER$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsAction::
-	.string "Received Ribbons$"
+	.string "Hast BÄNDER erhalten?$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer received Ribbons\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a Trainer who\n"
-	.string "loves to collect Ribbons!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}\n"
+	.string "BÄNDER erhalten!\p"
+	.string "{STR_VAR_3} ist ein TRAINER, der es\n"
+	.string "liebt, BÄNDER zu sammeln.$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedTitle::
-	.string "The Ledge-Jumping Trainer$"
+	.string "Der springende TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedAction::
-	.string "Jumped down ledges$"
+	.string "Bist Absätze heruntergesprungen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer jumped down ledges\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "If there's a ledge to be jumped,\n"
-	.string "{STR_VAR_3} can't ignore it!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER ist {STR_VAR_1}-mal\n"
+	.string "einen Absatz hinabgesprungen!\p"
+	.string "Sobald er an einen Absatz kommt, muss\n"
+	.string "TRAINER {STR_VAR_3} einfach hinab-\l"
+	.string "springen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle::
-	.string "The Legendary TV Viewer$"
+	.string "Der legendäre Fernsehzuschauer$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction::
-	.string "Watched TV$"
+	.string "Hast ferngesehen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer watched TV\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love watching TV!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "Fernsehen geschaut!\p"
+	.string "{STR_VAR_3} liebt es, fernzusehen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockTitle::
-	.string "The Time-Conscious Trainer$"
+	.string "Der zeitbewusste TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockAction::
-	.string "Checked the time$"
+	.string "Hast nach der Uhrzeit gesehen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer checked the time\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a punctual Trainer\n"
-	.string "who's conscious of the time.$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "nach der Uhrzeit geschaut!\p"
+	.string "{STR_VAR_3} ist ein pünktlicher\n"
+	.string "TRAINER, der sich der Zeit bewusst ist.$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle::
-	.string "The Pokémon Lottery Wizard$"
+	.string "Der Zauberer der Pokémon-LOTTERIE$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction::
-	.string "Won Pokémon Lotteries$"
+	.string "Hast in der LOTTERIE gewonnen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer won Pokémon Lotteries\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must have many friends\n"
-	.string "to trade Pokémon with!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "in der Pokémon-LOTTERIE gewonnen!\p"
+	.string "TRAINER {STR_VAR_3} hat viele Freunde,\n"
+	.string "die mit ihm Pokémon tauschen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle::
-	.string "The Day Care-Using Trainer$"
+	.string "Der TRAINER und die PENSION$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction::
-	.string "Left Pokémon at the Day Care$"
+	.string "Hast Pokémon in die PENSION gebracht?$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer left Pokémon with the\n"
-	.string "Day Care {STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a real go-getter\n"
-	.string "who raises Pokémon aggressively!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "seine Pokémon in die PENSION gegeben!\p"
+	.string "{STR_VAR_3} ist ein Ellenbogentyp, der\n"
+	.string "alles für die Entwicklung seiner\l"
+	.string "Pokémon tut.$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle::
-	.string "The Cable Car-Loving Trainer$"
+	.string "Der SEILBAHN verrückte TRAINER$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction::
-	.string "Rode the Cable Car$"
+	.string "Bist mit der SEILBAHN gefahren?$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer rode the Cable Car\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a busy Trainer\n"
-	.string "who's up and down all the time!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER ist {STR_VAR_1}-mal\n"
+	.string "mit der SEILBAHN gefahren!\p"
+	.string "{STR_VAR_3} ist ein sehr beschäftigter\n"
+	.string "TRAINER, der ständig rauf und runter\l"
+	.string "fährt.$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle::
-	.string "The Hot Spring-Loving Trainer$"
+	.string "Der Liebhaber der Heißen Quellen$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction::
-	.string "Bathed in hot springs$"
+	.string "Hast in den Heißen Quellen gebadet?$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsStory::
-	.string "This is a tale of a Trainer\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This Trainer bathed in hot springs\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a Trainer with\n"
-	.string "baby-smooth skin!$"
+	.string "Dies ist die Geschichte eines TRAINERs\n"
+	.string "namens {STR_VAR_3}.\p"
+	.string "Dieser TRAINER hat {STR_VAR_1}-mal\n"
+	.string "in den Heißen Quellen gebadet!\p"
+	.string "{STR_VAR_3} wird eine babyweiche Haut\n"
+	.string "haben.$"
 
 
 MauvilleCity_PokemonCenter_1F_EventScript_Storyteller::
@@ -856,21 +866,21 @@ MauvilleCity_PokemonCenter_1F_EventScript_StorytellerEnd::
 
 @ Giddy
 MauvilleCity_PokemonCenter_1F_Text_HearMyStory:
-	.string "I'm Giddy!\n"
-	.string "I have a scintillating story for you!\p"
-	.string "Would you like to hear my story?$"
+	.string "Ich bin MÄRCHEN-MAN! Ich habe eine\n"
+	.string "sehr geistreiche Geschichte für dich!\p"
+	.string "Soll ich sie dir erzählen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_GiddyFeelingTheBlues:
 	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "Du überlässt mich meinem Blues?$"
 
 MauvilleCity_PokemonCenter_1F_Text_AlsoIWasThinking:
-	.string "Also, I was thinking…$"
+	.string "Außerdem habe ich so überlegt…$"
 
 MauvilleCity_PokemonCenter_1F_Text_WeShouldChatAgain:
-	.string "That's about it, I think…\p"
-	.string "We should chat again!\n"
-	.string "Bye-bye!$"
+	.string "Das wäre alles, glaube ich…\p"
+	.string "Wir sollten bald wieder ein Schwätzchen\n"
+	.string "halten! Tschüss!$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Giddy::
 	lock
@@ -919,58 +929,57 @@ MauvilleCity_PokemonCenter_1F_EventScript_ToldEnoughTales::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToHearMySong:
-	.string "Hi, I'm the Bard.\n"
-	.string "Would you like to hear my song?$"
+	.string "Hallo, ich bin der BARDE.\n"
+	.string "Möchtest du meinem Lied lauschen?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues1:
 	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "Du überlässt mich meinem Blues?$"
 
 MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers:
-	.string "Oh, what a moving song…\n"
-	.string "I wish I could play it for others…$"
+	.string "Hach, was für ein bewegendes Lied…\n"
+	.string "Ich wünschte, ich könnte es für\l"
+	.string "andere spielen…$"
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics:
 	.string "So?\n"
-	.string "How do you like my song?\p"
-	.string "But I'm none too happy about\n"
-	.string "the lyrics.\p"
-	.string "How would you like to write some\n"
-	.string "new lyrics for me?$"
+	.string "Wie fandest du mein Lied?\p"
+	.string "Ich bin noch nicht ganz zufrieden mit\n"
+	.string "dem Text.\p"
+	.string "Hast du nicht Lust, den Text für mich\n"
+	.string "neu zu schreiben?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2:
 	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "Du überlässt mich meinem Blues?$"
 
 MauvilleCity_PokemonCenter_1F_Text_LetMeSingItForYou:
-	.string "Thank you kindly!\n"
-	.string "Let me sing it for you.$"
+	.string "Vielen herzlichen Dank!\n"
+	.string "Ich möchte für dich singen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatHowYouWantedSongToGo:
-	.string "Was that how you wanted your song\n"
-	.string "to go?$"
+	.string "Hast du dir dein Lied so vorgestellt?$"
 
 MauvilleCity_PokemonCenter_1F_Text_IllSingThisSongForAWhile:
-	.string "Okay! That's it, then.\n"
-	.string "I'll sing this song for a while.$"
+	.string "Okay! Das ist es! Dieses Lied werde\n"
+	.string "ich nun für eine Weile singen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_TeachWhatsHipAndHappening:
-	.string "Hey, yo! They call me the Hipster.\n"
-	.string "I'll teach you what's hip and happening.$"
+	.string "Hey, yo! Man nennt mich TRENDWIG. Ich\n"
+	.string "zeige dir, was hip ist und abgeht.$"
 
 MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou:
-	.string "But, hey, I taught you what's hip and\n"
-	.string "happening already.\p"
-	.string "I'd like to spread the good word to\n"
-	.string "other folks.$"
+	.string "Aber, hey, ich habe dir doch schon ge-\n"
+	.string "zeigt, was hip ist und abgeht.\p"
+	.string "Ich will das auch anderen mitteilen.$"
 
 MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach:
-	.string "But, hey, you already know a lot about\n"
-	.string "what's hip and happening.\p"
-	.string "I've got nothing new to teach you!$"
+	.string "Aber, hey, ich habe dir doch schon ge-\n"
+	.string "zeigt, was hip ist und abgeht.\p"
+	.string "Ich habe nichts mehr in petto.$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord:
-	.string "Hey, have you heard about\n"
-	.string "“{STR_VAR_1}”?\p"
-	.string "What's it mean? Well…\n"
-	.string "Ask your daddy or mommy, okay?$"
+	.string "Hast du schon von\n"
+	.string "“{STR_VAR_1}” gehört?\p"
+	.string "Was das heißt? Ähäm…\n"
+	.string "Frag mal deinen Papi oder deine Mami.$"

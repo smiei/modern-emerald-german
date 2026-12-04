@@ -542,17 +542,17 @@ static const struct MenuAction sMenuActions_Difficulty[] = {
 // Version Updater Data
 // ============================================================
 
-static const u8 sText_VersionUpdater_Intro[] = _("A save from an older version was\ndetected. An update is needed.\p{COLOR RED}Choose from which version are you\nupdating from.{COLOR DARK_GRAY}");
-static const u8 sText_VersionUpdater_V24[] = _("v2.4 or older");
+static const u8 sText_VersionUpdater_Intro[] = _("Ein Spielstand einer älteren Version\nwurde erkannt. Update erforderlich.\p{COLOR RED}Wähle die Version aus, von der du\naktualisieren möchtest.{COLOR DARK_GRAY}");
+static const u8 sText_VersionUpdater_V24[] = _("v2.4 oder älter");
 static const u8 sText_VersionUpdater_V30[] = _("v3.0/3.1/3.2");
 static const u8 sText_VersionUpdater_V35[] = _("v3.3/3.4/3.5");
 
-static const u8 sText_VersionUpdater_WonderTrade[] = _("{COLOR RED}Before proceeding, please save your\ngame in an exterior map.{COLOR DARK_GRAY}\pIf this is not the version you're\nupdating from, reset and start again.\pWould you like to enable\nWonderTrade?\pSelecting {COLOR RED}No{COLOR DARK_GRAY} will disable it until you\nbecome Champion.");
-static const u8 sText_VersionUpdater_UnlimitedWT[] = _("WonderTrades are limited to 3\ntimes a day.\pHowever, a new option can make\nWonderTrades unlimited.\pThis option doesn't matter if\nWonderTrade has been disabled.\pEnable unlimited WonderTrades?");
-static const u8 sText_VersionUpdater_FrontierBans[] = _("Enable Battle Frontier Bans?\pAccording to your current difficulty,\nenabling it will ban legendaries from\pparticipating in the Battle Frontier.\nDisabling it will let lengendaries in,\pno matter your chosen difficulty.\pWould you like to enable the bans?\n{COLOR RED}Yes{COLOR DARK_GRAY} has been always the default option.");
-static const u8 sText_VersionUpdater_ShinyColors[] = _("Some {PKMN} species have custom, new\nshiny forms.\pPreviously, this option was always {COLOR RED}On{COLOR DARK_GRAY},\nnow it's optional.\pCheck online docs for more info and\nimages on new shiny forms.\pEnable alternate Shiny colors?");
-static const u8 sText_VersionUpdater_TypeChart[] = _("Which Type Chart will you use?\pGen VI+ Type Chart nerfs Steel not\nresisting Ghost and Dark.\pModern Type Chart buffs bad types into\nnot so bad, like Bug.\pCheck online docs for more info on this\nnew option.\pWould you like to use Gen VI\nType Chart?\pSelecting {COLOR RED}Yes{COLOR DARK_GRAY} will enable Gen VI Chart.\n{COLOR RED}No{COLOR DARK_GRAY} will set it to Modern Type Chart.");
-static const u8 sText_VersionUpdater_Complete[] = _("Update complete!\nSave your game to keep changes.");
+static const u8 sText_VersionUpdater_WonderTrade[] = _("{COLOR RED}Speichere dein Spiel vorher bitte\nauf einer Außenkarte.{COLOR DARK_GRAY}\pFalls dies nicht deine alte Version\nist, starte bitte neu.\pMöchtest du den Wundertausch\naktivieren?\pBei {COLOR RED}Nein{COLOR DARK_GRAY} bleibt er deaktiviert,\nbis du Champ bist.");
+static const u8 sText_VersionUpdater_UnlimitedWT[] = _("Der Wundertausch ist auf 3-mal\npro Tag begrenzt.\pMit einer neuen Option kannst du\nihn aber unbegrenzt nutzen.\pDiese Option hat keine Wirkung,\nwenn Wundertausch aus ist.\pUnbegrenzten Wundertausch\naktivieren?");
+static const u8 sText_VersionUpdater_FrontierBans[] = _("Kampfzonen-Sperren aktivieren?\pJe nach Schwierigkeitsgrad werden\ndadurch Legendäre in der Kampfzone\pgesperrt. Ohne Sperren sind\nLegendäre immer erlaubt,\punabhängig vom Schwierigkeitsgrad.\pMöchtest du die Sperren aktivieren?\n{COLOR RED}Ja{COLOR DARK_GRAY} war bisher immer Standard.");
+static const u8 sText_VersionUpdater_ShinyColors[] = _("Einige {PKMN}-Arten haben neue,\neigene Shiny-Farben.\pBisher war diese Option immer {COLOR RED}An{COLOR DARK_GRAY},\njetzt ist sie optional.\pInfos und Bilder zu den neuen\nShiny-Formen gibt es online.\pAlternative Shiny-Farben aktivieren?");
+static const u8 sText_VersionUpdater_TypeChart[] = _("Welche Typentabelle willst du?\pDie Gen-VI-Tabelle schwächt Stahl\ngegen Geist und Unlicht ab.\pDie Moderne Tabelle stärkt schwache\nTypen wie Käfer.\pWeitere Infos zu dieser Option\nfindest du in der Online-Doku.\pMöchtest du die Gen-VI-Tabelle\nverwenden?\p{COLOR RED}Ja{COLOR DARK_GRAY} wählt die Gen-VI-Tabelle.\n{COLOR RED}Nein{COLOR DARK_GRAY} wählt die Moderne Tabelle.");
+static const u8 sText_VersionUpdater_Complete[] = _("Update abgeschlossen!\nSpeichere, um Änderungen zu sichern.");
 
 static const struct MenuAction sMenuActions_VersionSelect[] = {
     {sText_VersionUpdater_V24, NULL},

@@ -37,26 +37,27 @@ PetalburgCity_GalladeEvo3:
 	end
 
 PetalburgCity_GalladeEvo_Text:
-	.string "Prof. Birch is the most famous\n"
-	.string "Hoenn Professor, but I am also\l"
-	.string "a reliable biologist.\p"
-	.string "I can give you info he might\n"
-	.string "not know.\p"
-	.string "Do you want to hear it?$"
+	.string "Prof. Birk ist der berühmteste\n"
+	.string "Professor in Hoenn, aber auch ich\l"
+	.string "bin ein verlässlicher Biologe.\p"
+	.string "Ich weiß vielleicht etwas, das selbst\n"
+	.string "er nicht kennt.\p"
+	.string "Willst du es hören?$"
 
 PetalburgCity_GalladeEvo_Text2:
-	.string "Choosing Male or Female Ralts is\n"
-	.string "important, as the last evolution\l"
-	.string "changes based on gender and time.\p"
-	.string "Male Ralts evolves into Gallade\n"
-	.string "if it evolves in the morning, from\l"
-	.string "6AM to 9AM.\p"
-	.string "Otherwise, or if Ralts is Female,\n"
-	.string "it evolves into Gardevoir.\p"
-	.string "This info is useful for new trainers.$"
+	.string "Ob du ein männliches oder weibliches\n"
+	.string "Trasla wählst, ist wichtig, da die\l"
+	.string "letzte Entwicklung von Geschlecht\l"
+	.string "und Tageszeit abhängt.\p"
+	.string "Ein männliches Trasla wird zu\n"
+	.string "Galagladi, wenn es sich morgens\l"
+	.string "zwischen 6 und 9 Uhr entwickelt.\p"
+	.string "Sonst - oder wenn es weiblich ist -\n"
+	.string "entwickelt es sich zu Guardevoir.\p"
+	.string "Ein nützlicher Tipp für neue Trainer.$"
 
 PetalburgCity_GalladeEvo_Text3:
-	.string "Oh… Okay…$"
+	.string "Oh… Na gut…$"
 
 PetalburgCity_EventScript_MoveGymBoyToWestEntrance::
 	setobjectxyperm LOCALID_GYM_BOY, 5, 11
@@ -746,63 +747,69 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "Where has our Wally gone?\p"
-	.string "We have to leave for Verdanturf Town\n"
-	.string "very soon…$"
+	.string "Wohin ist unser HEIKO nur gegangen?\p"
+	.string "Wir müssen doch bald nach WIESENFLUR\n"
+	.string "aufbrechen…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-	.string "Hiya! Are you maybe…\n"
-	.string "A rookie Trainer?\p"
-	.string "Do you know what Pokémon Trainers\n"
-	.string "do when they reach a new town?\p"
-	.string "They first check what kind of Gym\n"
-	.string "is in the town.$"
+	.string "He da! Bist du vielleicht…\n"
+	.string "ein Anfänger unter den TRAINERn?\p"
+	.string "Weißt du, was Pokémon-TRAINER machen,\n"
+	.string "wenn sie in einen neuen Ort kommen?\p"
+	.string "Sie sehen sich als Erstes die ARENA\n"
+	.string "im Ort an.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "See? This is Petalburg City's Gym.$"
+	.string "Schau. Das ist die ARENA von\n"
+	.string "BLÜTENBURG CITY.$"
 
 PetalburgCity_Text_ThisIsGymSign:
-	.string "This is the Gym's sign. Look for it\n"
-	.string "whenever you're looking for a Gym.$"
+	.string "Das ist das Logo der ARENA. Daran\n"
+	.string "kannst du immer eine ARENA erkennen.$"
 
 PetalburgCity_Text_WaterReflection:
-	.string "My face is reflected in the water.\p"
-	.string "It's a shining grin full of hope…\p"
-	.string "Or it could be a look of somber silence\n"
-	.string "struggling with fear…\p"
-	.string "What do you see reflected in your face?$"
+	.string "Mein Gesicht spiegelt sich im Wasser…\p"
+	.string "Ein schimmerndes Lächeln der Hoffnung.\p"
+	.string "Oder ist es der Ausdruck düsterer\n"
+	.string "Stille, an dem die Angst nagt…\p"
+	.string "Was siehst du in deinem Spiegelbild?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "Let's say you have six Pokémon.\n"
-	.string "If you catch another one…\p"
-	.string "It is automatically sent to a Storage\n"
-	.string "Box over a PC connection.$"
+	.string "Nehmen wir an, du hättest 6 Pokémon.\n"
+	.string "Wenn du jetzt ein weiteres fängst…\p"
+	.string "wird es automatisch in das Pokémon-\n"
+	.string "LAGERUNGS-SYSTEM gesendet.$"
 
 PetalburgCity_Text_GymSign:
-	.string "Petalburg City Pokémon Gym\n"
-	.string "Leader: Norman\l"
-	.string "“A man in pursuit of power!”$"
+	.string "Pokémon ARENA von BLÜTENBURG CITY\n"
+	.string "LEITER: NORMAN\l"
+	.string "“Ein Mann, der nach Stärke strebt!”$"
 
 PetalburgCity_Text_CitySign:
-	.string "Petalburg City\n"
-	.string "“Where people mingle with nature.”$"
+	.string "BLÜTENBURG CITY\n"
+	.string "“Wo Menschen Hand in Hand\l"
+	.string "mit der Natur gehen.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "Wally's House$"
+	.string "HEIKOS HAUS$"
 
 PetalburgCity_Text_AreYouATrainer:
-	.string "Excuse me!\p"
-	.string "Let me guess, from the way you're\n"
-	.string "dressed, are you a Pokémon Trainer?$"
+	.string "Entschuldige bitte!\p"
+	.string "Lass mich raten! Deine Kleidung verrät\n"
+	.string "mir, dass du ein TRAINER bist.\l"
+	.string "Habe ich Recht?$"
 
 PetalburgCity_Text_WellMaybeNot:
-	.string "… … … … … …\p"
-	.string "Well, maybe not.\n"
-	.string "Your clothes aren't all that dirty.\p"
-	.string "You're either a rookie Trainer,\n"
-	.string "or maybe you're just an ordinary kid.$"
+	.string "… … … … …\n"
+	.string "…\p"
+	.string "Nun, vielleicht auch nicht.\n"
+	.string "Deine Kleidung ist noch relativ sauber.\p"
+	.string "Entweder bist du gerade erst TRAINER\n"
+	.string "geworden oder du bist einfach ein ganz\l"
+	.string "normales Kind.$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
-	.string "I'm roaming the land in search of\n"
-	.string "talented Trainers.\p"
-	.string "I'm sorry to have taken your time.$"
+	.string "Ich reise durch das Land, immer auf der\n"
+	.string "Suche nach talentierten TRAINERn.\p"
+	.string "Tut mir Leid, wenn ich dich aufgehalten\n"
+	.string "habe.$"

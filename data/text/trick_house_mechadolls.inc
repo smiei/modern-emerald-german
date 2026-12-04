@@ -1,23 +1,23 @@
 gTrickHouse_Mechadoll_Oddish::
-	.string "Oddish$"
+	.string "Myrapla$"
 
 gTrickHouse_Mechadoll_Poochyena::
-	.string "Poochyena$"
+	.string "Fiffyen$"
 
 gTrickHouse_Mechadoll_Taillow::
-	.string "Taillow$"
+	.string "Schwalbini$"
 
 gTrickHouse_Mechadoll_Azurill::
 	.string "Azurill$"
 
 gTrickHouse_Mechadoll_Lotad::
-	.string "Lotad$"
+	.string "Loturzel$"
 
 gTrickHouse_Mechadoll_Wingull::
 	.string "Wingull$"
 
 gTrickHouse_Mechadoll_Dustox::
-	.string "Dustox$"
+	.string "Pudox$"
 
 gTrickHouse_Mechadoll_Zubat::
 	.string "Zubat$"
@@ -26,40 +26,40 @@ gTrickHouse_Mechadoll_Nincada::
 	.string "Nincada$"
 
 gTrickHouse_Mechadoll_Ralts::
-	.string "Ralts$"
+	.string "Trasla$"
 
 gTrickHouse_Mechadoll_Zigzagoon::
-	.string "Zigzagoon$"
+	.string "Zigzachs$"
 
 gTrickHouse_Mechadoll_Slakoth::
-	.string "Slakoth$"
+	.string "Bummelz$"
 
 gTrickHouse_Mechadoll_Poochyena2::
-	.string "Poochyena$"
+	.string "Fiffyen$"
 
 gTrickHouse_Mechadoll_Shroomish::
-	.string "Shroomish$"
+	.string "Knilz$"
 
 gTrickHouse_Mechadoll_Zigzagoon2::
-	.string "Zigzagoon$"
+	.string "Zigzachs$"
 
 gTrickHouse_Mechadoll_Poochyena3::
-	.string "Poochyena$"
+	.string "Fiffyen$"
 
 gTrickHouse_Mechadoll_Zubat2::
 	.string "Zubat$"
 
 gTrickHouse_Mechadoll_Carvanha::
-	.string "Carvanha$"
+	.string "Kanivanha$"
 
 gTrickHouse_Mechadoll_BurnHeal::
-	.string "Burn Heal$"
+	.string "Feuerheiler$"
 
 gTrickHouse_Mechadoll_HarborMail::
-	.string "Harbor Mail$"
+	.string "Hafenbrief$"
 
 gTrickHouse_Mechadoll_SamePrice::
-	.string "Same price$"
+	.string "Gleicher Preis$"
 
 gTrickHouse_Mechadoll_60Yen::
 	.string "¥60$"
@@ -68,37 +68,37 @@ gTrickHouse_Mechadoll_55Yen::
 	.string "¥55$"
 
 gTrickHouse_Mechadoll_Nothing::
-	.string "Nothing$"
+	.string "Nichts$"
 
 gTrickHouse_Mechadoll_CostMore::
-	.string "They will cost more.$"
+	.string "Sie kosten mehr.$"
 
 gTrickHouse_Mechadoll_CostLess::
-	.string "They will cost less.$"
+	.string "Sie kosten weniger.$"
 
 gTrickHouse_Mechadoll_SamePrice2::
-	.string "Same price$"
+	.string "Gleicher Preis$"
 
 gTrickHouse_Mechadoll_Male::
-	.string "Male$"
+	.string "Männlich$"
 
 gTrickHouse_Mechadoll_Female::
-	.string "Female$"
+	.string "Weiblich$"
 
 gTrickHouse_Mechadoll_Neither::
-	.string "Neither$"
+	.string "Keines von beiden$"
 
 gTrickHouse_Mechadoll_ElderlyMen::
-	.string "Elderly men$"
+	.string "Ältere Herren$"
 
 gTrickHouse_Mechadoll_ElderlyLadies::
-	.string "Elderly ladies$"
+	.string "Ältere Damen$"
 
 gTrickHouse_Mechadoll_SameNumber::
-	.string "Same number$"
+	.string "Gleich viele$"
 
 gTrickHouse_Mechadoll_None::
-	.string "None$"
+	.string "Nichts$"
 
 gTrickHouse_Mechadoll_One::
 	.string "1$"

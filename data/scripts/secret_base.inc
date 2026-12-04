@@ -1,26 +1,26 @@
 SecretBase_Text_TreeCanBeClimbed:
-	.string "If some vines drop down, this tree can\n"
-	.string "be climbed.$"
+	.string "Wenn Ranken herabhängen würden,\n"
+	.string "könnte man auf diesen Baum klettern.$"
 
 SecretBase_Text_TreeUseSecretPower:
-	.string "If some vines drop down, this tree can\n"
-	.string "be climbed.\p"
-	.string "Use the Secret Power?$"
+	.string "Wenn Ranken herabhängen würden,\n"
+	.string "könnte man auf diesen Baum klettern.\p"
+	.string "Geheimpower einsetzen?$"
 
 SecretBase_Text_VineDroppedDown:
-	.string "A thick vine dropped down!$"
+	.string "Eine dicke Ranke fiel herab!$"
 
 SecretBase_Text_ClumpOfGrass:
-	.string "If this clump of grass can be moved,\n"
-	.string "it might be possible to go inside.$"
+	.string "Wenn man dieses Grasbüschel beseite-\n"
+	.string "schiebt, kann man vielleicht hinein.$"
 
 SecretBase_Text_ClumpUseSecretPower:
-	.string "If this clump of grass can be moved,\n"
-	.string "it might be possible to go inside.\p"
-	.string "Use the Secret Power?$"
+	.string "Wenn man dieses Grasbüschel beseite-\n"
+	.string "schiebt, kann man vielleicht hinein.\p"
+	.string "Geheimpower einsetzen?$"
 
 SecretBase_Text_DiscoveredSmallEntrance:
-	.string "Discovered a small entrance!$"
+	.string "Einen kleinen Eingang entdeckt!$"
 
 	.include "data/text/secret_base_trainers.inc"
 
@@ -673,66 +673,68 @@ SecretBase_EventScript_CushionInteract::
 	end
 
 SecretBase_Text_AllDecorationsWillBeReturned:
-	.string "All decorations and furniture in your\n"
-	.string "Secret Base will be returned to your PC.\p"
-	.string "Is that okay?$"
+	.string "Alle Dekorationen und Möbel deiner\n"
+	.string "Geheimbasis werden auf den PC\l"
+	.string "zurückgelegt.\p"
+	.string "Ist das in Ordnung?$"
 
 SecretBase_Text_WantToRegisterSecretBase:
-	.string "Do you want to register\n"
-	.string "{STR_VAR_1}'s Secret Base?$"
+	.string "Möchtest du {STR_VAR_1}s\n"
+	.string "Geheimbasis registrieren?$"
 
 SecretBase_Text_AlreadyRegisteredDelete:
-	.string "This data is already registered.\n"
-	.string "Would you like to delete it?$"
+	.string "Diese Daten sind bereits registriert.\n"
+	.string "Möchtest du sie löschen?$"
 
 SecretBase_Text_TooManyBasesDeleteSome:
-	.string "Up to 10 locations can be registered.\p"
-	.string "Delete a location if you want to\n"
-	.string "register another location.$"
+	.string "Bis zu 10 Orte können registriert\n"
+	.string "werden.\p"
+	.string "Lösche einen Ort, wenn du einen\n"
+	.string "anderen registrieren möchtest.$"
 
 SecretBase_Text_RegistrationCompleted:
-	.string "Registration completed.$"
+	.string "Registrierung abgeschlossen.$"
 
 SecretBase_Text_DataUnregistered:
-	.string "Data has been unregistered.$"
+	.string "Daten wurden ausgetragen.$"
 
 SecretBase_Text_BootUpPC:
-	.string "{PLAYER} booted up the PC.$"
+	.string "{PLAYER} schaltet den PC ein.$"
 
 SecretBase_Text_WhatWouldYouLikeToDo:
-	.string "What would you like to do?$"
+	.string "Was möchtest du tun?$"
 
 SecretBase_Text_RegistryInfo:
-	.string "Once registered, a Secret Base will not\n"
-	.string "disappear unless the other Trainer\l"
-	.string "moves it to a different location.\p"
-	.string "If a Secret Base is deleted from the\n"
-	.string "registered list, another one may take\l"
-	.string "its place.\p"
-	.string "Up to ten Secret Base locations\n"
-	.string "may be registered.$"
+	.string "Eine registrierte Geheimbasis bleibt\n"
+	.string "erhalten, bis der andere Trainer sie\l"
+	.string "an einen anderen Ort verlegt.\p"
+	.string "Wird eine Geheimbasis aus der Liste\n"
+	.string "gelöscht, kann eine andere ihren\l"
+	.string "Platz einnehmen.\p"
+	.string "Bis zu zehn Geheimbasis-Orte können\n"
+	.string "registriert werden.$"
 
 SecretBase_Text_BattleTowerShield:
-	.string "A shield of {STR_VAR_2} that marks winning\n"
-	.string "{STR_VAR_1} times in a row at the Battle Tower.$"
+	.string "Ein Schild aus {STR_VAR_2} für\n"
+	.string "{STR_VAR_1} Siege in Folge im Duellturm.$"
 
 SecretBase_Text_ToyTV:
-	.string "A realistic toy TV. It could be easily\n"
-	.string "mistaken for the real thing.$"
+	.string "Ein lebensechtes Spielzeug-TV. Kaum\n"
+	.string "von einem echten zu unterscheiden.$"
 
 SecretBase_Text_SeedotTV:
-	.string "A toy TV shaped like a Seedot.\n"
-	.string "It looks ready to roll away on its own…$"
+	.string "Ein Spielzeug-TV wie ein Samurzel.\n"
+	.string "Es sieht aus, als wolle es wegrollen…$"
 
 SecretBase_Text_SkittyTV:
-	.string "A toy TV shaped like a Skitty.\n"
-	.string "It looks ready to stroll away…$"
+	.string "Ein Spielzeug-TV wie ein Eneco.\n"
+	.string "Es sieht aus, als wolle es weglaufen…$"
 
 SecretBase_Text_WouldYouLikeToMoveBases:
-	.string "You may only make one Secret Base.\p"
-	.string "Would you like to move from the Secret\n"
-	.string "Base near {STR_VAR_1}?$"
+	.string "Du kannst nur eine Geheimbasis haben.\p"
+	.string "Möchtest du aus der Geheimbasis bei\n"
+	.string "{STR_VAR_1} umziehen?$"
 
 SecretBase_Text_MovingCompletedUseSecretPower:
-	.string "Moving completed.\p"
-	.string "Would you like to use the Secret Power?$"
+	.string "Umzug abgeschlossen.\p"
+	.string "Möchtest du Geheimpower einsetzen?$"

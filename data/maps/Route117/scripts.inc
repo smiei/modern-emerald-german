@@ -231,27 +231,28 @@ Route117_EventScript_Aisha::
 	end
 
 Route117_Text_DayCarePokemonHadNewMove:
-	.string "I left my Pokémon at the Day Care.\p"
-	.string "When I got it back, it had a new move\n"
-	.string "that I didn't teach it.\l"
-	.string "I was really, really surprised.$"
+	.string "Ich habe mein Pokémon in der PENSION\n"
+	.string "abgegeben.\p"
+	.string "Als ich es wieder abholte, kannte es\n"
+	.string "eine Attacke, die ich ihm nicht beige-\l"
+	.string "bracht habe. Ich war total überrascht.$"
 
 Route117_Text_ArentTheseFlowersPretty:
-	.string "What do you think?\n"
-	.string "Aren't these flowers pretty?\p"
-	.string "I planted them all!$"
+	.string "Was meinst du?\n"
+	.string "Sind diese Blumen nicht wunderhübsch?\p"
+	.string "Ich habe sie alle selber gepflanzt.$"
 
 Route117_Text_AirIsTastyHere:
-	.string "The air is tasty here!$"
+	.string "Die Luft hier ist wunderbar frisch.$"
 
 Route117_Text_RouteSignVerdanturf:
-	.string "Route 117\n"
-	.string "{LEFT_ARROW} Verdanturf Town$"
+	.string "ROUTE 117\n"
+	.string "{LEFT_ARROW} WIESENFLUR$"
 
 Route117_Text_RouteSignMauville:
-	.string "Route 117\n"
-	.string "{RIGHT_ARROW} Mauville City$"
+	.string "ROUTE 117\n"
+	.string "{RIGHT_ARROW} MALVENFROH CITY$"
 
 Route117_Text_DayCareSign:
-	.string "Pokémon Day Care\n"
-	.string "“Let us raise your Pokémon.”$"
+	.string "Pokémon-PENSION\n"
+	.string "“Lass uns deine Pokémon aufziehen.”$"
