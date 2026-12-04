@@ -9,6 +9,7 @@ Dies ist ein **vollständiger deutscher Übersetzungs-Fork** von **Pokémon Mode
   - 3-seitiges Optionsmenü (`src/options_plus_menu.c`), Status-Editor (`src/ui_stat_editor.c`), Sound-Test, Beutel-Sortierung, Follower-Reaktionen (`src/data/text/follower_messages.h`, `src/follower_helper.c`) & neue Events/NPCs
   - Alle 44 neuen Gen-4/9-Pokémon (+ Galar-Vögel & Formen) mit offiziellen deutschen Namen, Kategorien & Pokédex-Einträgen, 20 neue Attacken, 4 neue Fähigkeiten, Typ `Fee`, 21 Wesen-Minzen sowie neue Items und Orte (`Drachenkammer`, `Schockhöhle`)
 - **Deutsche Typ-Grafiken:** Alle 23 Typ- und Wettbewerbs-Icons (`graphics/types/*.png`) wurden durch die offiziellen deutschen Grafiken ersetzt; zusätzlich wurden ein deutsches **`FEE`**-Badge (`graphics/types/fairy.png`) sowie deutsche Kampf-Typicons (`graphics/battle_interface/move_type_icons_battle.png`) erstellt.
+- **Optionale Tauschentwicklungen ohne Tausch (`OHNE TAUSCH`):** Im Start-Setup unter **Features** (sowohl im normalen Spiel als auch im Randomizer verfügbar und in der PC-Regel-Übersicht sichtbar) lassen sich alle 14 Tauschentwicklungen optional ohne Tausch aktivieren: reine Tauschentwicklungen (Kadabra, Maschock, Georok, Alpollo) entwickeln sich ab **Lv. 37**, Item-Tauschentwicklungen (z. B. Sichlor, Onix, Seemon, Porygon, Perlu, Zwirrklop, Rizeros) per **Level-Up mit getragenem Entwicklungs-Item**. Auch die Pokédex-Entwicklungsanzeige passt sich automatisch an.
 - **Deutsche Kampf-Grammatik & Build-Fix:**
   - In `src/battle_message.c` wurden die Kennzeichnungen `(Wild)` und `(Gegner)` wie im deutschen Original *hinter* den Pokémon-Namen platziert, Attacken nutzen das deutsche Schema `setzt <Attacke> ein!` und Statusänderungen folgen dem deutschen Satzbau.
   - In `src/data/region_map/region_map_sections.json.txt` wurden die generierten C-Bezeichner auf ASCII-Orts-IDs umgestellt, damit Umlaute in Ortsnamen (z. B. `Wandelhöhle`, `Schockhöhle`) sauber mit `jsonproc` kompilieren.
@@ -321,7 +322,7 @@ These programs rely on knowing where to find the data on the savefile, and Moder
 ### German Translation Fork (`modern-emerald-german`)
 - **Vanilla Texts & Type Badges:** Extracted programmatically from an official German *Pokémon Smaragd-Edition* ROM (`BPED01`) — not AI-generated.
 - **New Modern Emerald Texts:** All new Modern Emerald UI strings, menus, options, follower messages, Gen 4/9 Pokémon entries, new moves/abilities/items, and custom events were translated into German with AI assistance and validated via automated scripts against `charmap.txt`, buffer limits, and pixel widths.
-- **Code & Graphics Tweaks:** Small German-localization fixes (battle prefix/suffix placement in `src/battle_message.c`, ASCII identifier generation in `src/data/region_map/region_map_sections.json.txt`, and pixel-assembled German `FEE` / battle move type icons) were created with AI assistance.
+- **Code & Graphics Tweaks:** Small German-localization fixes (battle prefix/suffix placement in `src/battle_message.c`, ASCII identifier generation in `src/data/region_map/region_map_sections.json.txt`, optional `No Trade Evolutions` feature toggle in `Features`/`pokemon.c`/`pokedex_plus_hgss.c`, and pixel-assembled German `FEE` / battle move type icons) were created with AI assistance.
 - **Music:** No AI usage at all.
 
 ### Upstream Modern Emerald (`resetes12/pokeemerald`)

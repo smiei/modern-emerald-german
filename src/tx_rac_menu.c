@@ -74,6 +74,7 @@ enum
     MENUITEM_FEATURES_UNLIMITED_WT,
     MENUITEM_FEATURES_EASY_FEEBAS,
     MENUITEM_FEATURES_FRONTIER_BANS,
+    MENUITEM_FEATURES_NO_TRADE_EVOS,
     MENUITEM_FEATURES_NEXT,
     MENUITEM_FEATURES_COUNT,
 };
@@ -331,6 +332,7 @@ static void DrawChoices_Mode_Modern_Moves(int selection, int y);
 static void DrawChoices_Mode_Legendary_Abilities(int selection, int y);
 static void DrawChoices_Mode_New_Legendaries(int selection, int y);
 static void DrawChoices_Features_FrontierBans(int selection, int y);
+static void DrawChoices_Features_NoTradeEvos(int selection, int y);
 static void DrawChoices_Difficulty_HardExp(int selection, int y);
 static void DrawChoices_Difficulty_CatchRate(int selection, int y);
 static void DrawChoices_Mode_New_Effectiveness(int selection, int y);
@@ -401,6 +403,7 @@ struct // MENU_FEATURES
     [MENUITEM_FEATURES_UNLIMITED_WT]          = {DrawChoices_Features_Unlimited_WT,         ProcessInput_Options_Two},
     [MENUITEM_FEATURES_FRONTIER_BANS]         = {DrawChoices_Features_FrontierBans,         ProcessInput_Options_Two},
     [MENUITEM_FEATURES_SHINY_COLOR]           = {DrawChoices_Features_Shiny_Colors,         ProcessInput_Options_Two},
+    [MENUITEM_FEATURES_NO_TRADE_EVOS]         = {DrawChoices_Features_NoTradeEvos,          ProcessInput_Options_Two},
     [MENUITEM_FEATURES_NEXT]                  = {NULL, NULL},
 };
 
@@ -529,6 +532,7 @@ static const u8 sText_WT[]                  = _("WUNDERTAUSCH");
 static const u8 sText_Unlimited_WT[]        = _("UNBEGR. WT");
 static const u8 sText_FrontierBans[]        = _("KAMPFZ.-BANNS");
 static const u8 sText_Shiny_Colors[]        = _("SHINY-FARBEN");
+static const u8 sText_NoTradeEvos[]         = _("OHNE TAUSCH");
 // Menu left side option names text
 static const u8 *const sOptionMenuItemsNamesFeatures[MENUITEM_FEATURES_COUNT] =
 {
@@ -540,6 +544,7 @@ static const u8 *const sOptionMenuItemsNamesFeatures[MENUITEM_FEATURES_COUNT] =
     [MENUITEM_FEATURES_UNLIMITED_WT]              = sText_Unlimited_WT,
     [MENUITEM_FEATURES_FRONTIER_BANS]             = sText_FrontierBans,
     [MENUITEM_FEATURES_SHINY_COLOR]               = sText_Shiny_Colors,
+    [MENUITEM_FEATURES_NO_TRADE_EVOS]             = sText_NoTradeEvos,
     [MENUITEM_FEATURES_NEXT]                      = sText_Next,
 };
 
@@ -850,6 +855,8 @@ static const u8 sText_Description_Features_FrontierBans_Unban[]       = _("Alle 
 static const u8 sText_Description_Features_FrontierBans_Ban[]         = _("Je nach Schwierigkeit sind einige\nLegendäre in der Kampfzone gesperrt.");
 static const u8 sText_Description_Features_Shiny_Colors_Original[]    = _("Originale Shiny-Farbpaletten für\nalle Pokémon. Standard.");
 static const u8 sText_Description_Features_Shiny_Colors_Modern[]      = _("Einige Shiny-Pokémon haben neue\nFarbpaletten. Siehe Anleitung.");
+static const u8 sText_Description_Features_NoTradeEvos_Off[]          = _("Tauschentwicklungen funktionieren\nwie gewohnt über Tausch.");
+static const u8 sText_Description_Features_NoTradeEvos_On[]           = _("Tauschentw. per Lv. 37 oder\nLevel-Up mit getragenem Item.");
 
 static const u8 sText_Description_Features_Next[]                     = _("Weiter zu den Randomizer-Optionen.");
 
@@ -863,6 +870,7 @@ static const u8 *const sOptionMenuItemDescriptionsFeatures[MENUITEM_FEATURES_COU
     [MENUITEM_FEATURES_UNLIMITED_WT]          = {sText_Description_Features_Unlimited_WT_On,        sText_Description_Features_Unlimited_WT_Off,      sText_Empty,                                        sText_Empty,                                        sText_Empty},
     [MENUITEM_FEATURES_FRONTIER_BANS]         = {sText_Description_Features_FrontierBans_Ban,       sText_Description_Features_FrontierBans_Unban,    sText_Empty,                                        sText_Empty,                                        sText_Empty},
     [MENUITEM_FEATURES_SHINY_COLOR]           = {sText_Description_Features_Shiny_Colors_Original,  sText_Description_Features_Shiny_Colors_Modern,   sText_Empty,                                        sText_Empty,                                        sText_Empty},
+    [MENUITEM_FEATURES_NO_TRADE_EVOS]         = {sText_Description_Features_NoTradeEvos_Off,        sText_Description_Features_NoTradeEvos_On,        sText_Empty,                                        sText_Empty,                                        sText_Empty},
     [MENUITEM_FEATURES_NEXT]                  = {sText_Description_Features_Next,                   sText_Empty,                                      sText_Empty,                                        sText_Empty,                                        sText_Empty},
 };
 
@@ -1062,6 +1070,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledFeatures[MENUITEM_FEAT
     [MENUITEM_FEATURES_WT]                    = sText_Empty,
     [MENUITEM_FEATURES_UNLIMITED_WT]          = sText_Empty,
     [MENUITEM_FEATURES_SHINY_COLOR]           = sText_Empty,
+    [MENUITEM_FEATURES_NO_TRADE_EVOS]         = sText_Empty,
     [MENUITEM_FEATURES_NEXT]                  = sText_Empty,
 };
 
@@ -1477,6 +1486,7 @@ void CB2_InitTxRandomizerChallengesMenu(void)
         gSaveBlock1Ptr->tx_Features_Unlimited_WT            = TX_FEATURES_UNLIMITED_WT;
         gSaveBlock1Ptr->tx_Features_FrontierBans            = TX_FEATURES_FRONTIER_BANS;
         gSaveBlock1Ptr->tx_Features_ShinyColors             = TX_FEATURES_SHINY_COLORS;
+        gSaveBlock1Ptr->tx_Features_NoTradeEvos             = TX_FEATURES_NO_TRADE_EVOS;
 
         gSaveBlock1Ptr->tx_Random_Starter                   = TX_RANDOM_STARTER;
         gSaveBlock1Ptr->tx_Random_WildPokemon               = TX_RANDOM_WILD_POKEMON;
@@ -1552,6 +1562,7 @@ void CB2_InitTxRandomizerChallengesMenu(void)
         sOptions->sel_features[MENUITEM_FEATURES_UNLIMITED_WT]           = gSaveBlock1Ptr->tx_Features_Unlimited_WT;
         sOptions->sel_features[MENUITEM_FEATURES_FRONTIER_BANS]          = gSaveBlock1Ptr->tx_Features_FrontierBans;
         sOptions->sel_features[MENUITEM_FEATURES_SHINY_COLOR]            = gSaveBlock1Ptr->tx_Features_ShinyColors;
+        sOptions->sel_features[MENUITEM_FEATURES_NO_TRADE_EVOS]          = gSaveBlock1Ptr->tx_Features_NoTradeEvos;
 
         //MENU RANDOMIZER
         sOptions->sel_randomizer[MENUITEM_RANDOM_OFF_ON]                     = FALSE;
@@ -1908,6 +1919,7 @@ void SaveData_TxRandomizerAndChallenges(void)
     gSaveBlock1Ptr->tx_Features_Unlimited_WT                = sOptions->sel_features[MENUITEM_FEATURES_UNLIMITED_WT];
     gSaveBlock1Ptr->tx_Features_FrontierBans                = sOptions->sel_features[MENUITEM_FEATURES_FRONTIER_BANS];
     gSaveBlock1Ptr->tx_Features_ShinyColors                 = sOptions->sel_features[MENUITEM_FEATURES_SHINY_COLOR];
+    gSaveBlock1Ptr->tx_Features_NoTradeEvos                 = sOptions->sel_features[MENUITEM_FEATURES_NO_TRADE_EVOS];
     // MENU_RANDOMIZER
     if (sOptions->sel_randomizer[MENUITEM_RANDOM_OFF_ON] == TRUE)
     {
@@ -2873,6 +2885,25 @@ static void DrawChoices_Features_EasyFeebas(int selection, int y)
     else
     {
         gSaveBlock1Ptr->tx_Features_EasierFeebas = 1; //on
+    }
+
+    DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);
+    DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+}
+
+static void DrawChoices_Features_NoTradeEvos(int selection, int y)
+{
+    bool8 active = CheckConditions(MENUITEM_FEATURES_NO_TRADE_EVOS);
+    u8 styles[2] = {0};
+    styles[selection] = 1;
+
+    if (selection == 0)
+    {
+        gSaveBlock1Ptr->tx_Features_NoTradeEvos = 0; //off
+    }
+    else
+    {
+        gSaveBlock1Ptr->tx_Features_NoTradeEvos = 1; //on
     }
 
     DrawOptionMenuChoice(sText_Off, 104, y, styles[0], active);

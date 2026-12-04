@@ -17,7 +17,8 @@ bool8 AreFeaturesActivated(void)
         || gSaveBlock1Ptr->tx_Mode_Encounters
         || gSaveBlock1Ptr->tx_Mode_InfiniteTMs
         || gSaveBlock1Ptr->tx_Mode_PoisonSurvive
-        || gSaveBlock1Ptr->tx_Features_EasierFeebas)
+        || gSaveBlock1Ptr->tx_Features_EasierFeebas
+        || gSaveBlock1Ptr->tx_Features_NoTradeEvos)
         return TRUE;
 
     return FALSE;

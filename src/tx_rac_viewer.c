@@ -138,6 +138,7 @@ static const u8 sText_ShinyColors_Label[]  = _("SHINY-FARBEN");
 static const u8 sText_WT_Label[]           = _("WUNDERTAUSCH");
 static const u8 sText_UnlimitedWT_Label[]  = _("UNBEGR. WT");
 static const u8 sText_Feebas_Label[]       = _("MEHR BARSCHWA");
+static const u8 sText_NoTradeEvos_Label[]  = _("OHNE TAUSCH");
 
 // page 3 (Randomizer)
 static const u8 sText_Randomizer[]            = _("RANDOMIZER");
@@ -456,6 +457,7 @@ static u8 GetSel_Feature_ShinyColors(void)  { return gSaveBlock1Ptr->tx_Features
 static u8 GetSel_Feature_WT(void)           { return gSaveBlock1Ptr->tx_Features_WT               ? 1 : 0; }
 static u8 GetSel_Feature_UnlimitedWT(void)  { return gSaveBlock1Ptr->tx_Features_Unlimited_WT     ? 1 : 0; }
 static u8 GetSel_Feature_Feebas(void)       { return gSaveBlock1Ptr->tx_Features_EasierFeebas     ? 1 : 0; }
+static u8 GetSel_Feature_NoTradeEvos(void)  { return gSaveBlock1Ptr->tx_Features_NoTradeEvos      ? 1 : 0; }
 
 // Page 3 (Randomizer) getters
 static u8 GetSel_Randomizer(void)
@@ -580,6 +582,7 @@ static const struct ViewerBoolRow sBoolRows_Page2[] = {
     { sText_UnlimitedWT_Label,  GetSel_Feature_UnlimitedWT  },
     { sText_Feebas_Label,       GetSel_Feature_Feebas       },
     { sText_FrontierBans_Label, GetSel_Feature_FrontierBans },
+    { sText_NoTradeEvos_Label,  GetSel_Feature_NoTradeEvos  },
 };
 
 // Page 3 (Randomizer)

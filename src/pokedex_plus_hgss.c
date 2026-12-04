@@ -7292,12 +7292,23 @@ static u8 PrintEvolutionTargetSpeciesAndMethod(u8 taskId, u16 species, u8 depth,
             StringExpandPlaceholders(gStringVar4, gText_EVO_LEVEL );
             break;
         case EVO_TRADE:
-            StringExpandPlaceholders(gStringVar4, gText_EVO_TRADE );
+            if (gSaveBlock1Ptr->tx_Features_NoTradeEvos)
+            {
+                ConvertIntToDecimalStringN(gStringVar2, 37, STR_CONV_MODE_LEADING_ZEROS, EVO_SCREEN_LVL_DIGITS);
+                StringExpandPlaceholders(gStringVar4, gText_EVO_LEVEL);
+            }
+            else
+            {
+                StringExpandPlaceholders(gStringVar4, gText_EVO_TRADE );
+            }
             break;
         case EVO_TRADE_ITEM:
             item = gEvolutionTable[species][i].param; //item
             CopyItemName(item, gStringVar2); //item
-            StringExpandPlaceholders(gStringVar4, gText_EVO_TRADE_ITEM );
+            if (gSaveBlock1Ptr->tx_Features_NoTradeEvos)
+                StringExpandPlaceholders(gStringVar4, gText_EVO_ITEM_HOLD);
+            else
+                StringExpandPlaceholders(gStringVar4, gText_EVO_TRADE_ITEM );
             break;
         case EVO_ITEM:
             item = gEvolutionTable[species][i].param;
