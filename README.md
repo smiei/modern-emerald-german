@@ -1,11 +1,25 @@
-# POKÉMON MODERN EMERALD (DEUTSCH / GERMAN TRANSLATION)
+# POKÉMON MODERN EMERALD – DEUTSCHE ÜBERSETZUNG (GERMAN FORK)
 
 Dies ist ein **vollständiger deutscher Übersetzungs-Fork** von **Pokémon Modern Emerald** ([resetes12/pokeemerald](https://github.com/resetes12/pokeemerald), basierend auf [pret/pokeemerald](https://github.com/pret/pokeemerald)).
 
-### 🇩🇪 Über diese Übersetzung
-- **Originaltexte (Vanilla Smaragd):** Alle Originaldialoge, Pokémon-, Attacken-, Fähigkeits-, Item-, Orts-, Trainer-, Beeren-, Pokédex-, Easy-Chat-, Kampf- und Systemtexte sowie die Typ-Grafiken (`graphics/types/*.png`) stammen aus der offiziellen deutschen *Pokémon Smaragd-Edition*.
-- **Neue Modern-Emerald-Texte (KI-gestützt übersetzt):** Alle neuen Menüs (Spielmodus, Features, Randomizer, Nuzlocke, Schwierigkeitsgrad, Herausforderungen, 3-seitiges Optionsmenü, Status-Editor), Follower-Texte, neue Gen-4/9-Pokémon, Attacken, Fähigkeiten, Wesen-Minzen, neue Events/NPCs sowie die deutsche Kampf-Typgrafik (`Fee`) wurden KI-gestützt ins Deutsche übertragen und auf GBA-Charmap, Pufferlängen sowie Pixelbreiten geprüft.
-- **Bauen (`make modern`):** Siehe Abschnitt *FOR DEVELOPERS* unten (benötigt `arm-none-eabi-gcc` 13.x / devkitARM). Es werden **keine `.gba`-ROMs** im Repository mitgeliefert; zum Teilen an Mitspieler am besten einen `.bps`-Patch gegen eine saubere US-Emerald-ROM (`BPEE01`) erstellen.
+### 🇩🇪 Was wurde geändert?
+- **Originale Vanilla-Smaragd-Texte:** Alle Originaldialoge, Story- und Map-Skripte, Kampf-, Menü-, Match-Call-, Pokédex-, Beeren-, Dekorations-, Orts-, Trainer-, Pokémon-, Attacken-, Fähigkeits-, Item- und 1.008 Easy-Chat-Texte (inkl. deutscher alphabetischer Sortierung) wurden auf Deutsch umgestellt (`#define GAME_LANGUAGE (LANGUAGE_GERMAN)` in `include/constants/global.h`).
+- **Neue Modern-Emerald-Inhalte:**
+  - Start-Setup & Regel-Übersicht (`src/tx_rac_menu.c`, `src/tx_rac_viewer.c` – Spielmodus, Features, Randomizer, Nuzlocke, Schwierigkeitsgrad, Herausforderungen)
+  - 3-seitiges Optionsmenü (`src/options_plus_menu.c`), Status-Editor (`src/ui_stat_editor.c`), Sound-Test, Beutel-Sortierung, Follower-Reaktionen (`src/data/text/follower_messages.h`, `src/follower_helper.c`) & neue Events/NPCs
+  - Alle 44 neuen Gen-4/9-Pokémon (+ Galar-Vögel & Formen) mit offiziellen deutschen Namen, Kategorien & Pokédex-Einträgen, 20 neue Attacken, 4 neue Fähigkeiten, Typ `Fee`, 21 Wesen-Minzen sowie neue Items und Orte (`Drachenkammer`, `Schockhöhle`)
+- **Deutsche Typ-Grafiken:** Alle 23 Typ- und Wettbewerbs-Icons (`graphics/types/*.png`) wurden durch die offiziellen deutschen Grafiken ersetzt; zusätzlich wurden ein deutsches **`FEE`**-Badge (`graphics/types/fairy.png`) sowie deutsche Kampf-Typicons (`graphics/battle_interface/move_type_icons_battle.png`) erstellt.
+- **Deutsche Kampf-Grammatik & Build-Fix:**
+  - In `src/battle_message.c` wurden die Kennzeichnungen `(Wild)` und `(Gegner)` wie im deutschen Original *hinter* den Pokémon-Namen platziert, Attacken nutzen das deutsche Schema `setzt <Attacke> ein!` und Statusänderungen folgen dem deutschen Satzbau.
+  - In `src/data/region_map/region_map_sections.json.txt` wurden die generierten C-Bezeichner auf ASCII-Orts-IDs umgestellt, damit Umlaute in Ortsnamen (z. B. `Wandelhöhle`, `Schockhöhle`) sauber mit `jsonproc` kompilieren.
+
+### 🛠️ Wie wurde die Übersetzung erstellt?
+1. **Extraktion aus Original-ROM:** Alle unveränderten Vanilla-Texte (~9.800 Strings), Tabellen (Pokémon, Attacken, Items, Fähigkeiten, Orte, Pokédex, Beeren, Easy Chat etc.) sowie die 23 Typ-Badges wurden per Python-Skripten direkt aus einer eigenen, sauberen deutschen *Pokémon Smaragd-Edition*-ROM (`BPED01`) im Abgleich mit der US-Emerald-ROM (`BPEE01`) extrahiert und übertragen.
+2. **Übersetzung & Qualitätssicherung neuer Inhalte:** Alle von Modern Emerald neu hinzugefügten Texte wurden KI-gestützt unter Verwendung offizieller deutscher Pokémon-Terminologie übersetzt und automatisiert auf GBA-Charmap-Kompatibilität (`charmap.txt`), C-Pufferlängen sowie Pixelbreiten (insbesondere für die Menüs) geprüft.
+
+### ▶️ Spielen & Selbst bauen
+- **Fertiger Patch (`.bps`):** Dieses Repository enthält aus urheberrechtlichen Gründen **keine `.gba`-ROMs**. Zum Spielen einen `.bps`-Patch (aus den Releases, falls vorhanden) z. B. mit [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) oder Flips auf eine saubere **US-Emerald-ROM (`BPEE01`)** anwenden – spielbar u. a. in **mGBA** (Windows/Linux/macOS) und **Pizza Boy GBA** (Android).
+- **Selbst kompilieren:** Siehe Abschnitt *FOR DEVELOPERS* unten (`make modern` mit `arm-none-eabi-gcc` 13.x / devkitARM).
 
 ---
 
@@ -303,6 +317,14 @@ Decompilation hack-roms may crash or have strange bugs if you are using other em
 These programs rely on knowing where to find the data on the savefile, and Modern Emerald has modified certain parts of the savedata which makes it incompatible with these apps or tools. Use the debug menu to cheat, as it provides the same options, mostly.
 
 # 🤷‍♂️ AI disclosure
+
+### German Translation Fork (`modern-emerald-german`)
+- **Vanilla Texts & Type Badges:** Extracted programmatically from an official German *Pokémon Smaragd-Edition* ROM (`BPED01`) — not AI-generated.
+- **New Modern Emerald Texts:** All new Modern Emerald UI strings, menus, options, follower messages, Gen 4/9 Pokémon entries, new moves/abilities/items, and custom events were translated into German with AI assistance and validated via automated scripts against `charmap.txt`, buffer limits, and pixel widths.
+- **Code & Graphics Tweaks:** Small German-localization fixes (battle prefix/suffix placement in `src/battle_message.c`, ASCII identifier generation in `src/data/region_map/region_map_sections.json.txt`, and pixel-assembled German `FEE` / battle move type icons) were created with AI assistance.
+- **Music:** No AI usage at all.
+
+### Upstream Modern Emerald (`resetes12/pokeemerald`)
 - Code: 
     - Modern Emerald code is AI free except a couple commits. You can manually check if this AI usage is a deal-breaker for you. Newer commits with AI usage will be marked as "AI assisted", if needed.
         - Commit [bd4b18c](https://github.com/resetes12/pokeemerald/commit/bd4b18c50c5b1b4d2c972aead8603934bb5711d6) and Commit [e03b17a](https://github.com/resetes12/pokeemerald/commit/e03b17a6c8f0748f1fc677045ec949532101fb00)
