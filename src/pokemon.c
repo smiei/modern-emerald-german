@@ -9444,26 +9444,14 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
             case EVO_ITEM_HOLD_NIGHT:
                 UpdateTimeOfDay();
                 if (gLocalTime.hours >= 0 && gLocalTime.hours < 7 && heldItem == gEvolutionTable[species][i].param)
-                {
-                    heldItem = 0;
-                    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
-                }
                 if (gLocalTime.hours >= 20 && gLocalTime.hours < 24 && heldItem == gEvolutionTable[species][i].param)
-                {
-                    heldItem = 0;
-                    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
-                }
                 break;
             case EVO_ITEM_HOLD_DAY:
                 UpdateTimeOfDay();
                 if (gLocalTime.hours >= 7 && gLocalTime.hours < 20 && heldItem == gEvolutionTable[species][i].param)
-                {
-                    heldItem = 0;
-                    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
-                }
                 break;
             case EVO_MOVE:
                 if (MonKnowsMove(mon, gEvolutionTable[species][i].param))
@@ -9481,11 +9469,7 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
                 break;
             case EVO_ITEM_HOLD:
                 if (heldItem == gEvolutionTable[species][i].param)
-                {
-                    heldItem = 0;
-                    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
-                }
                 break;
             case EVO_TRADE:
                 if (gSaveBlock1Ptr->tx_Features_NoTradeEvos && level >= 37)
@@ -9493,11 +9477,7 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
                 break;
             case EVO_TRADE_ITEM:
                 if (gSaveBlock1Ptr->tx_Features_NoTradeEvos && heldItem == gEvolutionTable[species][i].param)
-                {
-                    heldItem = ITEM_NONE;
-                    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
-                }
                 break;
             }
         }
@@ -9539,6 +9519,45 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
         targetSpecies = GetSpeciesRandomSeeded(targetSpecies, TX_RANDOM_T_EVO, 0);
 
     return targetSpecies;
+}
+
+void ConsumeEvolutionHeldItem(struct Pokemon *mon, u16 preEvoSpecies, u16 postEvoSpecies)
+{
+    int i;
+    u16 heldItem = GetMonData(mon, MON_DATA_HELD_ITEM, 0);
+    u16 lookupSpecies = preEvoSpecies;
+
+    if (heldItem == ITEM_NONE)
+        return;
+
+    if (gSaveBlock1Ptr->tx_Random_EvolutionMethods)
+        lookupSpecies = GetSpeciesRandomSeeded(preEvoSpecies, TX_RANDOM_T_EVO_METH, 0);
+    if (lookupSpecies == SPECIES_NONE)
+        return;
+
+    for (i = 0; i < EVOS_PER_MON; i++)
+    {
+        u16 method = gEvolutionTable[lookupSpecies][i].method;
+        u16 expectedTarget = gEvolutionTable[lookupSpecies][i].targetSpecies;
+
+        if (expectedTarget == SPECIES_NONE)
+            continue;
+        if (gSaveBlock1Ptr->tx_Random_Evolutions)
+            expectedTarget = GetSpeciesRandomSeeded(expectedTarget, TX_RANDOM_T_EVO, 0);
+        if (expectedTarget != postEvoSpecies)
+            continue;
+
+        if ((method == EVO_ITEM_HOLD
+             || method == EVO_ITEM_HOLD_DAY
+             || method == EVO_ITEM_HOLD_NIGHT
+             || (method == EVO_TRADE_ITEM && gSaveBlock1Ptr->tx_Features_NoTradeEvos))
+            && heldItem == gEvolutionTable[lookupSpecies][i].param)
+        {
+            heldItem = ITEM_NONE;
+            SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
+            return;
+        }
+    }
 }
 
 u16 HoennPokedexNumToSpecies(u16 hoennNum)
