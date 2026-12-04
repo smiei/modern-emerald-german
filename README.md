@@ -18,7 +18,7 @@ Dies ist ein **vollständiger deutscher Übersetzungs-Fork** von **Pokémon Mode
 2. **Übersetzung & Qualitätssicherung neuer Inhalte:** Alle von Modern Emerald neu hinzugefügten Texte wurden KI-gestützt unter Verwendung offizieller deutscher Pokémon-Terminologie übersetzt und automatisiert auf GBA-Charmap-Kompatibilität (`charmap.txt`), C-Pufferlängen sowie Pixelbreiten (insbesondere für die Menüs) geprüft.
 
 ### ▶️ Spielen & Selbst bauen
-- **Fertiger Patch (`.bps`):** Dieses Repository enthält aus urheberrechtlichen Gründen **keine `.gba`-ROMs**. Zum Spielen einen `.bps`-Patch (aus den Releases, falls vorhanden) z. B. mit [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) oder Flips auf eine saubere **US-Emerald-ROM (`BPEE01`)** anwenden – spielbar u. a. in **mGBA** (Windows/Linux/macOS) und **Pizza Boy GBA** (Android).
+- **Fertiger Patch (`.bps`):** Dieses Repository enthält aus urheberrechtlichen Gründen **keine `.gba`-ROMs**. Zum Spielen einen `.bps`-Patch (aus den Releases, falls vorhanden) z. B. mit [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) oder Flips auf eine saubere **US-Emerald-ROM (`BPEE01`)** anwenden.
 - **Selbst kompilieren:** Siehe Abschnitt *FOR DEVELOPERS* unten (`make modern` mit `arm-none-eabi-gcc` 13.x / devkitARM).
 
 ---
